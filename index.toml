@@ -1,0 +1,6 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/e4mc.pw.toml"
+hash = "e7f4f64ac84d839b087508fcdf12f75c7be8d5e238d02f3e0289fde70f2af1dc"
+metafile = true
