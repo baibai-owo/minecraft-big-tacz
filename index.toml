@@ -1889,12 +1889,20 @@ file = "mods/create-new-age-1.2.0+forge-mc1.20.1.jar"
 hash = "4020388be67c4f13e2fcf28f630f5cb66e04421f0373deea6732423604f2d80e"
 
 [[files]]
+file = "mods/create_bb-1.0.8-1.20.1.jar"
+hash = "c5e4e571798433585c3bcc2b36b86e3dd9cf2a77812d63c73dfb9a4ca394a921"
+
+[[files]]
 file = "mods/curios-forge-5.14.1+1.20.1.jar"
 hash = "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f"
 
 [[files]]
 file = "mods/curios_for_ammo_box-1.20.1-1.2.3.jar"
 hash = "5cde8506aa546e9f6dff74690afd30e6d765a69e46572f2c2974731b5feeb0b2"
+
+[[files]]
+file = "mods/dragonlib-3.1.1-mc1.20.1-forge.jar"
+hash = "3e60033b24430b0f0c48ef65b822aa373f62565e70be9de2acd513e815af390b"
 
 [[files]]
 file = "mods/e4mc-forge-6.2.3.jar"
@@ -2016,6 +2024,10 @@ hash = "947e22f5012cdf8c94b0793f1fdaaac5e86ad8585611a6f114699536d7bee306"
 [[files]]
 file = "mods/oculus-mc1.20.1-1.8.0.jar"
 hash = "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
+
+[[files]]
+file = "mods/railwaysuntold-1.20.1-forge-1.2.4.2.jar"
+hash = "f48e7a024221c896525563344925503676a6f2307968d46aded1af8cf9f7632f"
 
 [[files]]
 file = "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar"
