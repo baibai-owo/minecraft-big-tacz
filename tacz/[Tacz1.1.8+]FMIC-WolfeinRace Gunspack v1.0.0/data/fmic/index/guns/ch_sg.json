@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.ch_sg.name",
+  "tooltip": "fmic.gun.ch_sg.desc",
+  "display": "fmic:ch_sg_display",
+  "data": "fmic:ch_sg_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "shotgun",
+  "sort": 24100
+}

@@ -1,0 +1,21 @@
+{
+  "type": "STATIC",
+  "displayName": "M134 Minigun",
+  "shortName": "M134 Minigun",
+  "model": "weapons/m134_minigun",
+  "connectPosition": [0, 0, 0],
+  "body": {
+    "mass": 39,
+    "centerOfMass": [0, 0.05, 0],
+    "visualCenter": [0, 0.05, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.095, 0.095, 1.28],
+    "physics": {
+      "type": "KINEMATIC",
+      "dragCoef": 1.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.0, 0.0], "box": [0.095, 0.095, 1.28] }
+  ]
+}

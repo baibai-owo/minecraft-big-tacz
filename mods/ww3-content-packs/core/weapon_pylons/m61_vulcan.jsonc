@@ -1,0 +1,22 @@
+{
+  "type": "FIXED_GUN",
+  "weapon": "core/m61_vulcan",
+  "maxAmmo": 100,
+  "gunOptions": {
+    "shootEveryTick": 1,
+    "hasHeatLogic": true,
+    "heatPerShot": 1.5,
+    "coolPerTick": 2,
+    "recoilIntensity": 0.1,
+    "fireLoopSounds": [
+      { "sound": "weapons.vulcan.loop_ext", "isExternal": true, "hearRange": 550 },
+      { "sound": "weapons.vulcan.loop_distant_ext", "isExternal": true, "hearRange": 1200 },
+      { "sound": "weapons.vulcan.loop_cpt_in", "isExternal": false, "pitch": 0.8 }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.vulcan.end_ext", "isExternal": true, "hearRange": 550 },
+      { "sound": "weapons.vulcan.end_distant_ext", "isExternal": true, "hearRange": 1200 },
+      { "sound": "weapons.vulcan.end_cpt_in", "isExternal": false, "pitch": 0.8 }
+    ]
+  }
+}

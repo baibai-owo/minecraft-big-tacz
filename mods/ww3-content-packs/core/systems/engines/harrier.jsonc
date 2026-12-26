@@ -1,0 +1,138 @@
+{
+  "type": "AIRCRAFT",
+  "startupSeconds": 22,
+  "shutdownSeconds": 15,
+  "position": [0, 2, 0],
+  "stepUpSeconds": 4,
+  "stepDownSeconds": 1.5,
+  "idlePower": 0.01,
+  "startPowerAt": 0.75,
+  "stopPowerAt": 0.5,
+  "reverseMode": "SLOW_TAXI",
+  "maxReversePower": 0.1,
+  "exhausts": [
+    { "position": [1.207, 0.005, 1.916], "length": 1.5, "vtolPitchDegrees": -90 },
+    { "position": [-1.207, 0.005, 1.916], "length": 1.5, "vtolPitchDegrees": -90 },
+    { "position": [0.957, 0.005, -0.484], "length": 1.0, "vtolPitchDegrees": -90 },
+    { "position": [-0.957, 0.005, -0.484], "length": 1.0, "vtolPitchDegrees": -90 }
+  ],
+  "hasDamageLogic": true,
+  "damageChance": 0.12,
+  "minDamageSeconds": 3,
+  "maxDamageSeconds": 60,
+  "minDamageThrottle": 0.25,
+  "maxDamageThrottle": 0.75,
+  "startupSounds": [
+    {
+      "sound": "engines.harrier.start_ext",
+      "isExternal": true,
+      "hearRange": 250,
+      "volume": 1
+    },
+    {
+      "sound": "engines.harrier.start_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "shutdownSounds": [
+    {
+      "sound": "engines.harrier.stop_ext",
+      "isExternal": true,
+      "hearRange": 250,
+      "volume": 1
+    },
+    {
+      "sound": "engines.harrier.stop_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.harrier.rpm_ext",
+      "isExternal": true,
+      "hearRange": 500,
+      "fadeInSeconds": 15,
+      "fadeOutSeconds": 5,
+      "volume": "range(abs(x), 0.9, 1)",
+      "volumeFadeIn": "range(x, 0, 0.9)",
+      "volumeFadeOut": "range(x, 0, 0.9)",
+      "pitch": "range(abs(x), 0.9, 1.4)",
+      "pitchFadeIn": "range(x, 0.9, 0.9)",
+      "pitchFadeOut": "range(x, 0.9, 0.9)"
+    },
+    {
+      "sound": "engines.harrier.airflow_ext",
+      "isExternal": true,
+      "hearRange": 300,
+      "fadeInSeconds": 15,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.9, 1)",
+      "volumeFadeIn": "range(x, 0, 0.9)",
+      "volumeFadeOut": "range(x, 0, 0.9)",
+      "pitch": "range(abs(x), 0.9, 1.1)",
+      "pitchFadeIn": "range(x, 0.9, 0.9)",
+      "pitchFadeOut": "range(x, 0.9, 0.9)"
+    },
+    {
+      "sound": "engines.fighter.afterburner_ext",
+      "isExternal": true,
+      "hearRange": 600,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 5,
+      "volume": "range(abs(x), 0.05, 0.5)",
+      "volumeFadeIn": "range(x, 0, 0.05)",
+      "volumeFadeOut": "range(x, 0, 0.05)",
+      "pitch": "range(abs(x), 0.9, 1.1)",
+      "pitchFadeIn": 0.9,
+      "pitchFadeOut": 0.9,
+      "aspectVolumeMultiplier": "clamp(div(abs(x), 120), 0.1,1)"
+    },
+    {
+      "sound": "engines.harrier.rpm_in",
+      "isExternal": false,
+      "fadeInSeconds": 15,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.3, 0.5)",
+      "volumeFadeIn": "range(x, 0, 0.3)",
+      "volumeFadeOut": "range(x, 0, 0.3)",
+      "pitch": "range(abs(x), 0.9, 1.2)",
+      "pitchFadeIn": "range(x, 0.9, 0.9)",
+      "pitchFadeOut": "range(x, 0.9, 0.9)"
+    },
+    {
+      "sound": "engines.harrier.rpm_2_in",
+      "isExternal": false,
+      "fadeInSeconds": 15,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 0.9, 1.75)",
+      "pitchFadeIn": "range(x, 0.9, 0.9)",
+      "pitchFadeOut": "range(x, 0.9, 0.9)"
+    },
+    {
+      "sound": "engines.harrier.amb_1_in",
+      "isExternal": false,
+      "fadeInSeconds": 15,
+      "fadeOutSeconds": 6,
+      "volume": 1,
+      "volumeFadeIn": "x",
+      "volumeFadeOut": "x"
+    },
+    {
+      "sound": "engines.harrier.amb_2_in",
+      "isExternal": false,
+      "fadeInSeconds": 18,
+      "fadeOutSeconds": 10,
+      "volume": "range(abs(x), 0.8, 1)",
+      "volumeFadeIn": "range(x, 0, 0.8)",
+      "volumeFadeOut": "range(x, 0, 0.8)",
+      "pitch": "range(abs(x), 0.8, 1.3)",
+      "pitchFadeIn": "range(x, 0.6, 0.8)",
+      "pitchFadeOut": "range(x, 0.6, 0.8)"
+    }
+  ]
+}

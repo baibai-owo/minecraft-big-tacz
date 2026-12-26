@@ -1,0 +1,8 @@
+{
+  "hidden": false,
+  "name": "cap.attachment.sight_exp3_g33_ut_ogl_s.name",
+  "display": "cap:sight_exp3_g33_ut_ogl_f_s_display",
+  "tooltip": "cap.sight_ix.desc",
+  "data": "cap:sight_exp3_alsace_ogl_data",
+  "type": "scope"
+}

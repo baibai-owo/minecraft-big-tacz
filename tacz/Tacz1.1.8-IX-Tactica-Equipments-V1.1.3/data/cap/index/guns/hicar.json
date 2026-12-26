@@ -1,0 +1,11 @@
+{
+    "name": "cap.gun.hicar",
+    "display": "cap:hicar_display",
+    "data": "cap:hicar_data",
+    "tooltip": "cap.gun.hicar.desc",
+    "preview": true,
+    "preview_title": "cap.gun.hicar",
+    "preview_detail": "cap.gun.hicar.description",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

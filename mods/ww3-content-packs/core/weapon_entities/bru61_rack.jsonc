@@ -1,0 +1,22 @@
+// BRU-61/A rack that holds 4x GBU-39s/GBU-53s
+{
+  "type": "STATIC",
+  "displayName": "GBU-61/A Rack",
+  "shortName": "BRU-61/A Rack",
+  "model": "weapons/bru61_rack",
+  "connectPosition": [0, 0.22, 0],
+   "body": {
+    "mass": 150,
+    "centerOfMass": [0, -0.2, 0],
+    "visualCenter": [0, -0.2, 0],
+    "boundingCenter": [0.0, 0.11, -0.03],
+    "boundingBox": [0.215, 0.11, 1.815],
+    "physics": {
+      "type": "KINEMATIC",
+      "dragCoef": 1.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.11, -0.03], "box": [0.215, 0.11, 1.815] }
+  ]
+}

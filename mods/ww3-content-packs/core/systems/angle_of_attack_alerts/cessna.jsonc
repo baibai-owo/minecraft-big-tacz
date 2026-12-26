@@ -1,0 +1,6 @@
+{
+  "sound": { "sound": "alerts.cessna.stall_horn", "channel": "VOICE_4", "looping": true },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 0 },
+  "minAoA": 22,
+  "warning": "Stall"
+}

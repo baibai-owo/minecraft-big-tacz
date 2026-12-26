@@ -1,0 +1,39 @@
+{
+  "materials": [
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "fmic:fam"
+        }
+      },
+      "count": 200
+    },
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "fmic:fmc"
+        }
+      },
+      "count": 60
+    },
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "fmic:mcmc"
+        }
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "fmic:hac257"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

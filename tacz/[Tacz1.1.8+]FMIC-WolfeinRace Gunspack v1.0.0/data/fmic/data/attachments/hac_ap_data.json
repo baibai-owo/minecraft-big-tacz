@@ -1,0 +1,42 @@
+{
+  "weight": 0.6,
+  "ads": {
+    // 加数（多个配件的数值相加，作为第一个乘区）
+    "addend": 0.02
+  },
+   "damage": {
+		"addend": 120.0
+   },
+  // 护甲穿透配置
+   "armor_ignore":{
+    "addend": 0.45
+   },
+  // 爆头配置
+   "head_shot":{
+    "addend": 0.75
+   },
+  // 穿透配置
+   "pierce": {
+     "addend": 20.0
+   },
+   "explosion": {
+  // 一但为 true，那么强行开启爆炸，默认为 false
+   "explode": false,
+   "radius": {
+  // 里面填写参照其他新方法的四个参数
+	"multiplier": 0.0
+   },
+   "damage": {
+  // 里面填写参照其他新方法的四个参数
+	"multiplier": 0.0
+   },
+  // 一但为 true，那么强行开启击退，默认为 false
+   "knockback": false,
+  // 一但为 true，那么强行开启破坏方块，默认为 false
+   "destroy_block": false,
+   "delay": {
+  // 里面填写参照其他新方法的四个参数
+	"multiplier": 0.0
+		}
+   }
+}

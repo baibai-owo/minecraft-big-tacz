@@ -1,0 +1,46 @@
+{
+  "type": "MUNITION",
+  "displayName": "GBU-53/B StormBreaker",
+  "shortName": "gbu53",
+  "model": "weapons/gbu53",
+  "connectPosition": [0, 0.158, 0.18],
+  "smokeMotor": true,
+  "body": {
+    "mass": 93,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.17, 0.225, 1.725],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.75,
+      "guidedVelocityTurnDegreesPerSecond": 15.0,
+      "guidedOrientationTurnDegreesPerSecond": 20.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.0, 0.0], "box": [0.085, 0.08, 1.615] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 6,
+      "damageRadius": 20,
+      "maxDamage": 160
+    }
+  },
+  "guidance": {
+    "type": "GPS"
+  },
+  "timedAnimations": [{
+    "delaySeconds": 1.0,
+    "animateSeconds": 0.5,
+    "animations": ["coreAction", "Fin_1_ControllerAction", "Fin_2_ControllerAction", "Fin_3_ControllerAction", "Fin_4_ControllerAction", "Wing_L_ControllerAction", "Wing_R_ControllerAction"]
+  }],
+  "windSounds": ["core/munition_ext", "core/munition_whine_ext"],
+  "shootSounds": [
+    { "sound": "weapons.weapon_drop_ext", "isExternal": true, "hearRange": 100, "pitchRandom": 0.1 },
+    { "sound": "weapons.weapon_drop_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

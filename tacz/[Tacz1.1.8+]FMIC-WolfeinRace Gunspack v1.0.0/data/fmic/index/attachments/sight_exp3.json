@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.sight_exp3.name",
+	"tooltip": "fmic.attachment.sight_exp3.tooltip",
+	"display": "fmic:sight_exp3_display",
+	"data": "fmic:sight_exp3_data",
+	"type": "scope",
+    "sort": 24100
+}

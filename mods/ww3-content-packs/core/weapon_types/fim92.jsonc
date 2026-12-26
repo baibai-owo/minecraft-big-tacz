@@ -1,0 +1,28 @@
+{
+  "type": "INFRARED_MISSILE",
+  "displayName": "FIM-92 Stinger",
+  "shortName": "FIM-92",
+  "item": "ww3:fim92",
+  "weaponEntityID": "fim92",
+  "cooldownBetweenShotsSeconds": 1,
+  "canLockBeforeLaunch": true,
+  "slaveToHelmet": true,
+  "slaveToRadar": true,
+  "slaveToTgp": true,
+  "muteHeatSoundsWhenUncaged": true,
+  "dlzProvider": {
+    "mustBeInZoneToFire": false,
+    "giveShootCue": false,
+    "baseMinRange": 100
+  },
+  "seekerSounds": [
+    { "sound": "weapons.sidewinder_cold_in", "isExternal": false, "volume": "clamp(sub(1, mul(x, 2)), 0, 0.5)" , "pitch": 1.5 },
+    { "sound": "weapons.sidewinder_hot_in", "isExternal": false, "volume": "clamp(x, 0, 1)", "pitch": "range(x, 0.85, 1.15)" },
+    { "sound": "weapons.sidewinder_cold_ext", "isExternal": true, "hearRange": 16, "volume": "clamp(sub(1, mul(x, 2)), 0, 0.5)", "pitch": 1.5 },
+    { "sound": "weapons.sidewinder_hot_ext", "isExternal": true, "hearRange": 16, "volume": "clamp(x, 0, 0.7)", "pitch": "range(x, 0.85, 1.15)" }
+  ],
+  "uncagedSounds": [
+    { "sound": "weapons.sidewinder_lock_in", "isExternal": false, "volume": 1, "pitch": 0.9 },
+    { "sound": "weapons.sidewinder_lock_ext", "isExternal": true, "hearRange": 20, "volume": 0.7, "pitch": 0.9 }
+  ]
+}

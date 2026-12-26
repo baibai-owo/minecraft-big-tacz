@@ -1,0 +1,8 @@
+{
+  "enableLow": true,
+  "soundLow": "alerts.hornet.caution",
+  "playerLow": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 },
+  "enableBingo": true,
+  "soundBingo": "alerts.hornet.caution",
+  "playerBingo": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+}

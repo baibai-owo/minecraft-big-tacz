@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.heavy_sabre.name",
+  "tooltip": "fmic.gun.heavy_sabre.desc",
+  "display": "fmic:heavy_sabre_display",
+  "data": "fmic:heavy_sabre_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "pistol",
+  "sort": 24100
+}

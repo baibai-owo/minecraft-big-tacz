@@ -1,0 +1,27 @@
+{
+  "type": "tacz:gun_smith_table_crafting",
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 12
+    },
+    {
+      "item": {
+        "item": "minecraft:redstone"
+      },
+      "count": 4
+    }
+  ],
+  "result": {
+    "type": "custom",
+    "group": "lrtactical:misc",
+    "item": {
+		"item": "tacz:workbench_b",
+		"nbt": {
+		"BlockId": "fmic:fmic_workbench"
+		}
+    }
+  }
+}

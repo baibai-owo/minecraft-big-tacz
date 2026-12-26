@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.nsr20.name",
+  "tooltip": "fmic.gun.nsr20.desc",
+  "display": "fmic:nsr20_display",
+  "data": "fmic:nsr20_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "sniper",
+  "sort": 24100
+}

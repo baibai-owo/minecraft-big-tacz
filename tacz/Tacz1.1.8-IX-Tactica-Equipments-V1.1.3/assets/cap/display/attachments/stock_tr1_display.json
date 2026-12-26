@@ -1,0 +1,10 @@
+{
+  "slot": "cap:attachment/slot/stock_tr1",
+  "model": "cap:attachment/stock_tr1_geo",
+  "texture": "cap:attachment/uv/stock_tr1",
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+  "install": "tacz:attachments/attachment_general_b",
+  "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

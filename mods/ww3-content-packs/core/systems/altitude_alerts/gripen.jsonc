@@ -1,0 +1,13 @@
+{
+  "enableASL": true,
+  "soundASL": "alerts.gripen.altitude",
+  "playerASL": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 0.8 },
+  "defaultASL": 500,
+  "enableASLByDefault": false,
+
+  "enableAGL": true,
+  "soundAGL": "alerts.gripen.altitude",
+  "playerAGL": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 0.8 },
+  "defaultAGL": 200,
+  "enableAGLByDefault": true
+}

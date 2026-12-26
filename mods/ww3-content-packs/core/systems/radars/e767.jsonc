@@ -1,0 +1,16 @@
+{
+  "overlay": "modern_map",
+  "canDetect": ["AIRCRAFT", "WATERCRAFT", "GROUND_VEHICLE", "MISSILE", "BOMB", "BALLISTIC_MISSILE", "PLAYER"],
+  "beamWidth": 30,
+  "beamHeight": 80,
+  "scanDegrees": 360,
+  "scanSeconds": 10,
+  "maxRange": 8000,
+  "rwrRange": 10000,
+  "position": [0, 8, 0],
+  "spinAnimations": ["dish"],
+  "spinOnGround": true,
+  "emitterID": "e767",
+  "emitterSymbol": "E7^",
+  "emitterLethality": 1
+}

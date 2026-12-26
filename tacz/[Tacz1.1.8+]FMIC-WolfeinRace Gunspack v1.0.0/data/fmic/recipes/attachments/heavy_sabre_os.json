@@ -1,0 +1,31 @@
+{
+  "materials": [
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "fmic:fam"
+        }
+      },
+      "count": 50
+    },
+    {
+      "item": {
+        "item": "minecraft:redstone_block"
+      },
+      "count": 12
+    },
+    {
+      "item": {
+        "item": "minecraft:copper_block"
+      },
+      "count": 20
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "fmic:heavy_sabre_os"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

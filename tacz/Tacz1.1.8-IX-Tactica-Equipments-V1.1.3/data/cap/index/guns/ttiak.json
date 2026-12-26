@@ -1,0 +1,8 @@
+{
+    "name": "cap.gun.ttiak",
+    "display": "cap:ttiak_display",
+    "data": "cap:ttiak_data",
+    "tooltip": "cap.gun.ttiak.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

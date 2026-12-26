@@ -1,0 +1,49 @@
+{
+  "materials": [
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:attachment",
+        "nbt": {
+            "AttachmentId": "tacz:ammo_mod_fmj"
+        }
+      },
+      "count": 1
+    },
+      {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:attachment",
+        "nbt": {
+            "AttachmentId": "tacz:ammo_mod_i"
+        }
+      },
+      "count": 1
+    },
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:attachment",
+        "nbt": {
+            "AttachmentId": "tacz:extended_mag_2"
+        }
+      },
+      "count":1
+    },
+      {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+            "AmmoId": "cap:c"
+        }
+      },
+      "count":5
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "cap:ammo_mod_super_fmj"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

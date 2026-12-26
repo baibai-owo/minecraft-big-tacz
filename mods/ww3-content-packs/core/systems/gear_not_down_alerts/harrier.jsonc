@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.harrier.check_gear",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 2 },
+  "belowSpeedMps": 35
+}

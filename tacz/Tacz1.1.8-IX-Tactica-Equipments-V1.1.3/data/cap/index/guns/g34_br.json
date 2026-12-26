@@ -1,0 +1,8 @@
+{
+    "name": "cap.gun.g34_br",
+    "display": "cap:g34_br_display",
+    "data": "cap:g34_data",
+    "tooltip": "cap.gun.g34br.desc",
+    "type": "pistol",
+    "item_type": "modern_kinetic"
+}

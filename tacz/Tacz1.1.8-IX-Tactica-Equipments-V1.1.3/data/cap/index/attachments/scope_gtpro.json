@@ -1,0 +1,7 @@
+{
+  "name": "cap.attachment.scope_gtpro.name",
+  "display": "cap:scope_gtpro_display",
+  "tooltip": "cap.scope_gtpro.desc",
+  "data": "cap:scope_ptcag_data",
+  "type": "scope"
+}

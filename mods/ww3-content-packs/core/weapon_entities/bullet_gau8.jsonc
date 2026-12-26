@@ -1,0 +1,22 @@
+// 30x173mm round fired by the GAU-8 Avenger
+{
+  "type": "BULLET",
+  "displayName": "GAU-8 30mm HEAT Round",
+  "shortName": "GAU-8 Round",
+  "radarDetectionType": "NONE",
+  "model": "weapons/bullet_tracer_yellow",
+  "maxAliveTicks": 100,
+  "shootVelocity": 130,
+  "drag": 0.1,
+  "gravity": 0.6,
+  "hitDamage": 20,
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "TINY",
+      "breakBlocksRadius": 1.5,
+      "damageRadius": 12,
+      "maxDamage": 50
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "weight": 0.4,
+  "recoil": {
+   },
+	"inaccuracy": {
+		"multiplier": 0.7
+	},
+	"sneak_inaccuracy": {
+		"multiplier": 0.5
+	}
+}

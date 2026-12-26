@@ -1,0 +1,14 @@
+{
+  "overlay": "modern_map",
+  "canDetect": ["AIRCRAFT", "WATERCRAFT", "GROUND_VEHICLE", "PLAYER"],
+  "beamWidth": 10,
+  "beamHeight": 60,
+  "scanDegrees": 140,
+  "scanSeconds": 5,
+  "maxRange": 800,
+  "rwrRange": 1600,
+  "position": [0, 6, 0],
+  "emitterID": "ah64",
+  "emitterSymbol": "64^",
+  "emitterLethality": 3
+}

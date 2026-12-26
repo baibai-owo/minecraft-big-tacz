@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.generic.too_low_gear",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 3 },
+  "belowSpeedMps": 40
+}

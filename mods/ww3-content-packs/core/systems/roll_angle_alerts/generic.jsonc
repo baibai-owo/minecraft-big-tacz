@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.generic.bank_angle",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 3 },
+  "maxDegrees": 60
+}

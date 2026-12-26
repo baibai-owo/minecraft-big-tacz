@@ -1,0 +1,56 @@
+{
+  "type": "AIRCRAFT",
+  "startupSeconds": 1,
+  "shutdownSeconds": 1,
+  "position": [0, 1.5, 6],
+  "stepUpSeconds": 2,
+  "stepDownSeconds": 1.5,
+  "idlePower": 0,
+  "startPowerAt": 0,
+  "stopPowerAt": 0,
+  "idleRPM": 1000,
+  "maxRPM": 6000,
+    "reverseMode": "SLOW_TAXI",
+  "maxReversePower": 0.5,
+  "hasDamageLogic": false,
+  "startupSounds": [
+    {
+      "sound": "engines.truck.start_ext",
+      "isExternal": true,
+      "hearRange": 64,
+      "volume": 0.5
+    },
+    {
+      "sound": "engines.truck.start_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.truck.rpm_ext",
+      "isExternal": true,
+      "hearRange": 64,
+      "fadeInSeconds": 0.5,
+      "fadeOutSeconds": 0.5,
+      "volume": "range(abs(x), 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 0.9, 1.1)",
+      "pitchFadeIn": "range(x, 0.8, 0.9)",
+      "pitchFadeOut": "range(x, 0.8, 0.9)"
+    },
+    {
+      "sound": "engines.truck.rpm_in",
+      "isExternal": false,
+      "fadeInSeconds": 0.5,
+      "fadeOutSeconds": 0.5,
+      "volume": "range(abs(x), 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 0.9, 1.1)",
+      "pitchFadeIn": "range(x, 0.8, 0.9)",
+      "pitchFadeOut": "range(x, 0.8, 0.9)"
+    }
+  ]
+}

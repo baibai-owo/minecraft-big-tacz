@@ -1,0 +1,96 @@
+{
+  // 2011 Freightliner M2 106 powertrain: Cummins ISB6.7 diesel + Allison 3000 6-speed automatic.
+  // Rating used: 260 hp @ 2300 rpm, 660 lb.ft (895 N.m) @ 1600 rpm.
+  "type": "CAR",
+  "fuelType": "DIESEL",
+  "startupSeconds": 1,
+  "shutdownSeconds": 1,
+  "position": [0, 1.5, 6],
+
+  "idleRPM": 700,
+  "redlineRPM": 2800, // Governed, not a mechanical redline
+  "revLimiterRPM": 2800,
+  "peakPowerHP": 260,
+  "drivetrainEfficiency": 0.9, // RWD, single driven axle
+
+  // Fat low-end diesel band: peak torque at 1600 rpm, governor roll-off past rated speed.
+  // 805 N.m @ 2300 is the 260 hp rating expressed as torque.
+  "torqueCurve": [
+    [700, 420],
+    [1000, 700],
+    [1200, 820],
+    [1600, 895],
+    [1800, 890],
+    [2000, 860],
+    [2300, 805],
+    [2800, 560]
+  ],
+
+  "transmission": {
+    "mode": "AUTO",
+    "finalDrive": 4.63, // Typical medium-duty rear axle ratio
+    "gears": [
+      { "ratio": 3.49, "name": "1" },
+      { "ratio": 1.86, "name": "2" },
+      { "ratio": 1.41, "name": "3" },
+      { "ratio": 1.0, "name": "4" },
+      { "ratio": 0.75, "name": "5" },
+      { "ratio": 0.65, "name": "6" }
+    ],
+    "reverseRatio": 5.03,
+    "shiftSeconds": 0.5, // Torque-converter auto, softer than a manual swap
+    // Kept inside the diesel torque band rather than derived from the redline. The up/down band
+    // ratio (2200/1050 = 2.1) is wider than the widest gear step (1st/2nd = 1.876) so the box
+    // doesn't hunt between gears after a shift.
+    "autoUpshiftRPM": 2200,
+    "autoDownshiftRPM": 1050
+  },
+
+  "revUpSeconds": 0.6, // Heavy flywheel, lazy free revs
+  "revDownSeconds": 1.0,
+
+  "hasDamageLogic": false,
+  "startupSounds": [
+    {
+      "sound": "engines.truck.start_ext",
+      "isExternal": true,
+      "hearRange": 64,
+      "volume": 0.5
+    },
+    {
+      "sound": "engines.truck.start_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+
+  // Loop expression input is normalized RPM (0 = idle, 1 = redline). Narrower pitch
+  // sweep than a gas engine to keep the diesel low and guttural across its short band.
+  "loopSounds": [
+    {
+      "sound": "engines.truck.rpm_ext",
+      "isExternal": true,
+      "hearRange": 64,
+      "fadeInSeconds": 0.5,
+      "fadeOutSeconds": 0.5,
+      "volume": "range(x, 0.55, 1)",
+      "volumeFadeIn": "range(x, 0, 0.55)",
+      "volumeFadeOut": "range(x, 0, 0.55)",
+      "pitch": "range(x, 0.7, 1.05)",
+      "pitchFadeIn": "range(x, 0.5, 0.7)",
+      "pitchFadeOut": "range(x, 0.5, 0.7)"
+    },
+    {
+      "sound": "engines.truck.rpm_in",
+      "isExternal": false,
+      "fadeInSeconds": 0.5,
+      "fadeOutSeconds": 0.5,
+      "volume": "range(x, 0.55, 1)",
+      "volumeFadeIn": "range(x, 0, 0.55)",
+      "volumeFadeOut": "range(x, 0, 0.55)",
+      "pitch": "range(x, 0.7, 1.05)",
+      "pitchFadeIn": "range(x, 0.5, 0.7)",
+      "pitchFadeOut": "range(x, 0.5, 0.7)"
+    }
+  ]
+}

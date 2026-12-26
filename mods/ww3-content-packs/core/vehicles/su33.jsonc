@@ -1,0 +1,336 @@
+{
+  "displayName": "Su-33 Flanker-D",
+  "shortName": "Su-33",
+  "description": "Fighter jet",
+  "category": "AIRPLANE",
+  "icon": "vehicles/su33",
+  "models": [
+    { "id": "models/planes/su33/1", "name": "Blue" }
+  ],
+  "heatSignatureMultiplier": 1.0,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_block", "count": 20 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [1.0, -3.5, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.065 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.05 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.05 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.05 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.05 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.05 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.05 }
+  },
+  "body": {
+    "mass": 18400,
+    "centerOfMass": [0, 1, -1],
+    "visualCenter": [0, 2.5, 0],
+    "boundingCenter": [0.0, 3.5, 0.0], 
+    "boundingBox": [7.5, 3.5, 11.5],
+    "physics": "core/su33"
+  },
+ "hitboxes": [
+    { "position": [0.0, 2.35, 6.25], "box": [0.692, 0.65, 3.775] },
+    { "position": [0.0, 3.4, 4.7], "box": [0.7, 0.4, 2.1] },
+    { "position": [0.1, 2.35, 1.3], "box": [2.7, 0.925, 1.1] },
+    { "position": [0.0, 2.1, -2.2], "box": [2.15, 1.15, 2.35] },
+    { "position": [0.0, 2.1, -6.8], "box": [1.5, 0.75, 2.35] },
+    { "position": [1.6, 4.1, -6.2], "box": [0.15, 1.85, 1.5] },
+    { "position": [-1.6, 4.1, -6.2], "box": [0.15, 1.85, 1.5] },
+    { "position": [0.0, 2.135, -9.6], "box": [0.251, 0.4, 0.5] },
+    { "position": [3.534, 2.23, -3.109], "box": [0.687, 0.225, 2.133], "rotate": [0, 0, -9.9], "attachNode": "wing_l" },
+    { "position": [4.887, 2.138, -3.759], "box": [0.681, 0.124, 1.918], "rotate": [0, 0, -6.2], "attachNode": "wing_l" },
+    { "position": [6.241, 1.914, -4.41], "box": [0.682, 0.158, 1.702], "rotate": [0, 0, -6.8], "attachNode": "wing_l" },
+    { "position": [3.257, 2.072, -8.159], "box": [0.42, 0.086, 0.96], "attachNode": "leftRearWing" },
+    { "position": [4.097, 2.072, -8.615], "box": [0.42, 0.086, 0.505], "attachNode": "leftRearWing" },
+    { "position": [2.503, 2.355, -2.556], "box": [0.354, 0.267, 2.346] },
+    { "position": [2.293, 2.072, -7.583], "box": [0.544, 0.086, 1.428] },
+    { "position": [-3.534, 2.23, -3.109], "box": [0.687, 0.225, 2.133], "rotate": [0, 0, 9.9], "attachNode": "wing_r" },
+    { "position": [-4.887, 2.138, -3.759], "box": [0.681, 0.124, 1.918], "rotate": [0, 0, 6.2], "attachNode": "wing_r" },
+    { "position": [-6.241, 1.914, -4.41], "box": [0.682, 0.158, 1.702], "rotate": [0, 0, 6.8], "attachNode": "wing_r" },
+    { "position": [-3.257, 2.072, -8.159], "box": [0.42, 0.086, 0.96], "attachNode": "rightRearWing" },
+    { "position": [-4.097, 2.072, -8.615], "box": [0.42, 0.086, 0.505], "attachNode": "rightRearWing" },
+    { "position": [-2.503, 2.355, -2.556], "box": [0.354, 0.267, 2.346] },
+    { "position": [-2.293, 2.072, -7.583], "box": [0.544, 0.086, 1.428] }
+  ],
+  "input": {
+    "inherit": "internal/aircraft",
+    "pitchAxisAnimations": [{ "name": "stickPitch", "flip": true }],
+    "rollAxisAnimations": [{ "name": "stickRoll", "flip": false }]
+  },
+  "fuel": { "max": 9500 },
+  "seats": [
+    {
+      "position": [0.005, 2.4, 4.76],
+      "dismount": [3, 2, 5.8],
+      "canControl": true,
+      "canUseAvionics": true,
+      "hasEjectionSeat": true,
+      "requireDoorOpen": 0,
+      "overlay": "internal/fighter_jet"
+    }
+  ],
+  "wheels": [
+    {
+      "inherit": "internal/aircraft",
+      "position": [0.0, 0.437, 2.955],
+      "radius": 0.237,
+      "steeringDegrees": 45,
+      "brakingForce": 230,
+      "baseResistance": 85,
+      "spinAnimations": ["frontWheelSpin"],
+      "steeringAnimations": ["frontWheelTurn"]
+    },
+    {
+      "inherit": "internal/aircraft",
+      "position": [1.95, 0.582, -2.415],
+      "radius": 0.382,
+      "brakingForce": 230,
+      "baseResistance": 85,
+      "spinAnimations": ["wheelLeft_SpinAction"]
+    },
+    {
+      "inherit": "internal/aircraft",
+      "position": [-1.95, 0.582, -2.415],
+      "radius": 0.382,
+      "brakingForce": 230,
+      "baseResistance": 85,
+      "spinAnimations": ["wheelRight_SpinAction"]
+    }
+  ],
+  "wheelBraking": "internal/default",
+  "doors": [{
+    "seats": [0],
+    "travelSeconds": 4,
+    "maxSpeedOpen": 20,
+    "transitionSounds": { "inherit": "core/canopy_2", "position": [0, 3.3, 3.3] },
+    "animations": ["cockpitUp"]
+  }],
+  "engines": [
+    {
+      "inherit": "core/fighter_su",
+      "position": [1.096, 2.025, -7.0],
+      "fuelConsumeIdle": 1000,
+      "fuelConsumeMax": 8000,
+      "afterburnerEffect": { "position": [0, 0, -1.9], "radius": 0.32, "colorTheme": "BLUE" },
+      "damagedAlertSound": "alerts.russki.engine_fire_left",
+      "damagedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 },
+      "failedAlertSound": "alerts.russki.engine_fire_left",
+      "failedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+    },
+    {
+      "inherit": "core/fighter_su",
+      "position": [-1.096, 2.025, -7.0],
+      "fuelConsumeIdle": 1000,
+      "fuelConsumeMax": 8000,
+      "afterburnerEffect": { "position": [0, 0, -1.9], "radius": 0.32, "colorTheme": "BLUE" },
+      "damagedAlertSound": "alerts.russki.engine_fire_right",
+      "damagedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 },
+      "failedAlertSound": "alerts.russki.engine_fire_right",
+      "failedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+    }
+  ],
+  "controlSurfaces": {
+    "requirePower": "ALT",
+    "pitchAuthorityByWingFold": "clamp(sub(1, mul(x, 10)), 0, 1)",
+    "rollAuthorityByWingFold": "clamp(sub(1, mul(x, 10)), 0, 1)",
+    "animations": [
+      { "name": "elevatorL", "pitch": -1, "roll": { "weight": -0.5, "limitByPitch": "sub(1, mul(abs(x), 0.5))" }, "stowed": -0.35 },
+      { "name": "elevatorR", "pitch": -1, "roll": { "weight": 0.5, "limitByPitch": "sub(1, mul(abs(x), 0.5))" }, "stowed": -0.35 },
+      { "name": "canardL", "pitch": 1 },
+      { "name": "canardR", "pitch": 1 },
+      { "name": "aileronL", "roll": -1, "stowed": -0.6 },
+      { "name": "aileronR", "roll": 1, "stowed": -0.6 },
+      { "name": "rudderL", "yaw": 1 },
+      { "name": "rudderR", "yaw": 1 }
+    ]
+  },
+  "weapons": [
+    {
+      "label": "GSH-30-1 Cannon",
+      "isFixed": true,
+      "position": [-1.2, 2.4, 3.3],
+      "pylons": [{ "inherit": "core/gsh_30_1", "maxAmmo": 150, "seats": [0] }]
+    },
+    {
+      "label": "1",
+      "isFixed": false,
+      "position": [6.856, 1.85, -4.909],
+      "attachNode": "wing_l",
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r73", "seats": [0] }
+      ]
+    },
+    {
+      "label": "2",
+      "isFixed": false,
+      "position": [5.866, 1.81, -4.379],
+      "attachNode": "wing_l",
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r73", "seats": [0] }
+      ]
+    },
+    {
+      "label": "3",
+      "isFixed": false,
+      "position": [4.116, 1.91, -3.349],
+      "attachNode": "wing_l",
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r77", "seats": [0] }
+      ]
+    },
+    {
+      "label": "4",
+      "isFixed": false,
+      "position": [2.586, 2.09, -1.669],
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r77", "seats": [0] }
+      ]
+    },
+    {
+      "label": "5",
+      "isFixed": false,
+      "position": [1.017, 0.77, -1.639],
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r77", "seats": [0] }
+      ]
+    },
+    {
+      "label": "6",
+      "isFixed": false,
+      "position": [0, 1.883, -4.667],
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r77", "seats": [0] }
+      ]
+    },
+    {
+      "label": "7",
+      "isFixed": false,
+      "position": [0, 1.818, -0.717],
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r77", "seats": [0] }
+      ]
+    },
+    {
+      "label": "8",
+      "isFixed": false,
+      "position": [-1.017, 0.77, -1.639],
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r77", "seats": [0] }
+      ]
+    },
+    {
+      "label": "9",
+      "isFixed": false,
+      "position": [-2.586, 2.09, -1.669],
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r77", "seats": [0] }
+      ]
+    },
+    {
+      "label": "10",
+      "isFixed": false,
+      "position": [-4.116, 1.91, -3.349],
+      "attachNode": "wing_r",
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r77", "seats": [0] }
+      ]
+    },
+    {
+      "label": "11",
+      "isFixed": false,
+      "position": [-5.866, 1.81, -4.379],
+      "attachNode": "wing_r",
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r73", "seats": [0] }
+      ]
+    },
+    {
+      "label": "12",
+      "isFixed": false,
+      "position": [-6.856, 1.85, -4.909],
+      "attachNode": "wing_r",
+      "creativePopulatePylonIndex": 0,
+      "pylons": [
+        { "inherit": "core/simple", "weapon": "core/r73", "seats": [0] }
+      ]
+    }
+    
+  ],
+  "landingGear": {
+    "travelSeconds": 3,
+    "transitionSounds": "core/landing_gear",
+    "animations": [
+      { "name": "frontLandingGearUp", "multiplier": 1.25 },
+      { "name": "leftLandingGearUp", "multiplier": 1.25 },
+      { "name": "rightLandingGearUp", "multiplier": 1.25 },
+      "gearDoors"
+    ]
+  },
+  "tailHook": {
+    "travelSeconds": 1.5,
+    "transitionSounds": "core/vtol_small",
+    "animations": ["hookDown"]
+  },
+  "wingFold": {
+    "travelSeconds": 8,
+    "transitionSounds": "core/vtol_heavy",
+    "animations": ["leftFrontWingUp", "rightFrontWingUp", "leftRearWingUp", "rightRearWingUp"]
+  },
+  "externalLights": [
+    { "position": [6.809, 2.021, -5.345], "color": [1, 0.5, 0.5], "attachNode": "wing_l" },
+    { "position": [-6.809, 2.021, -5.345], "color": [0.5, 1, 0.5], "attachNode": "wing_r" },
+    { "position": [1.565, 5.45, -7.589], "color": [1, 1, 1] },
+    { "position": [-1.565, 5.45, -7.589], "color": [1, 1, 1] }
+  ],
+  "baroAltimeter": "internal/default",
+  "radioAltimeter": "internal/default",
+  "radar": {
+    "inherit": "core/su33",
+    "failedAlertSound": "alerts.russki.radar_failure",
+    "failedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+  },
+  "rwr": "internal/russki_rwr",
+  "cms": {
+    "max": 192,
+    "dispensePositions": [
+      { "position": [0.17, 2.44, -8.8], "vector": [0.1, 1, -0.1], "speed": 20 },
+      { "position": [-0.17, 2.44, -8.8], "vector": [-0.1, 1, -0.1], "speed": 20 }
+    ]
+  },
+  "map": "internal/modern",
+  "waypoints": { "max": 50 },
+  "autopilot": {
+    "modes": ["ALT_HOLD", "ROLL_HOLD"],
+    "enableSounds": [{ "sound": "alerts.russki.autopilot" }],
+    "disableSounds": [{ "sound": "alerts.russki.manual_control" }]
+  },
+
+  // Effects
+  "distantAirSounds": "internal/fighter",
+  "windSounds": ["core/aircraft_1_ext", "core/aircraft_2_in"],
+  "angleOfAttackShakers": ["core/default"],
+  "angleOfAttackSounds": ["core/turbulence_1_in", "core/cockpit_shake_2_in"],
+  "groundMoveShakers": ["core/default"],
+  "altitudeAlerts": "core/russki",
+  "angleOfAttackAlerts": ["core/russki"],
+  "fuelAlerts": "core/russki",
+  "gearNotDownAlerts": ["core/russki"],
+  "gearNotUpAlerts": ["core/russki"],
+  "gForceAlerts": ["core/russki"],
+  "pullUpAlerts": "core/russki",
+  "shootCueAlerts": [{ "sound": "alerts.russki.launch" }],
+  "gForceBreathing": true
+}

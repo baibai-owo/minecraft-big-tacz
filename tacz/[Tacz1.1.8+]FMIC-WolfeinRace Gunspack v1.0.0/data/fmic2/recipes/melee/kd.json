@@ -1,0 +1,35 @@
+{
+  "materials": [
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "fmic:fam"
+        }
+      },
+      "count": 40
+    },
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "fmic:fmc"
+        }
+      },
+      "count": 6
+    }
+  ],
+  "result": {
+    "type": "custom",
+    "group": "lrtactical:melee",
+    "item": {
+      "item": "lrtactical:melee",
+      "nbt": {
+        "MeleeWeaponId": "fmic:kd"
+      }
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

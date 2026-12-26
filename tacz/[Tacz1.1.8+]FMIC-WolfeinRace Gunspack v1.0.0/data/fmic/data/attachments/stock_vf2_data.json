@@ -1,0 +1,20 @@
+{
+  "weight": 0.17,
+  "ads": {
+    "multiplier": 0.92
+  },
+  // 后坐力配置（新方法）
+   "recoil": {
+  // 水平后坐力配置
+   "yaw": {
+	"addend": -0.07
+	},
+  // 垂直后坐力配置
+   "pitch": {
+	"percent": -0.1
+	}
+   },
+  "aim_inaccuracy": {
+    "multiplier": 1.02
+  }
+}

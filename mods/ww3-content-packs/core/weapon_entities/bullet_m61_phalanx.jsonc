@@ -1,0 +1,27 @@
+// 20mm high explosive tracer round fired by Phalanx CIWS.
+{
+  "type": "BULLET",
+  "displayName": "M61 20mm HE Round",
+  "shortName": "M61 Round",
+  "radarDetectionType": "NONE",
+  "model": "weapons/bullet_tracer_red",
+  "maxAliveTicks": 60,
+  "shootVelocity": 130,
+  "drag": 0.1,
+  "gravity": 0.6,
+  "hitDamage": 20,
+  "triggerWarheadOnTimeout": true,
+  "programmableTimingFuse": true,
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "TINY",
+      "breakBlocksRadius": 1,
+      "damageRadius": 9,
+      "maxDamage": 40
+    }
+  },
+  "tracerParticles": [
+    { "position": [0, 0, 0], "color": [1, 0.75, 0.75] }
+  ]
+}

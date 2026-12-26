@@ -1,0 +1,23 @@
+{
+  "name": "MIM-23 Hawk Missile",
+  "description": "Surface-to-air missile",
+  "hasDurability": false,
+  "maxCount": 16,
+  "modelType": "CUSTOM",
+  "model": "weapons/mim23",
+  "display": {
+    "gui": { "translation": [-3.5, -2.25, 0.0], "rotation": [160.0, 225.0, 0.0], "scale": 0.24 },
+    "ground": { "translation": [1.9, 2.6, 2.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.24 },
+    "fixed": { "translation": [0.0, 1.0, 0.0], "rotation": [90.0, 0.0, 90.0], "scale": 0.24 },
+    "firstPersonLeftHand": { "translation": [8.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.24 },
+    "firstPersonRightHand": { "translation": [0.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.24 },
+    "thirdPersonLeftHand": { "translation": [3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.24 },
+    "thirdPersonRightHand": { "translation": [-3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.24 }
+  },
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

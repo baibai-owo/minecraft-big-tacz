@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "M60 Machine Gun",
+  "shortName": "M60 Machine Gun",
+  "item": "ww3:762mm_ammo",
+  "weaponEntityID": "bullet_762"
+}

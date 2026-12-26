@@ -1,0 +1,61 @@
+{
+  "model": "fmic:gun/fm253_geo",
+  "texture": "fmic:gun/uv/fm253",
+  "slot": "fmic:gun/slot/fm253",
+  "hud": "fmic:gun/hud/fm253",
+  "animation": "fmic:fm253",
+  // 指定使用缺省动画，可为空。如果上文指定的动画文件里缺少某个动画，如 draw 动画，则会从缺省动画拷贝。
+  // 值可为 rifle、pistol
+  "use_default_animation": "rifle",
+  // 第三人称动画，硬编码，只能选择已有类型，默认只有 default
+  "third_person_animation": "default",
+  // 第三人称动画，安装 player animator 模组后才会显示
+  "player_animator_3rd": "tacz:minigun.player_animation",
+  "state_machine": "tacz:taurus500_state_machine",
+  // 第三人称动画锁定手臂位置，默认 false
+  "3rd_fixed_hand": true,
+  "transform": {
+    "scale": {
+      "thirdperson": [0.6, 0.6, 0.6],
+      "ground": [0.6, 0.6, 0.6],
+      "fixed": [1.0, 1.0, 1.0]
+    }
+  },
+  "muzzle_flash": {
+    "texture": "fmic:flash/fmic_muzzle_flash_na1",
+    "scale": 2
+  },
+  "shell": {
+    "initial_velocity": [5, 2, 1],
+    "random_velocity": [1, 1, 0.25],
+    "acceleration": [0.0, -10, 0.0],
+    "angular_velocity": [360, -1200, 90],
+    "living_time": 1.0
+  },
+  "laser": {
+    // 默认的镭射颜色 default laser color, 0x = #
+    "default_color": "0xff371c",
+    // 是否允许在改装界面自定义该镭射的颜色 can be customized
+    "can_edit": true,
+    // 激光的长度（因为是渐变，末端可能实际完全看不见）laser length
+    "length": 75
+  },
+  "sounds": {
+    "shoot": "fmic:fmic_guns/fm253_shoot2",
+    "shoot_3p": "fmic:fmic_guns/fm253_shoot2",
+    "draw": "fmic:mini/mini_draw",
+    "put_away": "fmic:mini/mini_put_away",
+    "reload_empty": "fmic:mini/mini_reload_empty",
+    "reload_tactical": "fmic:mini/mini_reload_tactical",
+    "inspect": "fmic:mini/mini_inspect",
+    "head_hit": "fmic:fmic_hit1",
+    "flesh_hit": "fmic:fmic_hit2",
+	"kill": "fmic:fmic_kill2",
+    "inspect_empty": "fmic:mini/mini_inspect_empty"
+    //"dry_fire": "cib:dry_fire",
+    //"fire_select": "cib:fire_select",
+    //"head_hit": "cib:head_hit",
+    //"flesh_hit": "cib:flesh_hit",
+    //"kill": "cib:kill"
+  }
+}

@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.hac_he.name",
+	"tooltip": "fmic.attachment.hac_he.tooltip",
+	"display": "fmic:hac_he_display",
+	"data": "fmic:hac_he_data",
+	"type": "muzzle",
+    "sort": 24106
+}

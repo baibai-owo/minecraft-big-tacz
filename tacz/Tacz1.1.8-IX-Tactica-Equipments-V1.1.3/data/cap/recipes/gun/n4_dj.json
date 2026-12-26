@@ -1,0 +1,25 @@
+{
+  "materials": [
+	{
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:b"
+        }
+      },
+      "count": 20 
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "cap:n4_dj",
+    "attachments": {
+    "scope": "cap:sight_exp3_g33_ut_ogl_f",
+    "stock": "cap:stock_moe_b",
+    "grip": "cap:grip_bcm_dg",
+"extended_mag": "tacz:extended_mag_2"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

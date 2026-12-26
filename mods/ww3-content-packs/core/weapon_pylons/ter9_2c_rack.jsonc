@@ -1,0 +1,10 @@
+// TER-9/A tripple ejector rack (x3)
+{
+  "type": "RACK",
+  "weapon": "core/gbu38",
+  "renderEntityID": "ter9_rack",
+  "points": [
+    { "position": [0.165, -0.23, 0.2], "connectDirection": [1, 0, 0], "ejectDirection": [0, -1, 0], "ejectSpeed": 4.0 },
+    { "position": [-0.165, -0.23, 0.2], "connectDirection": [-1, 0, 0], "ejectDirection": [0, -1, 0], "ejectSpeed": 4.0 }
+  ]
+}

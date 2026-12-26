@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+  "item": "tacz:ammo",
+    "nbt":{
+      "AmmoId": "cap:a"
+    }
+  },
+  "pattern": [
+    "CCC",
+    "AIA",
+    "BBB"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:paper"
+    },
+    "A": {
+      "item": "minecraft:clay_ball"
+    },
+    "B": {
+      "tag": "forge:ingots/iron"
+    },
+    "I": {
+      "tag": "forge:gems/quartz"
+    }
+  }
+}

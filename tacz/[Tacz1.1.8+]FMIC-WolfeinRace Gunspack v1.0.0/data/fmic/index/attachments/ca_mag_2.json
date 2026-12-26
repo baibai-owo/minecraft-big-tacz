@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.ca_mag_2.name",
+	"tooltip": "fmic.attachment.ca_mag.tooltip",
+	"display": "fmic:ca_mag_2_display",
+	"data": "fmic:ca_mag_2_data",
+	"type": "extended_mag",
+    "sort": 24105
+}

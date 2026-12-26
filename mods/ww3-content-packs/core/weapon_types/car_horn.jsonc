@@ -1,0 +1,43 @@
+{
+  "type": "HORN",
+  "displayName": "Horn",
+  "shortName": "Horn",
+  "hornSounds": [
+    {
+      "looping": false,
+      "loopSoundExt": "horns.sedan_ext",
+      "loopSoundIn": "horns.sedan_in",
+      "volumeExt": 1,
+      "volumeIn": 1,
+      "pitchExt": 1,
+      "pitchIn": 1,
+      "fadeInTicks": 1,
+      "fadeOutTicks": 1,
+      "hearRange": 120
+    },
+    {
+      "looping": false,
+      "loopSoundExt": "horns.sedan2_ext",
+      "loopSoundIn": "horns.sedan2_in",
+      "volumeExt": 1,
+      "volumeIn": 1,
+      "pitchExt": 1,
+      "pitchIn": 1,
+      "fadeInTicks": 1,
+      "fadeOutTicks": 1,
+      "hearRange": 200
+    },
+    {
+      "looping": false,
+      "loopSoundExt": "horns.out_of_my_way_ext",
+      "loopSoundIn": "horns.out_of_my_way_in",
+      "volumeExt": 1,
+      "volumeIn": 1,
+      "pitchExt": 1,
+      "pitchIn": 1,
+      "fadeInTicks": 1,
+      "fadeOutTicks": 1,
+      "hearRange": 200
+    }
+  ]
+}

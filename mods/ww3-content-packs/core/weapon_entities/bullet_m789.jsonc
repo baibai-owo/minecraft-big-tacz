@@ -1,0 +1,22 @@
+// 30mm high explosive round fired by AH-64's chain gun.
+{
+  "type": "BULLET",
+  "displayName": "M789 30mm HE Round",
+  "shortName": "M789 Round",
+  "radarDetectionType": "NONE",
+  "model": "weapons/bullet_tracer_yellow",
+  "maxAliveTicks": 60,
+  "shootVelocity": 120,
+  "drag": 0.1,
+  "gravity": 0.6,
+  "hitDamage": 15,
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "TINY",
+      "breakBlocksRadius": 1,
+      "damageRadius": 9,
+      "maxDamage": 40
+    }
+  }
+}

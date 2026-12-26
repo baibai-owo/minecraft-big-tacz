@@ -1,0 +1,108 @@
+{
+  "type": "MUNITION",
+  "displayName": "AGM-114L Hellfire",
+  "shortName": "AGM114L",
+  "model": "weapons/agm114l",
+  "connectPosition": [0, 0.265, 0],
+  "shootVelocity": 0,
+  "hitDamage": 90,
+  "smokeMotor": true,
+  "body": {
+    "mass": 49,
+    "centerOfMass": [0, 0.11, 0],
+    "visualCenter": [0, 0.11, 0],
+    "boundingCenter": [0, 0.11, 0],
+    "boundingBox": [0.4, 0.4, 1.0],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.75,
+      "thrustCoef": 1.8,
+      "guidedVelocityTurnDegreesPerSecond": 10.0,
+      "guidedOrientationTurnDegreesPerSecond": 15.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.11, 0.0], "box": [0.11, 0.11, 0.89] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 2,
+      "damageRadius": 16,
+      "maxDamage": 120
+    }
+  },
+  "proximityFuse": {
+    "armDelaySeconds": 2,
+    "radius": 8
+  },
+  "engines": [{
+    "position": [0, 0, -1.5],
+    "afterburnerEffect": {
+      "inherit": "internal/missile",
+      "position": [0, 0, 0]
+    },
+    "runSeconds": 2.5,
+    "ignitionDelaySeconds": 0,
+    "startupSeconds": 0.1,
+    "shutdownSeconds": 0.25,
+    "startupSounds": [
+      {
+        "sound": "engines.missile.launch_1",
+        "isExternal": true,
+        "hearRange": 250,
+        "volume": 1
+      }
+    ],
+    "loopSounds": [
+      {
+        "sound": "engines.missile.afterburner_ext",
+        "isExternal": true,
+        "hearRange": 300,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.8,
+        "volumeFadeIn": "range(x, 0, 0.8)",
+        "volumeFadeOut": "range(x, 0, 0.8)",
+        "pitch": 1,
+        "pitchFadeIn": 1,
+        "pitchFadeOut": 1
+      }
+    ]
+  }],
+  "guidance": {
+    "type": "ACTIVE_RADAR",
+    "maxFlightSeconds": 15,
+    "divergingTargetSelfDestruct": {},
+    "leadComputing": {},
+    "goesActiveAtRange": 800,
+    "canUseDatalinkTracks": false,
+    "launchBehavior": {
+      "unguidedSeconds": 0.2,
+      "loft": {
+        "pitchDegrees": 30,
+        "durationSeconds": 2.5,
+        "abortRange": 250
+      }
+    },
+    "seeker": {
+      "canDetect": ["GROUND_VEHICLE", "WATERCRAFT", "AIRCRAFT"],
+      "maxRange": 800,
+      "rwrRange": 1000,
+      "radarConeDegrees": 20,
+      "minDecoyChance": 0.5,
+      "maxDecoyChance": 0.75,
+      "decoyedReacquireTargetChance": 0.25,
+      "emitterID": "agm114l",
+      "emitterSymbol": "M",
+      "emitterLethality": 4
+    }
+  },
+  "distantAirSounds": "internal/missile_1",
+  "windSounds": ["core/missile_ext"],
+  "shootSounds": [
+    { "sound": "weapons.missile_medium_ext", "isExternal": true, "hearRange": 200, "pitchRandom": 0.1 },
+    { "sound": "weapons.rocket_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

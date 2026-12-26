@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "M40 Grenade Launcher",
+  "shortName": "M40 Grenade Launcher",
+  "item": "ww3:m40_grenade_ammo",
+  "weaponEntityID": "m40_grenade"
+}

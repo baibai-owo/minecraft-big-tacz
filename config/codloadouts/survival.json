@@ -1,0 +1,47 @@
+{
+  "_info": "CODLoadouts SURVIVAL numbers. Reload with /codloadout survivalconfig reload. perkChargeSeconds = seconds of use a fresh perk lasts; idleDrain = drain speed when nothing is happening (1.0 = same as in action).",
+  "configVersion": 2,
+  "perkChargeSeconds": 2400,
+  "wildcardChargeSeconds": 2400,
+  "idleDrain": 0.25,
+  "combatSeconds": 15,
+  "threatRadius": 24,
+  "moveWeaponsToHotbar": true,
+  "perkCost": {
+    "awareness": 1.2,
+    "dead_silence": 1.0,
+    "engineer": 1.3,
+    "ghost": 1.2,
+    "hard_wired": 1.2,
+    "scavenger": 0.9,
+    "sixth_sense": 1.1
+  },
+  "scavenger": {
+    "bagChance": 0.3,
+    "bagChanceTough": 0.55,
+    "toughHealth": 40.0,
+    "bagChanceBoss": 1.0,
+    "fractionWeights": [
+      45.0,
+      30.0,
+      17.0,
+      8.0
+    ],
+    "secondaryAmmoFactor": 0.6,
+    "equipmentChance": 0.06
+  },
+  "perks": {
+    "blindEyeSigmaDeg": 7.0,
+    "blindEyeMaxDeg": 20.0,
+    "afterburnerFraction": 0.75,
+    "afterburnerTicks": 60,
+    "overclockMult": 1.3,
+    "anteUpChanceRespawn": 0.5,
+    "anteUpChanceWake": 0.35,
+    "anteUpWakeCooldownSeconds": 300,
+    "anteUpMagazines": 2,
+    "coldBloodedRange": 4.0,
+    "coldBloodedSneakRange": 2.0,
+    "blastKnockbackKept": 0.1
+  }
+}

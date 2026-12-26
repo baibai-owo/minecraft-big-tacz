@@ -1,0 +1,35 @@
+{
+  "type": "MUNITION",
+  "displayName": "Mk.84 Bomb",
+  "shortName": "MK84",
+  "model": "weapons/mk84",
+  "connectPosition": [0, 0.24, 0],
+  "body": {
+    "mass": 930,
+    "centerOfMass": [0, 0, 0],
+    "visualCenter": [0, 0, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.17, 0.225, 1.725],
+    "physics": {
+      "type": "KINEMATIC",
+      "dragCoef": 1.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.0, 0.0], "box": [0.085, 0.08, 1.615] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "LARGE",
+      "breakBlocksRadius": 16,
+      "damageRadius": 36,
+      "maxDamage": 300
+    }
+  },
+  "windSounds": ["core/munition_ext", "core/munition_whine_ext"],
+  "shootSounds": [
+    { "sound": "weapons.weapon_drop_ext", "isExternal": true, "hearRange": 100, "pitchRandom": 0.1 },
+    { "sound": "weapons.weapon_drop_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "MUNITION",
+  "displayName": "Mk.82 Bomb",
+  "shortName": "MK82",
+  "model": "weapons/mk82",
+  "shootVelocity": 0,
+  "hitDamage": 60,
+  "connectPosition": [0, 0.15, 0.14],
+  "body": {
+    "mass": 240,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0.25, 0],
+    "boundingBox": [0.25, 0.25, 1.5],
+    "physics": {
+      "type": "KINEMATIC",
+      "dragCoef": 1.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0, 0.25, 0], "box": [0.25, 0.25, 1.5] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 7,
+      "damageRadius": 20,
+      "maxDamage": 180
+    }
+  },
+  "windSounds": ["core/missile_ext"],
+  "shootSounds": [
+    { "sound": "weapons.weapon_drop_ext", "isExternal": true, "hearRange": 100, "pitchRandom": 0.1 },
+    { "sound": "weapons.weapon_drop_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

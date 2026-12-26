@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "BK-27 Cannon",
+  "shortName": "BK-27 Cannon",
+  "item": "ww3:27mm_bk_ammo",
+  "weaponEntityID": "bullet_bk27"
+}

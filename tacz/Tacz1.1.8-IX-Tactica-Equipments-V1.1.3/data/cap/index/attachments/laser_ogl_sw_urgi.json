@@ -1,0 +1,8 @@
+{
+  "hidden": true,
+  "name": "cap.attachment.laser_raidx_s_ix.name",
+  "display": "cap:laser_ogl_sw_urgi_display",
+  "tooltip": "cap.laser_ix.desc",
+  "data": "cap:laser_raidx_data",
+  "type": "laser"
+}

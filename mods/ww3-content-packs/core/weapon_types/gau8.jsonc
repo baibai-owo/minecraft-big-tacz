@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "GAU-8 Avenger",
+  "shortName": "GAU-8",
+  "item": "ww3:30mm_gau8_ammo",
+  "weaponEntityID": "bullet_gau8"
+}

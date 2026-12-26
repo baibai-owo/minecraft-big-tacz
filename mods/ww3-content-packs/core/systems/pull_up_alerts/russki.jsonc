@@ -1,0 +1,7 @@
+{
+  "sound": {
+    "sound": "alerts.russki.pull_up",
+    "priority": "HIGH"
+  },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 1.1 }
+}

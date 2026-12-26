@@ -1,0 +1,21 @@
+{
+  "type": "MUNITION",
+  "displayName": "Mk.83 Bomb",
+  "shortName": "mk84",
+  "model": "weapons/mk84",
+  "connectPosition": [0, 0.07, 0],
+  "body": {
+    "mass": 455,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.17, 0.225, 1.725],
+    "physics": {
+      "type": "KINEMATIC",
+      "dragCoef": 1.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.0, 0.0], "box": [0.085, 0.08, 1.615] }
+  ]
+}

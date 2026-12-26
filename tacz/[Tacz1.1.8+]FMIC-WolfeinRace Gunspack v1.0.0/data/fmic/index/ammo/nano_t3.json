@@ -1,0 +1,7 @@
+{
+  "name": "fmic.ammo.nano_t3.name",
+  "tooltip": "fmic.ammo.nano_t3.desc",
+  "display": "fmic:nano_t3_display",
+  // 堆叠数量
+  "stack_size": 20
+}

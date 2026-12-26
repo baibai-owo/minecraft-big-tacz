@@ -1,0 +1,12 @@
+{
+  "sound": {
+    "type": "COMPOUND",
+    "sounds": [
+      { "sound": "alerts.gripen.pull_up" },
+      { "sound": "alerts.gripen.pull_up" },
+      { "sound": "alerts.gripen.pull_up_conflict", "looping": true }
+    ],
+    "priority": "HIGH"
+  },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 0 }
+}

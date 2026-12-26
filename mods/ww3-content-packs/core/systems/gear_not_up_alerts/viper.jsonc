@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.viper.caution",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 2 },
+  "aboveSpeedMps": 50
+}

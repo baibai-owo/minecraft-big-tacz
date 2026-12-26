@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.tcm447.name",
+  "tooltip": "fmic.gun.tcm447.desc",
+  "display": "fmic:tcm447_display",
+  "data": "fmic:tcm447_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "mg",
+  "sort": 24100
+}

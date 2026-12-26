@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.generic.sink_rate",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 2 },
+  "aboveSpeedMps": 10
+}

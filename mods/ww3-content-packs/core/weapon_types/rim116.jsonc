@@ -1,0 +1,17 @@
+{
+  "type": "ACTIVE_RADAR_MISSILE",
+  "displayName": "RIM-116 RAM",
+  "shortName": "RIM-116",
+  "item": "ww3:rim116",
+  "weaponEntityID": "rim116",
+  "cooldownBetweenShotsSeconds": 1.5,
+   "dlzProvider": {
+    "mustBeInZoneToFire": false,
+    "baseMinRange": 100
+  },
+  "autoGunner": {
+    "type": "RADAR_MISSILE",
+    "requireLockSeconds": 1,
+    "delayBetweenShotsSeconds": 2.5
+  }
+}

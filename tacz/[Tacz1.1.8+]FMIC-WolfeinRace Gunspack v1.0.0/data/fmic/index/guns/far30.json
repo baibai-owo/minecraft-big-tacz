@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.far30.name",
+  "tooltip": "fmic.gun.far30.desc",
+  "display": "fmic:far30_display",
+  "data": "fmic:far30_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "rifle",
+  "sort": 24100
+}

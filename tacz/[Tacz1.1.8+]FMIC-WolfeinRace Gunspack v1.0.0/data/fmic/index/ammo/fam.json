@@ -1,0 +1,7 @@
+{
+  "name": "fmic.ammo.fam.name",
+  "tooltip": "fmic.ammo.fam.desc",
+  "display": "fmic:fam_display",
+  // 堆叠数量
+  "stack_size": 64
+}

@@ -1,0 +1,14 @@
+{
+  "sounds": [
+    [10, { "sound": "alerts.airbus.alt_10", "channel": "VOICE_3" }],
+    [20, { "sound": "alerts.airbus.alt_20", "channel": "VOICE_3" }],
+    [30, { "sound": "alerts.airbus.alt_30", "channel": "VOICE_3" }],
+    [40, { "sound": "alerts.airbus.alt_40", "channel": "VOICE_3" }],
+    [50, { "sound": "alerts.airbus.alt_50", "channel": "VOICE_3" }],
+    [100, { "sound": "alerts.airbus.alt_100", "channel": "VOICE_3" }],
+    [200, { "sound": "alerts.airbus.alt_200", "channel": "VOICE_3" }],
+    [300, { "sound": "alerts.airbus.alt_300", "channel": "VOICE_3" }],
+    [400, { "sound": "alerts.airbus.alt_400", "channel": "VOICE_3" }],
+    [500, { "sound": "alerts.airbus.alt_500", "channel": "VOICE_3" }]
+  ]
+}

@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.stock_ubs.name",
+	"tooltip": "fmic.attachment.stock_ubs.tooltip",
+	"display": "fmic:stock_ubs_display",
+	"data": "fmic:stock_ubs_data",
+	"type": "stock",
+    "sort": 24100
+}

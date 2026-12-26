@@ -1,0 +1,114 @@
+{
+  "type": "MUNITION",
+  "displayName": "FIM-92 Stinger",
+  "shortName": "fim92",
+  "model": { "id": "weapons/fim92", "renderOffset": [0, -0.72, 0] },
+  "connectPosition": [0, 0.075, 0],
+  "heatSignatureMultiplier": 0.3,
+  "shootVelocity": 30,
+  "hitDamage": 60,
+  "smokeMotor": true,
+  "body": {
+    "mass": 10,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.17, 0.225, 1.725],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.75,
+      "thrustCoef": 2.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0, 0.0], "box": [0.095, 0.095, 1.28] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 1,
+      "damageRadius": 10,
+      "maxDamage": 120
+    }
+  },
+  "proximityFuse": {
+    "armDelaySeconds": 2,
+    "radius": 8
+  },
+  "engines": [{
+    "position": [0, 0, -1.5],
+    "afterburnerEffect": {
+      "inherit": "internal/missile",
+      "position": [0, 0, 0]
+    },
+    "runSeconds": 3.5,
+    "ignitionDelaySeconds": 0.5,
+    "startupSeconds": 0.1,
+    "shutdownSeconds": 0.25,
+    "startupSounds": [
+      {
+        "sound": "weapons.stinger.missile_ext",
+        "isExternal": true,
+        "hearRange": 250,
+        "volume": 1
+      },
+      {
+        "sound": "weapons.missile_medium_in",
+        "isExternal": false,
+        "hearRange": 250,
+        "volume": 1
+      }
+    ],
+    "loopSounds": [
+      {
+        "sound": "engines.missile.afterburner_ext",
+        "isExternal": true,
+        "hearRange": 300,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.8,
+        "volumeFadeIn": "range(x, 0, 0.8)",
+        "volumeFadeOut": "range(x, 0, 0.8)",
+        "pitch": 1,
+        "pitchFadeIn": 1,
+        "pitchFadeOut": 1
+      }
+    ]
+  }],
+  "guidance": {
+    "type": "INFRARED",
+    "divergingTargetSelfDestruct": {},
+    "leadComputing": {},
+    "launchBehavior": {
+      "unguidedSeconds": 0.2,
+      "loft": {
+        "pitchDegrees": 20,
+        "durationSeconds": 2,
+        "abortRange": 400
+      }
+    },
+    "seeker": {
+      "outerSeekerFovDegrees": 10,
+    "innerSeekerFovDegrees": 5,
+    "innerSeekerRange": 70,
+    "outerSeekerRange": 1500,
+      "minIntensityToLock": 0.5,
+      "maxSeekerGimbleDegrees": 80,
+      "maxSeekerMoveDegreesPerSecond": 180,
+      "decoyFovDegrees": 2,
+      "decoyChance": 0.02
+    }
+  },
+  "timedAnimations": [{
+    "delaySeconds": 0.4,
+    "animateSeconds": 0.25,
+    "animations": ["wing"]
+  }],
+  "distantAirSounds": "internal/missile_1",
+  "windSounds": ["core/missile_ext"],
+  "shootSounds": [
+    { "sound": "weapons.rocket_ext", "isExternal": true, "hearRange": 250, "pitch": 1.3, "pitchRandom": 0.1 },
+    { "sound": "weapons.rocket_ext", "isExternal": false, "pitch": 1.3, "pitchRandom": 0.1 }
+  ]
+}

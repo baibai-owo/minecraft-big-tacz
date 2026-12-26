@@ -1,0 +1,50 @@
+{
+  "type": "RACK",
+  "weapon": "core/sa2_missile",
+  "points": [
+    { "position": [0, 0, 5], "direction": [0, 0, 1] }
+  ],
+  "maxStock": 4,
+  "reloadSeconds": 8,
+  "aim": {
+    "type": "RADAR_AND_HEAD",
+    "position": [0, -5.0, 0],
+    "length": 1.5,
+    "maxPitchDegrees": 25,
+    "minPitchDegrees": 0,
+    "maxYawDegrees": 180,
+    "minYawDegrees": -180,
+    "minLockPitchDegrees": 25,
+    "yawRate":  90,
+    "pitchRate": 15,
+    "xAxisAnimations": [{ "name": "VERTICLEAction", "startDegrees": 0, "endDegrees": 25 }],
+    "yAxisAnimations": [{ "name": "HORIZONTALAction", "startDegrees": -180, "endDegrees": 180 }],
+    "moveSounds": [
+      {
+        "sound": "foley.electric_motor_ext",
+        "isExternal": true,
+        "hearRange": 50,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      },
+      {
+        "sound": "foley.electric_motor_in",
+        "isExternal": false,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      }
+    ]
+  }
+}

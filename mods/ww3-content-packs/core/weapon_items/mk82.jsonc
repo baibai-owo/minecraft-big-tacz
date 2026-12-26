@@ -1,0 +1,23 @@
+{
+  "name": "Mk.82 Bomb",
+  "description": "A/G unguided bomb",
+  "hasDurability": false,
+  "maxCount": 16,
+  "modelType": "CUSTOM",
+  "model": "weapons/mk82",
+  "display": {
+    "gui": { "translation": [-5.5, -3.5, 0.0], "rotation": [160.0, 225.0, 0.0], "scale": 0.45 },
+    "ground": { "translation": [3.5, 3.0, 2.2], "rotation": [0.0, 0.0, 0.0], "scale": 0.45 },
+    "fixed": { "translation": [0.0, 1.0, 0.0], "rotation": [90.0, 0.0, 90.0], "scale": 0.45 },
+    "firstPersonLeftHand": { "translation": [8.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.45 },
+    "firstPersonRightHand": { "translation": [0.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.45 },
+    "thirdPersonLeftHand": { "translation": [3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.45 },
+    "thirdPersonRightHand": { "translation": [-3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.45 }
+  },
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

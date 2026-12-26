@@ -1,0 +1,92 @@
+{
+  "model": "fmic:gun/pm17x_geo",
+  "texture": "fmic:gun/uv/pm17x",
+  "hud": "fmic:gun/hud/pm17x",
+  "slot": "fmic:gun/slot/pm17x",
+  "animation": "fmic:pm17x",
+  "use_default_animation": "pistol",
+  "player_animator_3rd": "tacz:pistol_default.player_animation",
+  "transform": {
+    "scale": {
+      "thirdperson": [0.6, 0.6, 0.6],
+      "ground": [0.6, 0.6, 0.6],
+      "fixed": [1.2, 1.2, 1.2]
+    }
+  },
+  "shell": {
+    "initial_velocity": [3.5, 4.0, -6],
+    "random_velocity": [1, 2, 4],
+    "acceleration": [0.0, -20, 0.0],
+    "angular_velocity": [360, -1200, 360],
+    "living_time": 1.0
+  },
+  "muzzle_flash": {
+    "texture": "fmic:flash/fmic_muzzle_flash_na1",
+    "scale": 0.4
+  },
+  "text_show": {
+    // 作用的组名，该组的旋转点决定文本的位置和朝向
+    "ammotext": {
+      // 文本缩放，默认大小对于 BlockBench 里的 1
+      "scale": 0.6,
+      // 对齐方式：right，center，left
+      "align": "right",
+      // 阴影
+      "shadow": false,
+      // 文本颜色
+      "color": "#ff5638",
+      // 亮度：1-15
+      "light": 15,
+      // 本地化，且支持PlaceholderAPI 风格的占位符
+      // 目前仅支持两个：%player_name% %ammo_count%
+      "text": "%ammo_count%"
+    },
+    // 作用的组名，该组的旋转点决定文本的位置和朝向
+    "ammotext2": {
+      // 文本缩放，默认大小对于 BlockBench 里的 1
+      "scale": 0.3,
+      // 对齐方式：right，center，left
+      "align": "center",
+      // 阴影
+      "shadow": false,
+      // 文本颜色
+      "color": "#ff5638",
+      // 亮度：1-15
+      "light": 15,
+      // 本地化，且支持PlaceholderAPI 风格的占位符
+      // 目前仅支持两个：%player_name% %ammo_count%
+      "text": "%ammo_count%"
+    },
+    "nametext":{
+      "scale": 0.45,
+      "align": "right",
+      "shadow": false,
+      "color": "#ff5638",
+      "light": 15,
+      "text": "%player_name%"
+    }
+  },
+  "sounds": {
+    "draw": "tacz:b93r/b93r_draw",
+    "put_away": "tacz:b93r/b93r_put_away",
+    "shoot": "fmic:fmic_guns/pm17xshoot1",
+    "shoot_3p": "fmic:fmic_guns/pm17xshoot1",
+    "head_hit": "fmic:fmic_hit1",
+    "flesh_hit": "fmic:fmic_hit2",
+	"kill": "fmic:fmic_kill2",
+    "silence": "tacz:b93r/b93r_silence",
+    "silence_3p": "tacz:b93r/b93r_silence_3p"
+  },
+  "offhand_show": {
+    "pos": [4, 13, -1],
+    "rotate": [-90, -35, 90],
+    "scale": [0.5, 0.5, 0.5]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [-5, 13, -1],
+      "rotate": [-90, -35, 90],
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

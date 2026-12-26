@@ -1,0 +1,148 @@
+{
+  "displayName": "Nissan Skyline GT-R (R32)",
+  "shortName": "BNR32 RWD",
+  "description": "BNR32 (Godzilla)",
+  "category": "GROUND_VEHICLE",
+  "icon": "units/truck",
+  "models": [
+    { "id": "models/vehicles/bnr32/1", "name": "Red" },
+    { "id": "models/vehicles/bnr32/2", "name": "Blue" },
+    { "id": "models/vehicles/bnr32/3", "name": "Black" },
+    { "id": "models/vehicles/bnr32/4", "name": "White" }
+  ],
+  "maxHealth": 100,
+  "radarDetectionType": "GROUND_VEHICLE",
+  "heatSignatureMultiplier": 0.5,
+  "canFireWeaponsOnGround": true,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 32 },
+      { "item": "minecraft:glass_pane", "count": 8 },
+      { "item": "minecraft:redstone", "count": 4 }
+    ],
+    "count": 1
+  },
+  "display": {
+    "gui": { "translation": [0.3, -3.0, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.15 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.15 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.15 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.15 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.15 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.15 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.15 }
+  },
+  "body": {
+    "mass": 1430, // Real-world R32 GT-R curb weight ~1430 kg
+    "centerOfMass": [0, 0.3, -0.05],
+    "visualCenter": [0, 0.75, 0.1],
+    "boundingCenter": [0.0, 1.2, 0.0],
+    "boundingBox": [1.9, 1.2, 3.7],
+    "collisionDamageMultiplier": 0.25,
+    "physics": {
+      "type": "DRIVING",
+      "dragCoef": 0.73
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 1.75, 0.0], "box": [1.25, 0.25, 3.3] },
+    { "position": [0.0, 1.0, 0.0], "box": [1.0, 1.0, 3.1], "ignoreTerrain": true }
+  ],
+  "input": "internal/car",
+  "fuel": { "max": 260 },
+  "seats": [
+    {
+      "position": [0.5, 0.5, -0.2],
+      "dismount": [1.8, 0.5, -0.25],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/car",
+      "canHaveUnselectedWeapon": false
+    },
+    {
+      "position": [-0.5, 0.5, 0.1],
+      "dismount": [-1.8, 0.5, -0.25],
+      "canControl": false,
+      "canUseAvionics": false,
+      "overlay": "internal/car"
+    }
+  ],
+  "wheels": [
+    {
+      "position": [1.05, 0.316, 1.94],
+      "radius": 0.316,
+      "steeringDegrees": 40,
+      "driveFraction": 0,
+      "brakingForce": 120,
+      "baseResistance": 5,
+      "rollInfluence": 0.25,
+      "spinAnimations": ["frontLeftWheelSpin"],
+      "steeringAnimations": [{ "name": "frontLeftWheelTurn", "flip": true }]
+    },
+    {
+      "position": [-1.05, 0.316, 1.94],
+      "radius": 0.316,
+      "steeringDegrees": 40,
+      "driveFraction": 0,
+      "brakingForce": 120,
+      "baseResistance": 5,
+      "rollInfluence": 0.25,
+      "spinAnimations": ["frontRightWheelSpin"],
+      "steeringAnimations": [{ "name": "frontRightWheelTurn", "flip": true }]
+    },
+    {
+      "position": [1.05, 0.316, -1.77],
+      "radius": 0.316,
+      "driveFraction": 0.5,
+      "brakingForce": 120,
+      "driveGrip": 1.15,
+      "wheelspinMinGrip": 0.5,
+      "handbrakeForce": 150,
+      "handbrakeGrip": 0.25,
+      "baseResistance": 5,
+      "rollInfluence": 0.25,
+      "spinAnimations": ["rearLeftWheelSpin"]
+    },
+    {
+      "position": [-1.05, 0.316, -1.77],
+      "radius": 0.316,
+      "driveFraction": 0.5,
+      "brakingForce": 120,
+      "driveGrip": 1.15,
+      "wheelspinMinGrip": 0.5,
+      "handbrakeForce": 150,
+      "handbrakeGrip": 0.25,
+      "baseResistance": 5,
+      "rollInfluence": 0.25,
+      "spinAnimations": ["rearRightWheelSpin"]
+    }
+  ],
+  "wheelBraking": "internal/default",
+  "engines": [{
+    "inherit": "core/rb26dett",
+    "position": [0, 0.5, 1.5],
+    "startupSeconds": 1
+  }],
+  "autopilot": {
+    "modes": ["CRUISE_CONTROL"],
+    "enableSounds": [{ "sound": "alerts.chime_on", "channel": "VOICE_4" }],
+    "disableSounds": [{ "sound": "alerts.chime_off", "channel": "VOICE_4" }]
+  },
+  "weapons": [
+    {
+      "label": "Horn",
+      "isFixed": true,
+      "position": [0, 1.5, 6.0],
+      "pylons": [{ "type": "DUMMY", "weapon": "core/car_horn", "seats": [0] }]
+    }
+  ],
+  "windSounds": ["core/aircraft_1_ext", "core/aircraft_1_in"],
+  "gearShiftSounds": "internal/standard",
+  "exhausts": [
+    {
+      "positions": [-0.75, 0.5, -3.1],
+      "backfire": "internal/default"
+    }
+  ],
+  "startupCompleteSound": "alerts.car.startup",
+  "fuelAlerts": "core/truck"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "AIM-120C AMRAAM",
+  "description": "A/A active radar homing missile",
+  "hasDurability": false,
+  "maxCount": 16,
+  "modelType": "CUSTOM",
+  "model": "weapons/aim120",
+  "display": {
+    "gui": { "translation": [-3.5, -3.5, 0.0], "rotation": [160.0, 225.0, 0.0], "scale": 0.33 },
+    "ground": { "translation": [2.7, 2.8, 3.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.33 },
+    "fixed": { "translation": [0.0, 1.0, 0.0], "rotation": [90.0, 0.0, 90.0], "scale": 0.33 },
+    "firstPersonLeftHand": { "translation": [8.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.33 },
+    "firstPersonRightHand": { "translation": [0.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.33 },
+    "thirdPersonLeftHand": { "translation": [3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.33 },
+    "thirdPersonRightHand": { "translation": [-3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.33 }
+  },
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.muzzle_sl_knight.name",
+	"tooltip": "fmic.attachment.muzzle_sl_knight.tooltip",
+	"display": "fmic:muzzle_sl_knight_display",
+	"data": "fmic:muzzle_sl_knight_data",
+	"type": "muzzle",
+    "sort": 24100
+}

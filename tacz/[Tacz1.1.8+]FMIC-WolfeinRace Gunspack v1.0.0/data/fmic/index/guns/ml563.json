@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.ml563.name",
+  "tooltip": "fmic.gun.ml563.desc",
+  "display": "fmic:ml563_display",
+  "data": "fmic:ml563_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "rpg",
+  "sort": 24100
+}

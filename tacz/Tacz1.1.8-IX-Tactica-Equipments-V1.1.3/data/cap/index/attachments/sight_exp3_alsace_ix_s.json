@@ -1,0 +1,8 @@
+{
+  "hidden": false,
+  "name": "cap.attachment.sight_exp3_alsace_ix_s.name",
+  "display": "cap:sight_exp3_alsace_ix_s_display",
+  "tooltip": "cap.sight_ix.desc",
+  "data": "cap:sight_exp3_alsace_ix_data",
+  "type": "scope"
+}

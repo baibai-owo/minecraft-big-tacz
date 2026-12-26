@@ -1,0 +1,6 @@
+{
+  "sound": { "sound": "alerts.russki.maximum_g" },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 2 },
+  "minG": 9,
+  "warning": "Over G"
+}

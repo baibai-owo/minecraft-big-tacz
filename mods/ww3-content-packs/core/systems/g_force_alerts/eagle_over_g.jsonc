@@ -1,0 +1,6 @@
+{
+  "sound": { "sound": "alerts.eagle.over_g", "channel": "VOICE_4" },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 1 },
+  "minG": 9,
+  "warning": "Over G"
+}

@@ -1,0 +1,50 @@
+{
+  "model": "fmic:gun/g45_geo",
+  "texture": "fmic:gun/uv/g45",
+  "hud": "fmic:gun/hud/g45",
+  "slot": "fmic:gun/slot/g45",
+  "animation": "fmic:g45",
+  "use_default_animation": "pistol",
+  "player_animator_3rd": "tacz:pistol_default.player_animation",
+  "transform": {
+    "scale": {
+      "thirdperson": [0.6, 0.6, 0.6],
+      "ground": [0.6, 0.6, 0.6],
+      "fixed": [1.2, 1.2, 1.2]
+    }
+  },
+  "shell": {
+    "initial_velocity": [5.0, 3.0, 1],
+    "random_velocity": [2.5, 2, 0.25],
+    "acceleration": [0.0, -20, 0.0],
+    "angular_velocity": [360, -960, 90],
+    "living_time": 1.0
+  },
+  "muzzle_flash": {
+    "texture": "fmic:flash/fmic_muzzle_flash_r",
+    "scale": 0.5
+  },
+  "sounds": {
+    "draw": "tacz:p320/p320_draw",
+    "put_away": "tacz:p320/p320_put_away",
+    "shoot": "fmic:fmic_guns/g45_shoot",
+    "shoot_3p": "tacz:p320/p320_shoot_3p",
+    "head_hit": "fmic:fmic_hit1",
+    "flesh_hit": "fmic:fmic_hit2",
+	"kill": "fmic:fmic_kill2",
+    "silence": "tacz:p320/p320_silence",
+    "silence_3p": "tacz:p320/p320_silence_3p"
+  },
+  "offhand_show": {
+    "pos": [4, 13, -1],
+    "rotate": [-90, -35, 90],
+    "scale": [0.5, 0.5, 0.5]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [-5, 13, -1],
+      "rotate": [-90, -35, 90],
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

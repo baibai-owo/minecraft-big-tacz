@@ -1,0 +1,18 @@
+
+#Call of Duty style mantling
+[mantle]
+	#OFF = disabled | MANUAL = on button press (Space) | AUTO = on button press and it also grabs ledges by itself while in the air.
+	#Allowed Values: OFF, MANUAL, AUTO
+	mode = "MANUAL"
+	#Maximum height (in blocks, from the feet) of a ledge that can be mantled. 2.3 = a bit above the head.
+	#Range: 1.2 ~ 3.0
+	maxHeight = 2.3
+	#Maximum distance (in blocks) the wall can be at to be grabbed.
+	#Range: 0.5 ~ 1.5
+	reach = 0.9
+	#Mantle speed (1.0 = normal; higher = faster).
+	#Range: 0.5 ~ 2.0
+	speed = 1.0
+	#If ParCool is installed, use ITS animations (vault / climb up) when mantling, without using its mechanics.
+	parcoolAnimations = true
+

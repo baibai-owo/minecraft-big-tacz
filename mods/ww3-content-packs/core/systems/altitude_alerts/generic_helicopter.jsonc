@@ -1,0 +1,13 @@
+{
+  "enableASL": true,
+  "soundASL": "alerts.generic.altitude",
+  "playerASL": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 1.1 },
+  "defaultASL": 500,
+  "enableASLByDefault": false,
+  
+  "enableAGL": true,
+  "soundAGL": "alerts.generic.altitude",
+  "playerAGL": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 1.1 },
+  "defaultAGL": 100,
+  "enableAGLByDefault": true
+}

@@ -1,0 +1,6 @@
+{
+  "name": "cap.attachment.scope_ptcag.name",
+  "display": "cap:scope_ptcag_display",
+  "data": "cap:scope_ptcag_data",
+  "type": "scope"
+}

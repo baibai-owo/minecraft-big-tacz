@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.sight_nano_v1.name",
+	"tooltip": "fmic.attachment.sight_nano_v1.tooltip",
+	"display": "fmic:sight_nano_v1_display",
+	"data": "fmic:sight_nano_v1_data",
+	"type": "scope",
+    "sort": 24100
+}

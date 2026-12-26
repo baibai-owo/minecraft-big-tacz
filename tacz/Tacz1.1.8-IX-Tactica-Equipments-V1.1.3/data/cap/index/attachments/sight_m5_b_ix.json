@@ -1,0 +1,8 @@
+{
+  "hidden": false,
+  "name": "cap.attachment.sight_m5_b_ix.name",
+  "display": "cap:sight_m5_b_ix_display",
+  "tooltip": "cap.sight_ix.desc",
+  "data": "cap:sight_m5_ix_data",
+  "type": "scope"
+}

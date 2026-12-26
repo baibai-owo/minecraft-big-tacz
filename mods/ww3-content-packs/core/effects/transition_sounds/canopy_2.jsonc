@@ -1,0 +1,14 @@
+{
+  "loopSoundExt": "foley.canopy_2.loop_ext",
+  "loopSoundIn": "foley.canopy_2.loop_in",
+  "startSoundExt": null,
+  "startSoundIn": null,
+  "stopSoundExt": "foley.canopy_2.stop_ext",
+  "stopSoundIn": "foley.canopy_2.stop_in",
+  "volumeExt": 1,
+  "volumeIn": 0.75,
+  "pitch": 1,
+  "pitchRandom": 0.1,
+  "hearRange": 50,
+  "fadeInTicks": 5
+}

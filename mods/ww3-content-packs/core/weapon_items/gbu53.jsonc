@@ -1,0 +1,23 @@
+{
+  "name": "GBU-53/B StormBreaker",
+  "description": "A/G GPS-guided bomb",
+  "hasDurability": false,
+  "maxCount": 16,
+  "modelType": "CUSTOM",
+  "model": "weapons/gbu53",
+  "display": {
+    "gui": { "translation": [-7.25, -5.0, 0.0], "rotation": [160.0, 225.0, 0.0], "scale": 0.6 },
+    "ground": { "translation": [4.7, 3.8, 4.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.6 },
+    "fixed": { "translation": [0.0, 1.0, 0.0], "rotation": [90.0, 0.0, 90.0], "scale": 0.6 },
+    "firstPersonLeftHand": { "translation": [8.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.6 },
+    "firstPersonRightHand": { "translation": [0.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.6 },
+    "thirdPersonLeftHand": { "translation": [3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.6 },
+    "thirdPersonRightHand": { "translation": [-3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.6 }
+  },
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

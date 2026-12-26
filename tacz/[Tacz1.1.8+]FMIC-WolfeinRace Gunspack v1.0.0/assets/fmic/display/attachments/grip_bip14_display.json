@@ -1,0 +1,13 @@
+{
+  "slot": "fmic:attachment/slot/grip_bip14",
+  "model": "fmic:attachment/grip_bip14_geo",
+  "texture": "fmic:attachment/uv/grip_pid14",
+//   "lod": {
+//          "model": "tacz:attachment/lod/laser_lopro",
+//          "texture": "tacz:attachment/lod/laser_lopro"
+//  },
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

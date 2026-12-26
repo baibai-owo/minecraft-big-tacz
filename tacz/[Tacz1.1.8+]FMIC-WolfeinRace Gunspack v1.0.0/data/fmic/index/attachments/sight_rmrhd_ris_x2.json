@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.sight_rmrhd_ris_x2.name",
+	"tooltip": "fmic.attachment.sight_rmrhd_ris_x2.tooltip",
+	"display": "fmic:sight_rmrhd_ris_x2_display",
+	"data": "fmic:sight_rmrhd_ris_data",
+	"type": "scope",
+    "sort": 24100
+}

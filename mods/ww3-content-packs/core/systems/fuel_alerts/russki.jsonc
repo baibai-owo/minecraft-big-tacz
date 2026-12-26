@@ -1,0 +1,8 @@
+{
+  "enableLow": true,
+  "soundLow": "alerts.russki.warning_fuel_low",
+  "playerLow": { "type": "FIXED_REPEAT", "repeatTimes": 1, "repeatEverySeconds": 1 },
+  "enableBingo": true,
+  "soundBingo": "alerts.russki.fuel_warning",
+  "playerBingo": { "type": "FIXED_REPEAT", "repeatTimes": 1, "repeatEverySeconds": 1 }
+}

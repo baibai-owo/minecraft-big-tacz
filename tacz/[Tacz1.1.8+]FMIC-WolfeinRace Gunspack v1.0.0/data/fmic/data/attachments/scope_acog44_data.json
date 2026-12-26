@@ -1,0 +1,16 @@
+{
+  "weight": 0.56,
+  "ads": {
+    "addend": 0.07
+  },
+  // 护甲穿透配置
+   "armor_ignore":{
+	"addend": 0.02
+  // "multiplier": 1.5
+   },
+  // 爆头配置
+   "head_shot":{
+	"addend": 0.06
+  // "multiplier": 1.5
+   }
+}

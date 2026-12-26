@@ -1,0 +1,14 @@
+{
+  "weight": 0.35,
+  "ads": {
+    "addend": -0.02
+   },
+    "extras": {        //由 Arcana 提供的特殊属性
+    "flashlight": {
+      "enable": true,
+      "luminance": 1.7,
+      "angle": 40.0,
+      "range": 60.0
+    }
+  }
+}

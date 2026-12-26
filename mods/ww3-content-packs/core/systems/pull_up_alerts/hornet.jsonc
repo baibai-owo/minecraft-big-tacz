@@ -1,0 +1,17 @@
+{
+  "sound": {
+    "sound": "alerts.hornet.pull_up",
+    "priority": "HIGH"
+  },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 1.5 },
+  "soundRollLeft": {
+    "sound": "alerts.hornet.roll_left",
+    "priority": "HIGH"
+  },
+  "playerRollLeft": { "type": "LOOPING", "repeatEverySeconds": 1.6 },
+  "soundRollRight": {
+    "sound": "alerts.hornet.roll_right",
+    "priority": "HIGH"
+  },
+  "playerRollRight": { "type": "LOOPING", "repeatEverySeconds": 1.6 }
+}

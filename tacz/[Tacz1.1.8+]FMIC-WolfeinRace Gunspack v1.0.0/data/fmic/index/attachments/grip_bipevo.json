@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.grip_bipevo.name",
+	"tooltip": "fmic.attachment.grip_bipevo.tooltip",
+	"display": "fmic:grip_bipevo_display",
+	"data": "fmic:grip_bipevo_data",
+	"type": "grip",
+    "sort": 24100
+}

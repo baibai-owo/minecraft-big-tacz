@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.fm253.name",
+  "tooltip": "fmic.gun.fm253.desc",
+  "display": "fmic:fm253_display",
+  "data": "fmic:fm253_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "mg",
+  "sort": 24100
+}

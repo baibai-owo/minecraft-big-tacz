@@ -1,0 +1,8 @@
+{
+  "sound": "engines.helicopter.rotor_ka_tail_plus_ext",
+  "isExternal": true,
+  "hearRange": 450,
+  "minIntensity": 0.1,
+  "volume": "range(x, 0, 1)",
+  "pitch": "range(x, 1, 1.05)"
+}

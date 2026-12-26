@@ -1,0 +1,7 @@
+{
+  "sound": {
+    "sound": "alerts.viper.pull_up",
+    "priority": "HIGH"
+  },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 0.75 }
+}

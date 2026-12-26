@@ -1,0 +1,23 @@
+{
+  "name": "FIM-92 Stinger Missile",
+  "description": "A/A infrared homing missile",
+  "hasDurability": false,
+  "maxCount": 4,
+  "modelType": "CUSTOM",
+  "model": "weapons/fim92",
+  "display": {
+    "gui": { "translation": [-6.0, -10.0, 0.0], "rotation": [160.0, 225.0, 0.0], "scale": 0.5 },
+    "ground": { "translation": [4.0, -2.0, 5.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.5 },
+    "fixed": { "translation": [0.0, 1.0, 0.0], "rotation": [90.0, 0.0, 90.0], "scale": 0.5 },
+    "firstPersonLeftHand": { "translation": [8.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.5 },
+    "firstPersonRightHand": { "translation": [0.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.5 },
+    "thirdPersonLeftHand": { "translation": [3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.5 },
+    "thirdPersonRightHand": { "translation": [-3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.5 }
+  },
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

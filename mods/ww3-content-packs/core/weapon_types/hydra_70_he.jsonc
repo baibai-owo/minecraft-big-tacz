@@ -1,0 +1,7 @@
+{
+  "type": "DUMB_ROCKET",
+  "displayName": "Hydra 70 Rockets (HE)",
+  "shortName": "Hydra 70",
+  "item": "ww3:hydra_70_he",
+  "weaponEntityID": "hydra_70_he"
+}

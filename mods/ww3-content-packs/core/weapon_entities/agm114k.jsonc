@@ -1,0 +1,93 @@
+{
+  "type": "MUNITION",
+  "displayName": "AGM-114K Hellfire",
+  "shortName": "AGM114K",
+  "model": "weapons/agm114k",
+  "connectPosition": [0, 0.1, 0],
+  "shootVelocity": 20,
+  "hitDamage": 60,
+  "smokeMotor": true,
+  "body": {
+    "mass": 45,
+    "centerOfMass": [0, 0.11, 0],
+    "visualCenter": [0, 0.11, 0],
+    "boundingCenter": [0, 0.11, 0],
+    "boundingBox": [0.4, 0.4, 1.0],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.75,
+      "thrustCoef": 1.5
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.11, 0.0], "box": [0.11, 0.11, 0.89] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 2,
+      "damageRadius": 16,
+      "maxDamage": 120
+    }
+  },
+  "proximityFuse": {
+    "armDelaySeconds": 2,
+    "radius": 8
+  },
+  "engines": [{
+    "position": [0, 0, -1.5],
+    "afterburnerEffect": {
+      "inherit": "internal/missile",
+      "position": [0, 0, 0]
+    },
+    "runSeconds": 5,
+    "ignitionDelaySeconds": 0.75,
+    "startupSeconds": 0.25,
+    "shutdownSeconds": 0.25,
+    "startupSounds": [
+      {
+        "sound": "engines.missile.launch_1",
+        "isExternal": true,
+        "hearRange": 250,
+        "volume": 1
+      }
+    ],
+    "loopSounds": [
+      {
+        "sound": "engines.missile.afterburner_ext",
+        "isExternal": true,
+        "hearRange": 300,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.8,
+        "volumeFadeIn": "range(x, 0, 0.8)",
+        "volumeFadeOut": "range(x, 0, 0.8)",
+        "pitch": 1,
+        "pitchFadeIn": 1,
+        "pitchFadeOut": 1
+      }
+    ]
+  }],
+  "guidance": {
+    "type": "ACTIVE_RADAR",
+    "divergingTargetSelfDestruct": {},
+    "leadComputing": {},
+    "goesActiveAtRange": 500,
+    "seeker": {
+      "canDetect": ["GROUND_VEHICLE", "WATERCRAFT", "AIRCRAFT"],
+      "maxRange": 1200,
+      "rwrRange": 1800,
+      "radarConeDegrees": 50,
+      "emitterID": "agm114k",
+      "emitterSymbol": "M",
+      "emitterLethality": 4
+    }
+  },
+  "distantAirSounds": "internal/missile_1",
+  "windSounds": ["core/missile_ext"],
+  "shootSounds": [
+    { "sound": "weapons.missile_medium_ext", "isExternal": true, "hearRange": 200, "pitchRandom": 0.1 },
+    { "sound": "weapons.rocket_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

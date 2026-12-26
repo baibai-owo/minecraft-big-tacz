@@ -1,0 +1,23 @@
+{
+  "name": "AGM-158 JASSM",
+  "description": "A/G cruise missile",
+  "hasDurability": false,
+  "maxCount": 16,
+  "modelType": "CUSTOM",
+  "model": "weapons/agm158",
+  "display": {
+    "gui": { "translation": [-3.5, -2.25, 0.0], "rotation": [160.0, 225.0, 0.0], "scale": 0.27 },
+    "ground": { "translation": [2.4, 2.2, 5.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.27 },
+    "fixed": { "translation": [0.0, 1.0, 0.0], "rotation": [90.0, 0.0, 90.0], "scale": 0.27 },
+    "firstPersonLeftHand": { "translation": [8.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.27 },
+    "firstPersonRightHand": { "translation": [0.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.27 },
+    "thirdPersonLeftHand": { "translation": [3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.27 },
+    "thirdPersonRightHand": { "translation": [-3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.27 }
+  },
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

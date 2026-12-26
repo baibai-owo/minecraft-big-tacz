@@ -1,0 +1,7 @@
+{
+  "type": "ACTIVE_RADAR_MISSILE",
+  "displayName": "AGM-114K Hellfire",
+  "shortName": "AGM-114K",
+  "item": "ww3:agm114k",
+  "weaponEntityID": "agm114k"
+}

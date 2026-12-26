@@ -1,0 +1,19 @@
+{
+  "materials": [
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:a"
+        }
+      },
+       "count": 6 
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "cap:stock_moe_b"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

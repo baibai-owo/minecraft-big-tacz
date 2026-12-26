@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "item": "tacz:workbench_a",
+    "nbt": {
+      "BlockId": "fmic:fmic_workbench1c"
+    }
+  },
+  "pattern": [
+    "ILI",
+    "LLL",
+    "BBB"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:redstone"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "B": {
+      "item": "minecraft:stone"
+    }
+  }
+}

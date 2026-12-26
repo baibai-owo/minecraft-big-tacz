@@ -1,0 +1,157 @@
+{
+  "displayName": "AH-6J Little Bird",
+  "shortName": "AH-6J",
+  "description": "Light attack helicopter",
+  "category": "HELICOPTER",
+  "icon": "vehicles/mi8",
+  "models": [
+    { "id": "models/helicopters/ah6/1", "name": "Default Livery" },
+    { "id": "models/helicopters/ah6/2", "name": "Camo" }
+  ],  
+  "maxHealth": 100,
+  "heatSignatureMultiplier": 1.0,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 64 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [1.0, -3.5, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.095 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.08 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.08 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.08 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.08 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.08 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.08 }
+  },
+  "body": {
+    "mass": 10000,
+    "centerOfMass": [0, 1, 0],
+    "visualCenter": [0, 1.5, 0],
+    "boundingCenter": [0.0, 3.0, -1.5], 
+    "boundingBox": [5.15, 3.0, 6.6],
+    "physics": "core/ah6"
+  },
+  "hitboxes": [
+    { "position": [-1.53738, 0.16848, 0.92664], "box": [0.0872525, 0.1591075, 1.9041575], "material": "SKID" },
+    { "position": [1.53738, 0.16848, 0.92664], "box": [0.0872525, 0.1591075, 1.9041575], "material": "SKID" },
+    { "position": [1.700595, 0.88451993, 0.22112998], "box": [0.64874804, 0.0256625, 0.3746725] },
+    { "position": [-1.700595, 0.88451993, 0.22112998], "box": [0.64874804, 0.0256625, 0.3746725] },
+    { "position": [0.0, 2.4745498, -4.438395], "box": [0.20529997, 0.20529997, 2.2839625], "rotate": [-5.0, 0.0, 0.0] },
+    { "position": [0.005265, 3.048435, -1.00035], "box": [0.24430698, 0.33361247, 1.137362], "rotate": [-3.05, 0.0, 0.0] },
+    { "position": [0.0, 1.7374499, -7.10775], "box": [0.20529997, 0.642589, 0.2822875] },
+    { "position": [0.0, 3.3696, -7.5184197], "box": [0.256625, 1.0265, 0.277155], "rotate": [-20.0, 0.0, 0.0] },
+    { "position": [0.01053, 4.20147, -8.0028], "box": [1.0111026, 0.10265, 0.16423999] },
+    { "position": [1.01088, 4.47525, -7.95015], "box": [0.1283125, 0.441395, 0.2617575] },
+    { "position": [-1.01088, 4.47525, -7.95015], "box": [0.1283125, 0.441395, 0.2617575] },
+    { "position": [0.005265, 1.7427149, -0.77922], "box": [1.0306059, 1.0049435, 0.363381] },
+    { "position": [0.0, 0.86872494, 0.26325], "box": [1.0726924, 0.071855, 0.65182745] },
+    { "position": [0.0, 1.8796049, 1.59003], "box": [1.0696131, 1.057295, 0.642589] },
+    { "position": [0.0, 2.9694598, 0.15795], "box": [1.04703, 0.18990248, 0.7647425] },
+    { "position": [0.4212, 1.7374499, -1.6848], "box": [0.26689, 1.001864, 0.75961], "rotate": [0.0, 30.25, 0.0] },
+    { "position": [-0.4212, 1.7374499, -1.6848], "box": [0.26689, 1.001864, 0.75961], "rotate": [0.0, -30.25, 0.0] },
+    { "position": [0.0, 1.647945, 2.56932], "box": [0.65182745, 0.769875, 0.318215] }
+  ],
+  "input": "internal/aircraft",
+  "fuel": { "max": 1000 },
+  "seats": [
+    {
+      "position": [0.45, 1.1, 1.26],
+      "dismount": [3, 2, 5.8],
+      "canControl": true,
+      "canUseAvionics": true,
+      "riderRenderScale": 0.9,
+      "overlay": "internal/gauge_helicopter"
+    },
+    {
+      "position": [-0.45, 1.1, 1.26],
+      "dismount": [3, 2, 5.8],
+      "canControl": true,
+      "canUseAvionics": true,
+      "riderRenderScale": 0.9,
+      "overlay": "internal/gauge_helicopter"
+    }
+  ],
+  "engines": [{
+    "inherit": "core/littlebird",
+    "spinAnimations": ["ROTOR", "TAIL"],
+    "damagedAlertSound": "alerts.helicopter.alert_slow",
+    "damagedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 4, "repeatEverySeconds": 1 },
+    "failedAlertSound": { "sound": "alerts.helicopter.engine_warning_2", "looping": true },
+    "failedAlertPlayer": { "type": "LOOPING", "repeatEverySeconds": 0 }
+  }],
+  "weapons": [
+    {
+      "label": "1L",
+      "position": [2.105, 0.727, 0.195],
+      "creativePopulatePylonIndex": 1,
+      "pylons": [
+        { "inherit": "core/stinger_pod", "seats": [0, 1] },
+        { "inherit": "core/hydra_rockets_pod", "seats": [0, 1] }
+      ]
+    },
+    {
+      "label": "2L",
+      "position": [1.485, 0.727, 0.195],
+      "creativePopulatePylonIndex": 1,
+      "pylons": [
+        { "inherit": "core/stinger_pod", "seats": [0, 1] },
+        { "inherit": "core/m134_minigun", "seats": [0, 1] },
+        { "inherit": "core/hydra_rockets_pod", "seats": [0, 1] }
+      ]
+    },
+    {
+      "label": "2R",
+      "position": [-1.485, 0.727, 0.195],
+      "creativePopulatePylonIndex": 1,
+      "pylons": [
+        { "inherit": "core/stinger_pod", "seats": [0, 1] },
+        { "inherit": "core/m134_minigun", "seats": [0, 1] },
+        { "inherit": "core/hydra_rockets_pod", "seats": [0, 1] }
+      ]
+    },
+    {
+      "label": "1R",
+      "position": [-2.105, 0.727, 0.195],
+      "creativePopulatePylonIndex": 1,
+      "pylons": [
+        { "inherit": "core/stinger_pod", "seats": [0, 1] },
+        { "inherit": "core/hydra_rockets_pod", "seats": [0, 1] }
+      ]
+    }
+  ],
+  "externalLights": [
+    { "position": [1.1, 4.173, -7.567], "color": [1, 1, 1], "radius": 0.15 },
+    { "position": [-1.1, 4.173, -7.567], "color": [1, 1, 1], "radius": 0.15 }
+  ],
+  "baroAltimeter": "internal/default",
+  "radioAltimeter": "internal/default",
+  "rwr": { "inherit": "internal/apr39", "overlay": "rwr_gauge" },
+  "cms": {
+    "max": 60,
+    "dispensePositions": [
+      { "position": [0.31, 1.42, -2.24], "vector": [1, 0.1, 0.1] },
+      { "position": [-0.31, 1.42, -2.24], "vector": [-1, 0.1, 0.1] }
+    ]
+  },
+  "waypoints": { "max": 10 },
+  "map": "internal/gauge",
+  "autopilot": { "modes": ["HOVER_HOLD"] },
+  "tgp": {
+    "seats": [0, 1],
+    "position": [0, 1.4, 2.81],
+    "failedAlertSound": "alerts.generic.caution",
+    "failedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 4 }
+  },
+  
+  // Effects
+  "distantAirSounds": "internal/helicopter",
+  "windSounds": ["core/helicopter_1_ext", "core/helicopter_1_in"],
+  "bladeslapSounds": ["core/helicopter_5_ext", "core/helicopter_5_in"],
+  "tailRotorSounds": ["core/littlebird_ext", "core/littlebird_in"],
+  "rotorDust": [{ "radius": 10 }],
+  "altitudeAlerts": "core/helicopter",
+  "fuelAlerts": "core/hornet",
+  "gForceShakers": ["core/helicopter"],
+  "gForceSounds": ["core/rotor_vibration_in", "core/cockpit_shake_1_in"]
+}

@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.hornet.caution",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 3 },
+  "aboveSpeedMps": 65
+}

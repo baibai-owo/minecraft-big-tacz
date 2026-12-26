@@ -1,0 +1,6 @@
+{
+  "sound": "foley.cockpit_shake_1_in",
+  "isExternal": false,
+  "volumeByGforce": "clamp(mul(sub(abs(x), 1.75), 1.1), 0, 1)",
+  "pitchByGforce": "1.1"
+}

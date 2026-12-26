@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.hac257.name",
+  "tooltip": "fmic.gun.hac257.desc",
+  "display": "fmic:hac257_display",
+  "data": "fmic:hac257_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "rpg",
+  "sort": 24100
+}

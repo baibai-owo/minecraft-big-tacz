@@ -1,0 +1,17 @@
+{
+  "sound": {
+    "sound": "alerts.harrier.pull_up",
+    "priority": "HIGH"
+  },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 1.1 },
+  "soundRollLeft": {
+    "sound": "alerts.harrier.roll_out",
+    "priority": "HIGH"
+  },
+  "playerRollLeft": { "type": "LOOPING", "repeatEverySeconds": 1.5 },
+  "soundRollRight": {
+    "sound": "alerts.harrier.roll_out",
+    "priority": "HIGH"
+  },
+  "playerRollRight": { "type": "LOOPING", "repeatEverySeconds": 1.5 }
+}

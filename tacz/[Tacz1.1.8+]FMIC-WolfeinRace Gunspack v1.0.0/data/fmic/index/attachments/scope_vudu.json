@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.scope_vudu.name",
+	"tooltip": "fmic.attachment.scope_vudu.tooltip",
+	"display": "fmic:scope_vudu_display",
+	"data": "fmic:scope_vudu_data",
+	"type": "scope",
+    "sort": 24100
+}

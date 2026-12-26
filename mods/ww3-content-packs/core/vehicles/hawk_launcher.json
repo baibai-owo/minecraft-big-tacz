@@ -1,0 +1,70 @@
+{
+  "displayName": "MIN-23 Hawk Launcher",
+  "shortName": "Hawk",
+  "description": "Medium-range air defense SAM launcher",
+  "category": "EMPLACEMENT",
+  "icon": "units/sam",
+  "models": [
+    { "id": "models/vehicles/hawk_launcher", "name": "Default Livery" }
+  ],
+  "maxHealth": 100,
+  "heatSignatureMultiplier": 0.1,
+  "isAirDefenseUnit": true,
+  "threatRingRadius": 3500,
+  "canFireWeaponsOnGround": true,
+  "showWeightWidget": false,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 64 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [-1.5, -3.0, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.15 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.15 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.15 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.15 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.15 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.15 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.15 }
+  },
+  "body": {
+    "mass": 1000,
+    "centerOfMass": [0, 2, 0],
+    "visualCenter": [0, 3, 0],
+    "boundingCenter": [0.0, 2.245, -0.5], 
+    "boundingBox": [3.25, 2.25, 3.25],
+    "physics": {
+      "type": "KINEMATIC"
+    }
+  },
+"hitboxes": [
+    { "position": [0.0, 2.5, 0.0], "box": [1.4, 2.5, 1.4] },
+    { "position": [0.0, 0.835, 0.05], "box": [1.487, 0.825, 1.625] },
+    { "position": [0.0, 3.05, 0.0], "box": [1.702, 0.875, 2.9] },
+    { "position": [2.35, 0.65, 2.1], "box": [0.8, 0.625, 0.625] },
+    { "position": [-2.3, 0.65, 2.1], "box": [0.8, 0.625, 0.625] },
+    { "position": [0.05, 0.7, -2.45], "box": [0.475, 0.7, 1.0] }
+  ],
+  "seats": [{
+    "position": [0, 0, 0],
+    "dismount": [2.5, 1, 0],
+    "cameraOffset": [0, 5, 0],
+    "canControl": false,
+    "canUseAvionics": false,
+    "canHaveUnselectedWeapon": false,
+    "defaultMuffleIntensity": 0,
+    "overlay": "internal/air_defense",
+    "maxHeadYawDegrees": 180,
+    "maxHeadPitchDegrees": 80
+  }],
+ "weapons": [
+    {
+      "label": "Missiles",
+      "isFixed": true,
+      "position": [0, 3.62, 0],
+      "pylons": [{ "inherit": "core/hawk_launcher", "seats": [0] }]
+    }
+  ],
+  "map": "internal/modern",
+  "radar": "core/hawk"
+}

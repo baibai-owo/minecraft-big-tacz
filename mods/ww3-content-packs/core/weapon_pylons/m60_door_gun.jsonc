@@ -1,0 +1,20 @@
+{
+  "type": "FIXED_GUN",
+  "weapon": "core/m60_gun",
+  "maxAmmo": 250,
+  "gunOptions": {
+    "shootEveryTick": 1,
+    "hasHeatLogic": true,
+    "heatPerShot": 1,
+    "coolPerTick": 1.5,
+    "recoilIntensity": 0.3,
+    "fireLoopSounds": [
+      { "sound": "weapons.m60_machine_gun.loop_ext", "isExternal": true, "hearRange": 300 },
+      { "sound": "weapons.m60_machine_gun.loop_in", "isExternal": false }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.m60_machine_gun.stop_ext", "isExternal": true, "hearRange": 300 },
+      { "sound": "weapons.m60_machine_gun.stop_in", "isExternal": false }
+    ]
+  }
+}

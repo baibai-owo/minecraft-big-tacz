@@ -1,0 +1,21 @@
+{
+  "type": "STATIC",
+  "displayName": "Hellfire Rack",
+  "shortName": "Hellfire Rack",
+  "model": "weapons/hellfire_rack",
+  "connectPosition": [0, 0, 0],
+   "body": {
+    "mass": 65,
+    "centerOfMass": [0, -0.2, 0],
+    "visualCenter": [0, -0.2, 0],
+    "boundingCenter": [0, -0.52, 0],
+    "boundingBox": [0.31, 0.52, 0.655],
+    "physics": {
+      "type": "KINEMATIC",
+      "dragCoef": 1.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, -0.52, 0.0], "box": [0.31, 0.52, 0.655] }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "type": "AIRPLANE",
+
+  // Thrust options
+  "thrustCoef": 0.3,
+  "thrustSpeeds": [
+    [0.0, 1.0],
+    [10.0, 1.0],
+    [200.0, 0.0]
+  ],
+  "slowReverseThrustMultiplier": 0.15,
+  "slowReverseThrustMaxSpeed": 5.0,
+
+  // Dynamic mass options
+  "fuelMassMultiplier": 0.1,
+  "storesMassMultiplier": 0.0,
+
+  // Drag options
+  "baseDragCoef": 0.8,
+  "inducedDragCoef": 1.0,
+  "gearDownDragMultiplier": 1.4,
+  "directionalDrag": { "forward": 1.0, "back": 2.0, "left": 4.0, "right": 4.0, "up": 3.5, "down": 3.5 },
+  "dragSpeeds": [
+    [0.0, 2.0],
+    [30.0, 1.0],
+    [70.0, 1.0],
+    [300.0, 10.0]
+  ],
+
+  // Angular drag options
+  "baseAngularDragCoef": 0.1,
+  "pitchDragMultiplier": 1.0,
+  "yawDragMultiplier": 1.0,
+  "rollDragMultiplier": 1.0,
+
+  // Lift options
+  "liftCoef": 1.96274,
+  "liftYawCoef": 1.33067,
+
+  // Angle of attack options
+  "criticalAOA": 15.0,
+  "maxAOA": 60.0,
+  "criticalYawAOA": 15.0,
+  "maxYawAOA": 60.0,
+  "baseAOA": 2.0,
+  "gearDownLiftMultiplier": 1.1,
+
+  // Control authority options
+  "authorityStartAtSpeed": 18.0,
+  "authorityFullAtSpeed": 25.0,
+  "pitchRate": 20.0,
+  "yawRate": 8.0,
+  "rollRate": 25.0,
+  "pitchOnsetRate": 0.05,
+  "yawOnsetRate": 0.07,
+  "rollOnsetRate": 0.05,
+  "controlDampFactor": 0.2,
+  "controlReversalFactor": 2.0,
+
+  // Yaw slip options
+  "yawSlipInputFactor": 0.75,
+  "maxYawInputFactor": 1.1,
+
+  // Stall forces options
+  "noseHeavyCoef": 0.0,
+  "noseHeavyStartSpeed": 10.0,
+  "noseHeavyEndSpeed": 40.0,
+
+  // Auto roll to center options
+  "rollRecenterEaseAngle": 10.0,
+
+  // Flight control system options
+  "fcsMaxAOA": 25.0,
+  "fcsMinAOA": -5.0,
+  "fcsAOABlendRange": 5.0,
+  "fcsAOAGain": 3.0,
+  "fcsMaxG": 9.0,
+  "fcsMinG": -3.0,
+  "fcsGBlendRange": 1.0,
+  "fcsGGain": 5.0,
+
+  // VTOL options
+  "vtolThrustCoef": 0.59,
+  "vtolDragMultiplier": 1.5,
+  "vtolMaxDegrees": 90.0,
+  "vtolDegreesStartAuthority": 30.0,
+  "vtolDegreesFullAuthority": 60.0,
+  "vtolStartAuthorityAtPower": 0.5,
+  "vtolMaxAuthorityAtPower": 0.75,
+  "vtolPitchRate": 20.0,
+  "vtolRollRate": 30.0,
+  "vtolYawRate": 20.0,
+  "vtolPitchRecenterEaseAngle": 0.0,
+  "vtolRollRecenterEaseAngle": 30.0,
+  "vtolPitchRecenterForce": 0.05,
+  "vtolYawRecenterForce": 0.015,
+  "vtolRollRecenterForce": 0.025
+}

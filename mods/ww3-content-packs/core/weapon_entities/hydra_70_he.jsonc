@@ -1,0 +1,43 @@
+{
+  "type": "MUNITION",
+  "displayName": "Hydra 70 Rocket",
+  "shortName": "Hydra 70",
+  "model": "weapons/hydra70",
+  "shootVelocity": 72,
+  "hitDamage": 60,
+  "smokeMotor": true,
+  "body": {
+    "mass": 10,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0.25, 0],
+    "boundingBox": [0.25, 0.25, 1.5],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.75,
+      "thrustCoef": 1.5
+    }
+  },
+  "hitboxes": [
+    { "position": [0, 0.25, 0], "box": [0.25, 0.25, 1.5] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "SMALL",
+      "breakBlocksRadius": 3,
+      "damageRadius": 16,
+      "maxDamage": 100
+    }
+  },
+  "timedAnimations": [{
+    "delaySeconds": 0.1,
+    "animateSeconds": 0.2,
+    "animations": ["fin_unfold"]
+  }],
+  "windSounds": ["core/missile_ext"],
+  "shootSounds": [
+    { "sound": "weapons.rocket_ext", "isExternal": true, "hearRange": 250, "pitchRandom": 0.1 },
+    { "sound": "weapons.rocket_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

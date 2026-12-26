@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.ra39.name",
+  "tooltip": "fmic.gun.ra39.desc",
+  "display": "fmic:ra39_display",
+  "data": "fmic:ra39_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "rifle",
+  "sort": 24100
+}

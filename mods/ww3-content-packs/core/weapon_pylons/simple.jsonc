@@ -1,0 +1,7 @@
+{
+  "type": "RACK",
+  "weapon": "core/mk82",
+  "points": [
+    { "position": [0, 0, 0], "direction": [0, 0, 1], "ejectDirection": [0, -1, 0], "ejectSpeed": 5.0 }
+  ]
+}

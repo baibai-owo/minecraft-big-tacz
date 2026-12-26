@@ -1,0 +1,28 @@
+{
+  "type": "INFRARED_MISSILE",
+  "displayName": "AIM-9M Sidewinder",
+  "shortName": "AIM-9M",
+  "item": "ww3:aim9m",
+  "weaponEntityID": "aim9m",
+  "cooldownBetweenShotsSeconds": 0.5,
+  "canLockBeforeLaunch": true,
+  "slaveToHelmet": false,
+  "slaveToRadar": true,
+  "slaveToTgp": true,
+  "muteHeatSoundsWhenUncaged": true,
+  "dlzProvider": {
+    "mustBeInZoneToFire": false,
+    "giveShootCue": false,
+    "baseMinRange": 75
+  },
+  "seekerSounds": [
+    { "sound": "weapons.sidewinder_cold_in", "isExternal": false, "volume": "clamp(sub(1, mul(x, 2)), 0, 0.8)" , "pitch": 1 },
+    { "sound": "weapons.sidewinder_hot_in", "isExternal": false, "volume": "clamp(x, 0, 1)", "pitch": "range(x, 0.8, 1.1)" },
+    { "sound": "weapons.sidewinder_cold_ext", "isExternal": true, "hearRange": 16, "volume": "clamp(sub(1, mul(x, 2)), 0, 0.5)", "pitch": 1 },
+    { "sound": "weapons.sidewinder_hot_ext", "isExternal": true, "hearRange": 16, "volume": "clamp(x, 0, 0.7)", "pitch": "range(x, 0.8, 1.1)" }
+  ],
+  "uncagedSounds": [
+    { "sound": "weapons.sidewinder_lock_in", "isExternal": false, "volume": 1, "pitch": 1 },
+    { "sound": "weapons.sidewinder_lock_ext", "isExternal": true, "hearRange": 20, "volume": 0.7, "pitch": 1 }
+  ]
+}

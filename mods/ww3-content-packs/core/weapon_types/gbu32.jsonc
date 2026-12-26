@@ -1,0 +1,8 @@
+{
+  "type": "GPS_MUNITION",
+  "displayName": "GBU-32 JDAM",
+  "shortName": "GBU-32",
+  "item": "ww3:gbu32",
+  "weaponEntityID": "gbu32",
+  "mustBeInZoneToFire": true
+}

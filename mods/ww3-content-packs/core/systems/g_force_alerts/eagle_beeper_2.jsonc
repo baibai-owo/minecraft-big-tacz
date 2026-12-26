@@ -1,0 +1,6 @@
+{
+  "sound": { "sound": "alerts.eagle.beeper_2", "channel": "VOICE_3", "looping": true },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 0 },
+  "minG": 7,
+  "maxG": 8
+}

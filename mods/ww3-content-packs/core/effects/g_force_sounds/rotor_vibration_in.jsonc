@@ -1,0 +1,6 @@
+{
+  "sound": "engines.helicopter.rotor_vibration_in",
+  "isExternal": false,
+  "volumeByGforce": "clamp(mul(sub(abs(x), 1.5), 0.75), 0, 0.5)",
+  "pitchByGforce": "add(1, mul(sub(abs(x), 1), 0.2))"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "30x173mm Mix Ammo",
+  "hasDurability": true,
+  "maxCount": 1200,
+  "modelType": "VANILLA_FLAT",
+  "texture": "item/30mm_ammo",
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

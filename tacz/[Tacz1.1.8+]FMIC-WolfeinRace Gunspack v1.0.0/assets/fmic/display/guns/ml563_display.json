@@ -1,0 +1,62 @@
+{
+  // 默认的模型，在包目录下的 models 文件夹中寻找，不可为空
+  "model": "fmic:gun/ml563_geo",
+  // 默认材质，不可为空
+  "texture": "fmic:gun/uv/ml563",
+  "hud": "fmic:gun/hud/ml563",
+  "slot": "fmic:gun/slot/ml563",
+  // 调用的动画名，会在包目录下的 animations 文件夹中寻找，不建议为空
+  "animation": "fmic:ml563",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  "transform": {
+    "scale": {
+      "thirdperson": [0.7, 0.7, 0.7],
+      "ground": [0.6, 0.6, 0.6],
+      "fixed": [1.5, 1.5, 1.5]
+    }
+  },
+  "ammo":{
+    "particle": {
+      // 名称，具体可选粒子可参考 wiki：https://minecraft.fandom.com/zh/wiki/%E7%B2%92%E5%AD%90
+      "name": "crimson_spore",
+      // 生成的区域，默认为 0 0 0
+      "delta": [
+        0,
+        0,
+        0
+      ],
+      // 速度，默认为0，必须至少为 0
+      "speed": 0.0,
+      // 粒子存在时间，单位 tick，默认为 20 tick
+      "life_time": 40,
+      // 粒子数量，当子弹速度过快时，可以增大此数量，能够填满子弹路径的空隙
+      "count": 50
+    }
+  },
+  "muzzle_flash": {
+    "texture": "fmic:flash/fmic_muzzle_flash_na1",
+    "scale": 2
+  },
+  "iron_zoom": 2,
+  "sounds": {
+    "shoot": "fmic:fmic_guns/nanorpg_shoot1",
+    "shoot_3p": "fmic:fmic_guns/nanorpg_shoot1",
+    "inspect": "tacz:rpg7/rpg7_inspect",
+    "inspect_empty": "tacz:rpg7/rpg7_inspect_empty",
+     "draw": "tacz:rpg7/rpg7_draw",
+    "put_away": "tacz:rpg7/rpg7_put_away"
+  },
+  "offhand_show": {
+    "pos": [0, 20, 5],
+    "rotate": [-20, 0, 30],
+    "scale": [0.5, 0.5, 0.5]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [-4, 24, 4],
+      "rotate": [-90, -5, -90],
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

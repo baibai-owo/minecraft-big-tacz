@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.na_mag_1.name",
+	"tooltip": "fmic.attachment.na_mag.tooltip",
+	"display": "fmic:na_mag_1_display",
+	"data": "fmic:na_mag_1_data",
+	"type": "extended_mag",
+    "sort": 24101
+}

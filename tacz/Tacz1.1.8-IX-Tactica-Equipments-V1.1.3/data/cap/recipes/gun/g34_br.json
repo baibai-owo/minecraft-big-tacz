@@ -1,0 +1,21 @@
+{
+  "materials": [
+	{
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:b"
+        }
+      },
+      "count": 8 
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "cap:g34_br",
+    "attachments": {
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

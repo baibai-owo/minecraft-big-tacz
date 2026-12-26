@@ -1,0 +1,58 @@
+{
+  "startupSeconds": 13,
+  "shutdownSeconds": 10,
+  "autoShutdownSeconds": 2,
+  "startupSounds": [
+    {
+      "sound": "engines.apu_1.start_ext",
+      "isExternal": true,
+      "hearRange": 100,
+      "volume": 0.5
+    },
+    {
+      "sound": "engines.apu_1.start_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "shutdownSounds": [
+    {
+      "sound": "engines.apu_1.stop_ext",
+      "isExternal": true,
+      "hearRange": 100,
+      "volume": 0.5
+    },
+    {
+      "sound": "engines.apu_1.stop_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.apu_1.loop_ext",
+      "isExternal": true,
+      "hearRange": 100,
+      "fadeInSeconds": 5,
+      "fadeOutSeconds": 3,
+      "volume": 0.5,
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": 1,
+      "pitchFadeIn": "range(x, 0.75, 1)",
+      "pitchFadeOut": "range(x, 0.4, 1)"
+    },
+    {
+      "sound": "engines.apu_1.loop_in",
+      "isExternal": false,
+      "fadeInSeconds": 5,
+      "fadeOutSeconds": 3,
+      "volume": 0.5,
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": 1,
+      "pitchFadeIn": "range(x, 0.75, 1)",
+      "pitchFadeOut": "range(x, 0.4, 1)"
+    }
+  ]
+}

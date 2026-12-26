@@ -1,0 +1,19 @@
+{
+  "materials": [
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:a"
+        }
+      },
+     "count": 3 
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "cap:muzzle_silencer_bc_ix"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

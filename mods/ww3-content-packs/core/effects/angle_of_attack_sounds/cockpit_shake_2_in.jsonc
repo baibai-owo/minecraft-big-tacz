@@ -1,0 +1,8 @@
+{
+  "sound": "foley.cockpit_shake_2_in",
+  "isExternal": false,
+  "volumeBySpeed": "clamp(div(sub(x, 5), 5), 0, 1)",
+  "volumeByAoa": "clamp(div(sub(abs(x), 5), 25), 0, 1)",
+  "pitchBySpeed": "1",
+  "pitchByAoa": "1"
+}

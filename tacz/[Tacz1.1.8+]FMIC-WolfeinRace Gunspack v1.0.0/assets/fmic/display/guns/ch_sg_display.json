@@ -1,0 +1,60 @@
+{
+  "model": "fmic:gun/ch_sg_geo",
+  "texture": "fmic:gun/uv/ch_sg",
+  "hud": "fmic:gun/hud/ch_sg",
+  "slot": "fmic:gun/slot/ch_sg",
+  "animation": "fmic:ch_sg",
+  "use_default_animation": "rifle",
+  "third_person_animation": "default",
+  // 弹药计量样式，可选值：”normal“(显示实际值)、”percent“(显示百分比)，默认为”normal“
+  "ammo_count_style": "percent",
+  "transform": {
+    "scale": {
+      "thirdperson": [0.6, 0.6, 0.6],
+      "ground": [0.6, 0.6, 0.6],
+      "fixed": [1.2, 1.2, 1.2]
+    }
+  },
+  "muzzle_flash": {
+    "texture": "fmic:flash/fmic_muzzle_flash_na",
+    "scale": 0.75
+  },
+  "shell": {
+    "initial_velocity": [5, 2, 1],
+    "random_velocity": [1, 1, 0.25],
+    "acceleration": [0.0, -10, 0.0],
+    "angular_velocity": [360, -1200, 90],
+    "living_time": 1.0
+  },
+  "sounds": {
+    "shoot": "fmic:fmic_guns/v239shoot",
+    "shoot_3p": "fmic:fmic_guns/v239shoot",
+    "silence": "fmic:fmic_guns/v239shoot",
+    "silence_3p": "fmic:fmic_guns/v239shoot",
+    "reload_empty": "tacz:aa12/aa12_reload_tactical",
+    "reload_tactical": "tacz:aa12/aa12_reload_tactical",
+    "inspect": "tacz:aa12/aa12_inspect",
+    "inspect_empty": "tacz:aa12/aa12_inspect",
+    "head_hit": "fmic:tris_hit1",
+    "flesh_hit": "fmic:tris_hit2",
+	"kill": "fmic:fmic_kill2",
+    "dry_fire": "fmic:emx_dw2",
+    "fire_select": "fmic:emx_mode",
+    "draw": "tacz:aa12/aa12_draw",
+    "put_away": "tacz:aa12/aa12_put_away",
+    "melee_push": "tacz:melee_stock/melee_stock_01",
+    "melee_stock": "tacz:melee_stock/melee_stock_02"
+  },
+  "offhand_show": {
+    "pos": [1, 19, 4],
+    "rotate": [0, 0, 50],
+    "scale": [0.5, 0.5, 0.5]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [-1, 19, 3],
+      "rotate": [-180, 0, 130],
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

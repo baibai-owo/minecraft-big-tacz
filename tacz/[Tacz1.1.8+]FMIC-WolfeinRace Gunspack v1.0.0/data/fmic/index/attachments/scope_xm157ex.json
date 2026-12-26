@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.scope_xm157ex.name",
+	"tooltip": "fmic.attachment.scope_xm157ex.tooltip",
+	"display": "fmic:scope_xm157ex_display",
+	"data": "fmic:scope_xm157ex_data",
+	"type": "scope",
+    "sort": 24100
+}

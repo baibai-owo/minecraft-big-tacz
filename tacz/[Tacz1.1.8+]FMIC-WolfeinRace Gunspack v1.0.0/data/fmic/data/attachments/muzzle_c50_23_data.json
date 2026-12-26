@@ -1,0 +1,20 @@
+{
+  "weight": 2.0,
+  "ads": {
+    "addend": 0.13
+  },
+  "recoil": {
+    "pitch": {
+      "addend": -0.15,
+	  "percent": -0.25
+    },
+    "yaw": {
+      "addend": 0.13
+    }
+  },
+  // 爆头配置
+	"damage": {
+		"percent": 0.05,
+		"addend": 1.0
+   }
+}

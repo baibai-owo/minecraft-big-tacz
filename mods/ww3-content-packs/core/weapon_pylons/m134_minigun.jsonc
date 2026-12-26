@@ -1,0 +1,70 @@
+{
+  "type": "GUN_POD",
+  "weapon": "core/m134_minigun",
+  "maxAmmo": 1500,
+  "renderEntityID": "m134_minigun",
+  "aim": {
+    "type": "SIMPLE",
+    "position": [0, -0.2, 2]
+  },
+  "gunOptions": {
+    "shootEveryTick": 2,
+    "hasHeatLogic": true,
+    "heatPerShot": 1,
+    "coolPerTick": 1,
+    "recoilIntensity": 0.2,
+    "fireLoopSounds": [
+      { "sound": "weapons.minigun.fire_loop_ext", "isExternal": true, "hearRange": 300 },
+      { "sound": "weapons.minigun.fire_distant_loop_ext", "isExternal": true, "hearRange": 900 },
+      { "sound": "weapons.minigun.fire_loop_ext", "isExternal": false, "volume": 0.5 },
+      { "sound": "weapons.minigun.fire_loop_in", "isExternal": false, "volume": 0.5 }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.minigun.fire_stop_ext", "isExternal": true, "hearRange": 300 },
+      { "sound": "weapons.minigun.fire_stop_distant_ext", "isExternal": true, "hearRange": 900 },
+      { "sound": "weapons.minigun.fire_stop_ext", "isExternal": false, "volume": 0.5 },
+      { "sound": "weapons.minigun.fire_stop_in", "isExternal": false, "volume": 0.5 }
+    ],
+
+    // Spin-up logic
+    "hasSpinUpLogic": true,
+    "spinUpSeconds": 0.7,
+    "spinDownSeconds": 1.5,
+    "spinLoopSounds": [
+      {
+        "sound": "weapons.minigun.spin_loop_ext",
+        "isExternal": true,
+        "hearRange": 50,
+        "fadeInSeconds": 0.7,
+        "fadeOutSeconds": 1.5,
+        "volume": 1,
+        "volumeFadeIn": "range(x, 0, 1)",
+        "volumeFadeOut": "range(x, 0, 1)",
+        "pitch": 1,
+        "pitchFadeIn": "range(x, 0.7, 1)",
+        "pitchFadeOut": "range(x, 0.7, 1)"
+      },
+      {
+        "sound": "weapons.minigun.spin_loop_in",
+        "isExternal": false,
+        "fadeInSeconds": 0.7,
+        "fadeOutSeconds": 1.5,
+        "volume": 1,
+        "volumeFadeIn": "range(x, 0, 1)",
+        "volumeFadeOut": "range(x, 0, 1)",
+        "pitch": 1,
+        "pitchFadeIn": "range(x, 0.7, 1)",
+        "pitchFadeOut": "range(x, 0.7, 1)"
+      }
+    ],
+    "spinStartSounds": [
+      { "sound": "weapons.minigun.spin_start_ext", "isExternal": true, "hearRange": 50 },
+      { "sound": "weapons.minigun.spin_start_in", "isExternal": false }
+    ],
+    "spinStopSounds": [
+      { "sound": "weapons.minigun.spin_stop_ext", "isExternal": true, "hearRange": 50 },
+      { "sound": "weapons.minigun.spin_stop_in", "isExternal": false }
+    ],
+    "spinAnimations": ["ArmatureAction"]
+  }
+}

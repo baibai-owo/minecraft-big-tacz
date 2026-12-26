@@ -1,0 +1,28 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "item": "minecraft:copper_ingot"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "item": "minecraft:redstone"
+      },
+      "count": 10
+    }
+  ],
+  "result": {
+    "type": "ammo",
+    "id": "fmic:fam",
+    "count": 10
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,6 @@
+{
+  "enableLow": true,
+  "defaultLow": 20,
+  "soundLow": "alerts.car.low_fuel_truck",
+  "playerLow": { "type": "FIXED_REPEAT", "repeatTimes": 1, "repeatEverySeconds": 0 }
+}

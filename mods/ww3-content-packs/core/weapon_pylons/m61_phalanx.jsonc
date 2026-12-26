@@ -1,0 +1,104 @@
+{
+  "type": "FIXED_GUN",
+  "weapon": "core/m61_phalanx",
+  "maxAmmo": 1000,
+  "aim": {
+    "type": "RADAR_AND_HEAD",
+    "position": [0, 0, 0],
+    "length": 1.5,
+    "randomSpreadDegrees": 1,
+    "minPitchDegrees": -25,
+    "maxPitchDegrees": 80,
+    "minYawDegrees": -180,
+    "maxYawDegrees": 180,
+    "yawRate":  180,
+    "pitchRate": 60,
+    "xAxisAnimations": [{ "name": "pitch", "startDegrees": -25, "endDegrees": 85 }],
+    "yAxisAnimations": [{ "name": "yaw", "startDegrees": -180, "endDegrees": 180 }],
+    "moveSounds": [
+      {
+        "sound": "foley.electric_motor_ext",
+        "isExternal": true,
+        "hearRange": 50,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      },
+      {
+        "sound": "foley.electric_motor_in",
+        "isExternal": false,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      }
+    ]
+  },
+  "gunOptions": {
+    "shootEveryTick": 1,
+    "hasHeatLogic": true,
+    "heatPerShot": 0.75,
+    "coolPerTick": 1,
+    "recoilIntensity": 0.15,
+    "fireLoopSounds": [
+      { "sound": "weapons.vulcan.loop_ext", "isExternal": true, "hearRange": 250 },
+      { "sound": "weapons.vulcan.loop_distant_ext", "isExternal": true, "hearRange": 550 },
+      { "sound": "weapons.vulcan.loop_in", "isExternal": false }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.vulcan.end_ext", "isExternal": true, "hearRange": 250 },
+      { "sound": "weapons.vulcan.end_distant_ext", "isExternal": true, "hearRange": 550 },
+      { "sound": "weapons.vulcan.end_in", "isExternal": false }
+    ],
+
+    // Spin-up logic
+    "hasSpinUpLogic": true,
+    "spinUpSeconds": 0.5,
+    "spinDownSeconds": 1.5,
+    "spinLoopSounds": [
+      {
+        "sound": "weapons.minigun.spin_loop_ext",
+        "isExternal": true,
+        "hearRange": 50,
+        "fadeInSeconds": 0.7,
+        "fadeOutSeconds": 1.5,
+        "volume": 1,
+        "volumeFadeIn": "range(x, 0, 1)",
+        "volumeFadeOut": "range(x, 0, 1)",
+        "pitch": 1,
+        "pitchFadeIn": "range(x, 0.7, 1)",
+        "pitchFadeOut": "range(x, 0.7, 1)"
+      },
+      {
+        "sound": "weapons.minigun.spin_loop_in",
+        "isExternal": false,
+        "fadeInSeconds": 0.7,
+        "fadeOutSeconds": 1.5,
+        "volume": 1,
+        "volumeFadeIn": "range(x, 0, 1)",
+        "volumeFadeOut": "range(x, 0, 1)",
+        "pitch": 1,
+        "pitchFadeIn": "range(x, 0.7, 1)",
+        "pitchFadeOut": "range(x, 0.7, 1)"
+      }
+    ],
+    "spinStartSounds": [
+      { "sound": "weapons.minigun.spin_start_ext", "isExternal": true, "hearRange": 50 },
+      { "sound": "weapons.minigun.spin_start_in", "isExternal": false }
+    ],
+    "spinStopSounds": [
+      { "sound": "weapons.minigun.spin_stop_ext", "isExternal": true, "hearRange": 50 },
+      { "sound": "weapons.minigun.spin_stop_in", "isExternal": false }
+    ],
+    "spinAnimations": ["gun"]
+  }
+}

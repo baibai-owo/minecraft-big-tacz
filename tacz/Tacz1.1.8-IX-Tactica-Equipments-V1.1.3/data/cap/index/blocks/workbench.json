@@ -1,0 +1,8 @@
+{
+  "name": "cap.block.workbench.name",
+  "display": "cap:workbench_display",
+  "data": "cap:workbench_data",
+  "tooltip": "cap.block.workbench.desc",
+  "id": "tacz:workbench_b",
+  "sort": 2
+}

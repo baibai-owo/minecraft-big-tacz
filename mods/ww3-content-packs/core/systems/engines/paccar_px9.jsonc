@@ -1,0 +1,47 @@
+{
+  // Fuel-truck powerplant, loosely a Peterbilt 537 PACCAR PX-9 block but HEAVILY UPRATED for arcade
+  // performance -- NOT a stock rating. ~741 hp @ 2,200 rpm, ~2,950 N.m peak: it takes this much grunt
+  // to put a 6 t truck at 90 mph by 500 blocks against the ~2.9 kN rolling resistance (Crr ~0.05).
+  // Tuned with src/scripts/vehicle-sim/simulate.ts. Inherits the ISB6.7 template for its sounds/rev
+  // feel; the power model, gearing, and shift points are overridden here.
+  "inherit": "core/cummins_isb67",
+  "hasDamageLogic": false,
+
+  "peakPowerHP": 741,
+  "idleRPM": 650,
+  "redlineRPM": 2400, // Governed
+  "revLimiterRPM": 2400,
+
+  // Fat, flat high-output curve: peak ~2,950 N.m held ~1,300-1,600 rpm, mild roll-off to the governor.
+  // Torque in N.m. Numbers are gamified for the 90 mph @ 500 block target, not a real engine map.
+  "torqueCurve": [
+    [650, 2000],
+    [1000, 2750],
+    [1300, 2950],
+    [1600, 2820],
+    [2000, 2620],
+    [2200, 2400], // ~741 hp rated-power point
+    [2400, 2000]
+  ],
+
+  // Allison 3000 6-speed with LONGER overall gearing: finalDrive lowered 5.09 -> 4.0 so each gear
+  // pulls to a higher speed and 6th reaches the 2400-rpm limiter at ~108 mph (48.3 m/s) -- the ceiling
+  // must sit well above 90 for the truck to be AT 90 by 500 blocks (it then tops out ~108). The wide
+  // 2200/1050 shift band (ratio 2.10 > widest gear step 1.876) keeps the box from hunting.
+  "transmission": {
+    "mode": "AUTO",
+    "finalDrive": 4.0,
+    "gears": [
+      { "ratio": 3.49, "name": "1" },
+      { "ratio": 1.86, "name": "2" },
+      { "ratio": 1.41, "name": "3" },
+      { "ratio": 1.0, "name": "4" },
+      { "ratio": 0.75, "name": "5" },
+      { "ratio": 0.65, "name": "6" }
+    ],
+    "reverseRatio": 5.03,
+    "shiftSeconds": 0.5,
+    "autoUpshiftRPM": 2200,
+    "autoDownshiftRPM": 1050
+  }
+}

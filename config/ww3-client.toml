@@ -1,0 +1,69 @@
+#Invert the pitch (Y-Axis) of the mouse stick when controlling aircraft
+invertMouseStick = true
+#Show each player's team flag next to their name in the multiplayer player list (Tab)
+showFlagsInTablist = true
+#List the mod's keybinds in the vanilla Key Binds screen too (they are always available in the McWW3 Controls screen)
+showKeybindsInVanillaGUI = false
+#Position of the controls display on the screen
+#Allowed Values: TOP_RIGHT, TOP_LEFT, OFF
+controlsDisplayPosition = "TOP_RIGHT"
+#Units for measurement readouts: METRIC, IMPERIAL, or AUTO
+#Allowed Values: AUTO, METRIC, IMPERIAL
+measurementUnits = "AUTO"
+#Mouse-as-stick sensitivity with auto-center on: stick deflection per mouse speed
+#Range: 0.0 ~ 2.0
+mouseSensitivity = 1.0
+#Mouse-as-stick curvature with auto-center on
+#Range: 0.0 ~ 0.5
+mouseXCurve = 0.095
+#Mouse-as-stick deadzone with auto-center on
+#Range: 0.0 ~ 0.5
+mouseYDeadzone = 0.0
+#Mouse-as-stick auto-center. On: the stick follows how fast the mouse moves and springs back to center. Off: the stick stays wherever the mouse leaves it
+mouseStickAutoCenter = true
+#How quickly the mouse-as-stick returns to center with auto-center on (1.0 = default)
+#Range: 0.1 ~ 3.0
+mouseStickReturnSpeed = 0.912
+#Mouse-as-stick sensitivity with auto-center off: stick travel per distance the mouse moves
+#Range: 0.0 ~ 2.0
+mouseSensitivityNoCenter = 1.0
+#Mouse-as-stick curvature with auto-center off
+#Range: 0.0 ~ 0.5
+mouseCurveNoCenter = 0.1
+#Mouse-as-stick deadzone with auto-center off; a little makes neutral easy to find
+#Range: 0.0 ~ 0.5
+mouseDeadzoneNoCenter = 0.03
+#Global multiplier for camera shake effects
+#Range: 0.0 ~ 1.0
+cameraShakeMultiplier = 1.0
+#Play pilot's breathing sounds when experiencing high G
+pilotGForceBreathingEffects = true
+#Smoothly lag the third-person camera's orientation a few ticks behind the vehicle's actual rotation, instead of snapping to it instantly
+thirdPersonRotationLag = true
+#Turn speed multiplier for the controller look axes while riding a vehicle (also scales TGP panning)
+#Range: 0.1 ~ 3.0
+controllerLookSensitivity = 1.0
+#Ease the view back to center after releasing the controller look axes (third person: only while the vehicle is moving; paused while a head-aimed weapon is selected)
+controllerLookAutoCenter = true
+#Stop drawing pylons/munitions on other vehicles once the vehicle's on-screen radius falls below this many pixels (weapons are then just a pixel or two anyway). Your own vehicle and anything within 64 blocks always shows weapons. 0 disables the cull.
+#Range: 0.0 ~ 1024.0
+weaponRenderMinPixelSize = 36.0
+#Volume of other vehicles (not the one you're in or inside of).
+#Range: 0.0 ~ 1.0
+volumeOtherVehicles = 1.0
+#Volume of the vehicle you're currently in when in third person views.
+#Range: 0.0 ~ 1.0
+volumeOwnVehicles = 1.0
+#Volume of sounds inside the vehicle.
+#Range: 0.0 ~ 1.0
+volumeInsideVehicle = 1.0
+#Volume of vehicle alerts when inside the vehicle (e.g. warning, cautions, etc).
+#Range: 0.0 ~ 1.0
+volumeCockpitAlerts = 1.0
+#Volume of team and map alerts/notifications.
+#Range: 0.0 ~ 1.0
+volumeTeamNotifications = 1.0
+#Volume of sirens.
+#Range: 0.0 ~ 1.0
+volumeSirens = 1.0
+

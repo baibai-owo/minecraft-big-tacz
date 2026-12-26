@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.heavy_sabre_tm.name",
+	"tooltip": "fmic.attachment.heavy_sabre_tm.tooltip",
+	"display": "fmic:heavy_sabre_tm_display",
+	"data": "fmic:heavy_sabre_tm_data",
+	"type": "extended_mag",
+    "sort": 24100
+}

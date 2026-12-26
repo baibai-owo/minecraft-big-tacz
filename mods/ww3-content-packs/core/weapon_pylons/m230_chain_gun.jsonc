@@ -1,0 +1,62 @@
+{
+  "type": "FIXED_GUN",
+  "weapon": "core/m230_chain_gun",
+  "maxAmmo": 1200,
+  "aim": {
+    "type": "TGP_AND_HEAD",
+    "position": [0, 0, 0],
+    "length": 1.5,
+    "minPitchDegrees": -80,
+    "maxPitchDegrees": 10,
+    "minYawDegrees": -100,
+    "maxYawDegrees": 100,
+    "xAxisAnimations": [{ "name": "gunY", "startDegrees": 10, "endDegrees": -90 }],
+    "yAxisAnimations": [{ "name": "gunZ", "startDegrees": -100, "endDegrees": 100 }],
+    "moveSounds": [
+      {
+        "sound": "foley.electric_motor_ext",
+        "isExternal": true,
+        "hearRange": 50,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.15,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      },
+      {
+        "sound": "foley.electric_motor_in",
+        "isExternal": false,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.15,
+        "volume": 0.05,
+        "volumeFadeIn": "range(x, 0, 0.05)",
+        "volumeFadeOut": "range(x, 0, 0.05)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      }
+    ],
+    "moveSpinUpSoundsSeconds": 0.25,
+    "moveSpinDownSoundsSeconds": 0.15
+  },
+  "gunOptions": {
+    "shootEveryTick": 3,
+    "hasHeatLogic": true,
+    "heatPerShot": 2,
+    "coolPerTick": 1.5,
+    "recoilIntensity": 0.3,
+    "fireLoopSounds": [
+      { "sound": "weapons.chain_gun.fire_loop_ext", "isExternal": true, "hearRange": 300 },
+      { "sound": "weapons.chain_gun.fire_loop_distant_ext", "isExternal": true, "hearRange": 550 },
+      { "sound": "weapons.chain_gun.fire_loop_in", "isExternal": false }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.chain_gun.fire_end_ext", "isExternal": true, "hearRange": 300 },
+      { "sound": "weapons.chain_gun.fire_distant_end_ext", "isExternal": true, "hearRange": 550 },
+      { "sound": "weapons.chain_gun.fire_end_in", "isExternal": false }
+    ]
+  }
+}

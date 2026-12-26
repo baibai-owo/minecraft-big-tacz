@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.grip_ams.name",
+	"tooltip": "fmic.attachment.grip_ams.tooltip",
+	"display": "fmic:grip_ams_display",
+	"data": "fmic:grip_ams_data",
+	"type": "grip",
+    "sort": 24100
+}

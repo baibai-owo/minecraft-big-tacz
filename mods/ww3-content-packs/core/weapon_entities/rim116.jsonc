@@ -1,0 +1,96 @@
+{
+  "type": "MUNITION",
+  "displayName": "RIM-116 RAM",
+  "shortName": "RIM116",
+  "model": "weapons/aim9m",
+  "shootVelocity": 20,
+  "hitDamage": 60,
+  "smokeMotor": true,
+  "body": {
+    "mass": 74,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0.25, 0],
+    "boundingBox": [0.25, 0.25, 1.5],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.5,
+      "thrustCoef": 1.5,
+      "guidedVelocityTurnDegreesPerSecond": 55.0,
+      "guidedOrientationTurnDegreesPerSecond": 60.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0, 0.25, 0], "box": [0.25, 0.25, 1.5] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 2,
+      "damageRadius": 20,
+      "maxDamage": 120
+    }
+  },
+  "proximityFuse": {
+    "armDelaySeconds": 2,
+    "radius": 10
+  },
+  "engines": [{
+    "position": [0, 0, -1.7],
+    "afterburnerEffect": {
+      "inherit": "internal/missile",
+      "position": [0, 0, -0.5],
+      "radius": 0.75
+    },
+    "runSeconds": 5,
+    "ignitionDelaySeconds": 0.25,
+    "startupSeconds": 0.1,
+    "shutdownSeconds": 0.25,
+    "startupSounds": [
+      {
+        "sound": "engines.missile.launch_1",
+        "isExternal": true,
+        "hearRange": 250,
+        "volume": 1
+      }
+    ],
+    "loopSounds": [
+      {
+        "sound": "engines.missile.afterburner_ext",
+        "isExternal": true,
+        "hearRange": 300,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.8,
+        "volumeFadeIn": "range(x, 0, 0.8)",
+        "volumeFadeOut": "range(x, 0, 0.8)",
+        "pitch": 1,
+        "pitchFadeIn": 1,
+        "pitchFadeOut": 1
+      }
+    ]
+  }],
+  "guidance": {
+    "type": "ACTIVE_RADAR",
+    "divergingTargetSelfDestruct": {},
+    "leadComputing": {
+      "assumedProjectileSpeed": 250
+    },
+    "goesActiveAtRange": 1000,
+    "seeker": {
+      "maxRange": 1000,
+      "rwrRange": 1500,
+      "radarConeDegrees": 60,
+      "emitterID": "missile_rim116",
+      "emitterSymbol": "M",
+      "emitterLethality": 4
+    }
+  },
+  "distantAirSounds": "internal/missile_1",
+  "windSounds": ["core/missile_ext"],
+  "shootSounds": [
+    { "sound": "weapons.missile_eject_ext", "isExternal": true, "hearRange": 250, "pitchRandom": 0.1 },
+    { "sound": "weapons.missile_eject_ext", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

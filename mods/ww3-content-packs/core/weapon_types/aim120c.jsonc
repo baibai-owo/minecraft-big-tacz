@@ -1,0 +1,12 @@
+{
+  "type": "ACTIVE_RADAR_MISSILE",
+  "displayName": "AIM-120C AMRAAM",
+  "shortName": "AIM-120C",
+  "item": "ww3:aim120c",
+  "weaponEntityID": "aim120c",
+  "cooldownBetweenShotsSeconds": 0.5,
+  "dlzProvider": {
+    "mustBeInZoneToFire": false,
+    "baseMinRange": 250
+  }
+}

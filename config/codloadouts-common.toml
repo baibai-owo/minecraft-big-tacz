@@ -1,0 +1,6 @@
+
+#Cosmetic armor (inventory tab).
+[cosmetic]
+	#Cosmetic slots that are DROPPED on death. Possible values: head, chest, legs, feet. Empty list = cosmetic armor is never dropped.
+	dropOnDeath = []
+

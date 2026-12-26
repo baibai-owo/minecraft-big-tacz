@@ -1,0 +1,15 @@
+{
+  "enableASL": true,
+  "soundASL": "alerts.generic.altitude",
+  "playerASL": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 1.1 },
+  "defaultASL": 500,
+  "supressWhenGearDownASL": false,
+  "enableASLByDefault": true,
+
+  "enableAGL": true,
+  "soundAGL": "alerts.generic.minimum",
+  "playerAGL": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 1 },
+  "defaultAGL": 150,
+  "supressWhenGearDownAGL": false,
+  "enableAGLByDefault": true
+}

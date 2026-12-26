@@ -1,0 +1,72 @@
+{
+  "type": "RACK",
+  "weapon": "core/rim116",
+  // "renderEntityID": "rim116",
+  "renderMunitions": false,
+  "points": [
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] },
+    { "position": [0, 0, 1], "direction": [0, 0, 1] }
+  ],
+  "aim": {
+    "type": "RADAR_AND_HEAD",
+    "position": [0, 0, 0],
+    "length": 1.5,
+    "maxPitchDegrees": 80,
+    "minPitchDegrees": -10,
+    "maxYawDegrees": 180,
+    "minYawDegrees": -180,
+    "minLockPitchDegrees": 60,
+    "yawRate":  180,
+    "pitchRate": 60,
+    "xAxisAnimations": [{ "name": "pitch", "startDegrees": -10, "endDegrees": 80 }],
+    "yAxisAnimations": [{ "name": "yaw", "startDegrees": -180, "endDegrees": 180 }],
+    "moveSounds": [
+      {
+        "sound": "foley.electric_motor_ext",
+        "isExternal": true,
+        "hearRange": 50,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      },
+      {
+        "sound": "foley.electric_motor_in",
+        "isExternal": false,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      }
+    ]
+  }
+}

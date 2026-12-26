@@ -1,0 +1,25 @@
+{
+  "materials": [
+	{
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:b"
+        }
+      },
+     "count": 25
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "cap:urgi_sds",
+    "attachments": {
+    "scope": "cap:scope_ptcag",
+    "stock": "cap:stock_moe_s",
+    "grip": "cap:grip_bcm_dg",
+	"extended_mag": "tacz:extended_mag_2"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

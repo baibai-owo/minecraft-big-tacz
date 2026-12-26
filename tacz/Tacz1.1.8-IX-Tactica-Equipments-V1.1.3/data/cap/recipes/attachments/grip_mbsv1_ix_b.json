@@ -1,0 +1,19 @@
+{
+  "materials": [
+   {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:a"
+        }
+      },
+      "count": 4 
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "cap:grip_mbsv1_ix_b"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.russki.check_landing_gear",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 3 },
+  "belowSpeedMps": 40
+}

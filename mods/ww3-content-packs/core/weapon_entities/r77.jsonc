@@ -1,0 +1,104 @@
+{
+  "type": "MUNITION",
+  "displayName": "R-77",
+  "shortName": "R77",
+  "model": "weapons/r77",
+  "connectPosition": [0, 0.09, 0],
+  "maxAliveTicks": 720,
+  "body": {
+    "mass": 180,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.17, 0.225, 1.725],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.75,
+      "thrustCoef": 2.5,
+      "guidedVelocityTurnDegreesPerSecond": 20.0,
+      "guidedOrientationTurnDegreesPerSecond": 25.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.0, 0.0], "box": [0.085, 0.08, 1.615] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 2,
+      "damageRadius": 24,
+      "maxDamage": 300
+    }
+  },
+  "proximityFuse": {
+    "armDelaySeconds": 2,
+    "radius": 8
+  },
+  "engines": [{
+    "position": [0, 0, -2.3],
+    "afterburnerEffect": {
+      "inherit": "internal/missile",
+      "position": [0, 0, -0.5],
+      "radius": 0.75
+    },
+    "runSeconds": 8,
+    "ignitionDelaySeconds": 0,
+    "startupSeconds": 0.1,
+    "shutdownSeconds": 0.25,
+    "startupSounds": [
+      {
+        "sound": "engines.missile.launch_1",
+        "isExternal": true,
+        "hearRange": 250,
+        "volume": 1
+      },
+      {
+        "sound": "weapons.missile_medium_in",
+        "isExternal": false,
+        "hearRange": 250,
+        "volume": 1
+      }
+    ],
+    "loopSounds": [
+      {
+        "sound": "engines.missile.afterburner_ext",
+        "isExternal": true,
+        "hearRange": 300,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.8,
+        "volumeFadeIn": "range(x, 0, 0.8)",
+        "volumeFadeOut": "range(x, 0, 0.8)",
+        "pitch": 1,
+        "pitchFadeIn": 1,
+        "pitchFadeOut": 1
+      }
+    ]
+  }],
+  "guidance": {
+    "type": "ACTIVE_RADAR",
+    "maxFlightSeconds": 35,
+    "divergingTargetSelfDestruct": {},
+    "leadComputing": {},
+    "goesActiveAtRange": 1000,
+    "canUseDatalinkTracks": false,
+    "seeker": {
+      "maxRange": 1200,
+      "rwrRange": 2000,
+      "radarConeDegrees": 20,
+      "minDecoyChance": 0.05,
+      "maxDecoyChance": 0.2,
+      "decoyedReacquireTargetChance": 0.5,
+      "emitterID": "r77",
+      "emitterSymbol": "M^",
+      "emitterLethality": 5
+    }
+  },
+  "distantAirSounds": "internal/missile_1",
+  "windSounds": ["core/missile_ext"],
+  "shootSounds": [
+    { "sound": "weapons.missile_medium_ext", "isExternal": true, "hearRange": 750, "pitchRandom": 0.1 },
+    { "sound": "weapons.missile_medium_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

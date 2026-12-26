@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "entries": {
+    "com.daffatheone.daffas_arsenal.DaffasArsenalGuns|/addon/daffas|daffas": "c3c137c3d8a7a315232c64247653fd07",
+    "com.corrinedev.addon.Gunpack|/addon/endlessammo|endlessammo": "b7ea17b5a09a02626c52c74b2479743e",
+    "me.xjqsh.lradd.LesRaisinsAddon|/assets/lradd/custom/lradd_default_gun|lradd_default_gun": "f1b5ce4ee8d7d4dc4866f3291b8acfea",
+    "com.corrinedev.maxstuff.MaxStuff|/assets/maxstuff/gunpack/maxstuff|maxstuff": "71cb5bf28ea2ba16039d35a90a348294",
+    "com.tacz.guns.GunMod|/assets/tacz/custom/tacz_default_gun|tacz_default_gun": "c2fb55ed02dcb2aa2e0b68c1162b33cc",
+    "me.xjqsh.gucci.AttachmentMod|/assets/guccivuitton/custom/gucci_vuitton_attachment|gucci_vuitton_attachment": "e7dd70be786f79aa847b30b033d9effa"
+  }
+}

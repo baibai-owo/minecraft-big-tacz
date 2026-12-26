@@ -1,0 +1,6 @@
+{
+  "name": "cap.attachment.grip_bcm.name",
+  "display": "cap:grip_bcm_display",
+  "data": "cap:grip_bcm_ix_data",
+  "type": "grip"
+}

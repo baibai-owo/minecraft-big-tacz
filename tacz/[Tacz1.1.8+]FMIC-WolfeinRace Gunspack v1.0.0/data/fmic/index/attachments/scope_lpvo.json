@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.scope_lpvo.name",
+	"tooltip": "fmic.attachment.scope_lpvo.tooltip",
+	"display": "fmic:scope_lpvo_display",
+	"data": "fmic:scope_lpvo_data",
+	"type": "scope",
+    "sort": 24100
+}

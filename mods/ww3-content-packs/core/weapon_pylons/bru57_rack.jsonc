@@ -1,0 +1,9 @@
+// BRU-57 double rack (x2)
+{
+  "type": "RACK",
+  "weapon": "core/gbu38",
+  "points": [
+    { "position": [0.25, -0.4, 1.1], "ejectDirection": [0, -1, 0], "ejectSpeed": 4.0 },
+    { "position": [-0.25, -0.4, 1.1], "ejectDirection": [0, -1, 0], "ejectSpeed": 4.0 }
+  ]
+}

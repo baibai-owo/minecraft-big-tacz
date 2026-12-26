@@ -1,0 +1,6 @@
+{
+  "sound": "foley.wind_3_in",
+  "isExternal": false,
+  "volume": "min(1, div(x, 150))",
+  "pitch": "add(0.5, div(x, 80))"
+}

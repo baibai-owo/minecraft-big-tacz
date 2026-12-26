@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.heavy_sabre_ss.name",
+	"tooltip": "fmic.attachment.heavy_sabre_ss.tooltip",
+	"display": "fmic:heavy_sabre_ss_display",
+	"data": "fmic:heavy_sabre_ss_data",
+	"type": "grip",
+    "sort": 24100
+}

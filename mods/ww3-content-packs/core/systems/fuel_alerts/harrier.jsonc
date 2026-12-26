@@ -1,0 +1,8 @@
+{
+  "enableLow": true,
+  "soundLow": "alerts.harrier.fuel_low",
+  "playerLow": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 4 },
+  "enableBingo": true,
+  "soundBingo": "alerts.harrier.bingo",
+  "playerBingo": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+}

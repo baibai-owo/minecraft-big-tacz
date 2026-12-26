@@ -1,0 +1,6 @@
+{
+  "sound": "alerts.generic.stall",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 1.5 },
+  "minAoA": 25,
+  "warning": "Stall"
+}

@@ -1,0 +1,31 @@
+{
+  "type": "HORN",
+  "displayName": "Horn",
+  "shortName": "Horn",
+  "hornSounds": [
+    {
+      "looping": false,
+      "loopSoundExt": "horns.car_1_ext",
+      "loopSoundIn": "horns.car_1_in",
+      "volumeExt": 1,
+      "volumeIn": 1,
+      "pitchExt": 1,
+      "pitchIn": 1,
+      "fadeInTicks": 1,
+      "fadeOutTicks": 1,
+      "hearRange": 120
+    },
+    {
+      "looping": false,
+      "loopSoundExt": "horns.dixie_ext",
+      "loopSoundIn": "horns.dixie_in",
+      "volumeExt": 1,
+      "volumeIn": 1,
+      "pitchExt": 1,
+      "pitchIn": 1,
+      "fadeInTicks": 1,
+      "fadeOutTicks": 1,
+      "hearRange": 200
+    }
+  ]
+}

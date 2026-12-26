@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.heavy_sabre_os.name",
+	"tooltip": "fmic.attachment.heavy_sabre_os.tooltip",
+	"display": "fmic:heavy_sabre_os_display",
+	"data": "fmic:heavy_sabre_os_data",
+	"type": "muzzle",
+    "sort": 24100
+}

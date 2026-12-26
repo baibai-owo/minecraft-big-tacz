@@ -1,0 +1,7 @@
+{
+  "slot": "fmic:attachment/slot/heavy_sabre_os",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "type": "AIRCRAFT",
+  "startupSeconds": 10,
+  "shutdownSeconds": 15,
+  "stepUpSeconds": 3,
+  "stepDownSeconds": 2,
+  "idlePower": 0.05,
+  "startPowerAt": 0.5,
+  "stopPowerAt": 0.5,
+  "allowStartOtherProgress": 0.25,
+  "allowStopOtherProgress": 0.25,
+  "reverseMode": "SLOW_TAXI",
+  "maxReversePower": 0.1,
+  "exhausts": [{ "position": [0, 0, 0], "startSmokeAtPower": -1 }],
+  "hasDamageLogic": true,
+  "damageChance": 0.12,
+  "minDamageSeconds": 3,
+  "maxDamageSeconds": 60,
+  "minDamageThrottle": 0.25,
+  "maxDamageThrottle": 0.75,
+  "startupSounds": [
+    {
+      "sound": "engines.fighter.start_su_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "volume": 1
+    },
+    {
+      "sound": "engines.fighter.start_su_in",
+      "isExternal": false,
+      "volume": 1
+    }
+  ],
+  "shutdownSounds": [
+    {
+      "sound": "engines.fighter.stop_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "volume": 0.75
+    },
+    {
+      "sound": "engines.fighter.stop_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.fighter.rpm_su_ext",
+      "isExternal": true,
+      "hearRange": 600,
+      "fadeInSeconds": 7,
+      "fadeOutSeconds": 10,
+      "volume": "range(x, 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(x, 1, 1.7)",
+      "pitchFadeIn": "range(x, 0.5, 1)",
+      "pitchFadeOut": "range(x, 0.5, 1)"
+    },
+    {
+      "sound": "engines.fighter.rpm_su_front_ext",
+      "isExternal": true,
+      "hearRange": 350,
+      "fadeInSeconds": 7,
+      "fadeOutSeconds": 8,
+      "volume": "range(x, 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(x, 1, 1.8)",
+      "pitchFadeIn": "range(x, 0.5, 1)",
+      "pitchFadeOut": "range(x, 0.5, 1)",
+      "aspectVolumeMultiplier": "clamp(div(sub(180, x), 100), 0.1,1)"
+    },
+    {
+      "sound": "engines.fighter.airflow_su_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "fadeInSeconds": 4,
+      "fadeOutSeconds": 5,
+      "volume": "range(x, 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(x, 1, 1.2)",
+      "pitchFadeIn": "range(x, 0.8, 1)",
+      "pitchFadeOut": "range(x, 0.8, 1)",
+      "aspectVolumeMultiplier": "clamp(div(x, 160), 0.7, 1)"
+    },
+    {
+      "sound": "engines.fighter.airflow_1_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 5,
+      "volume": "range(x, 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(x, 1, 1.2)",
+      "pitchFadeIn": 1,
+      "pitchFadeOut": 1,
+      "aspectVolumeMultiplier": "clamp(div(x, 120), 0.25,1)"
+    },
+    {
+      "sound": "engines.fighter.airflow_2_ext",
+      "isExternal": true,
+      "hearRange": 700,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 5,
+      "volume": "range(x, 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(x, 1, 1.2)",
+      "pitchFadeIn": 1,
+      "pitchFadeOut": 1
+    },
+    {
+      "sound": "engines.fighter.afterburner_ext",
+      "isExternal": true,
+      "hearRange": 900,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 4,
+      "volume": "range(x, 0.1, 1)",
+      "volumeFadeIn": "range(x, 0, 0.1)",
+      "volumeFadeOut": "range(x, 0, 0.1)",
+      "pitch": "range(x, 0.9, 1.1)",
+      "pitchFadeIn": 0.9,
+      "pitchFadeOut": 0.9,
+      "aspectVolumeMultiplier": "clamp(div(x, 120), 0.1,1)"
+    },
+    {
+      "sound": "engines.fighter.rpm_su_in",
+      "isExternal": false,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 10,
+      "volume": "range(x, 0.3, 0.4)",
+      "volumeFadeIn": "range(x, 0, 0.3)",
+      "volumeFadeOut": "range(x, 0, 0.3)",
+      "pitch": "range(x, 1.1, 1.8)",
+      "pitchFadeIn": "range(x, 0.5, 1.1)",
+      "pitchFadeOut": "range(x, 0.5, 1.1)"
+    },
+    {
+      "sound": "engines.fighter.airflow_su_in",
+      "isExternal": false,
+      "fadeInSeconds": 4,
+      "fadeOutSeconds": 5,
+      "volume": "range(mul(x, x), 0.05, 0.25)",
+      "volumeFadeIn": "range(x, 0, 0.05)",
+      "volumeFadeOut": "range(x, 0, 0.05)",
+      "pitch": "range(x, 1, 1.5)",
+      "pitchFadeIn": "range(x, 0.8, 1)",
+      "pitchFadeOut": "range(x, 0.8, 1)"
+    }
+  ]
+}

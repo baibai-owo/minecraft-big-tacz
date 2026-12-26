@@ -1,0 +1,22 @@
+// 30mm round fired by GSH-30-1 cannon.
+{
+  "type": "BULLET",
+  "displayName": "27mm BK-27 Round",
+  "shortName": "27mm Round",
+  "radarDetectionType": "NONE",
+  "model": "weapons/bullet_tracer_yellow",
+  "maxAliveTicks": 80,
+  "shootVelocity": 120,
+  "drag": 0.1,
+  "gravity": 0.6,
+  "hitDamage": 20,
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "TINY",
+      "breakBlocksRadius": 1,
+      "damageRadius": 9,
+      "maxDamage": 40
+    }
+  }
+}

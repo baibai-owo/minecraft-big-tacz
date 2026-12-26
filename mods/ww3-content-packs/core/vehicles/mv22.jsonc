@@ -1,0 +1,208 @@
+{
+  "displayName": "MV-22 Osprey",
+  "shortName": "MV-22",
+  "description": "Tiltrotor transport aircraft",
+  "category": "HELICOPTER",
+  "icon": "vehicles/mv22",
+  "models": [
+    { "id": "models/helicopters/mv22/1", "name": "Marines Grey" },
+    { "id": "models/helicopters/mv22/2", "name": "Marines Green" },
+    { "id": "models/helicopters/mv22/3", "name": "Marines Camo" },
+    { "id": "models/helicopters/mv22/5", "name": "Marines White" },
+    { "id": "models/helicopters/mv22/4", "name": "USAF Grey" },
+    { "id": "models/helicopters/mv22/6", "name": "JSDF" }
+  ],
+  "maxHealth": 100,
+  "heatSignatureMultiplier": 1.0,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 64 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [-0.23, -2.5, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.05 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.05 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.05 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.05 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.05 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.05 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.05 }
+  },
+  "body": {
+    "mass": 15030,
+    "centerOfMass": [0, 0, 4],
+    "visualCenter": [0, 2.5, 0],
+    "boundingCenter": [0.0, 3.9, 0.0], 
+    "boundingBox": [14.15, 3.9, 9.85],
+    "physics": "core/osprey"
+  },
+  "hitboxes": [
+    { "position": [7.5900116, 4.1572904, 3.0818525], "box": [0.59749764, 1.0999972, 3.1000004], "attachNode": "L_Engine_C" },
+    { "position": [-7.5899925, 4.1572904, 3.0818525], "box": [0.59749764, 1.0999972, 3.1000004], "attachNode": "R_Engine_C" },
+    { "position": [4.093036, 4.0165744, 2.1780686], "box": [2.865, 0.275, 1.257], "rotate": [0.0, 0.0, 6.0] },
+    { "position": [-4.093036, 4.0165744, 2.1780686], "box": [2.865, 0.275, 1.257], "rotate": [0.0, 0.0, -6.0] },
+    { "position": [0.0042099953, 3.089, -8.204309], "box": [2.4, 0.3, 1.2500017] },
+    { "position": [2.574209, 4.0043693, -8.189309], "box": [0.15250178, 1.859999, 1.2500017] },
+    { "position": [-2.574209, 4.0043693, -8.189309], "box": [0.15250178, 1.859999, 1.2500017] },
+    { "position": [1.075, 1.89, 1.755], "box": [0.197, 1.265, 3.957] },
+    { "position": [-1.075, 1.89, 1.755], "box": [0.197, 1.265, 3.957] },
+    { "position": [0.002, 1.904, 6.772], "box": [1.233, 1.284, 1.05] },
+    { "position": [0.002, 1.424, 8.512], "box": [1.233, 0.738, 0.687] },
+    { "position": [1.795, 1.275, 0.48], "box": [0.548, 0.585, 4.146] },
+    { "position": [0.0, 3.066, -0.66], "box": [1.175, 0.204, 6.34] },
+    { "position": [0.0, 3.65, 1.95], "box": [1.3, 0.5, 2.25] },
+    { "position": [0.0, 0.93, 1.745], "box": [1.195, 0.037, 3.935] },
+    { "position": [1.04, 2.02, -4.234], "box": [0.16, 0.4, 2.425], "rotate": [25.12, 0.0, 0.0] },
+    { "position": [-1.04, 2.02, -4.234], "box": [0.16, 0.4, 2.425], "rotate": [25.12, 0.0, 0.0] },
+    { "position": [0.0, 1.19, -3.22], "box": [0.883, 0.17899999, 1.031], "rotate": [21.7, 0.05, 0.0], "ignoreTerrain": true, "attachNode": "Empty.005" },
+    { "position": [0.0, 2.089, -5.396], "box": [0.883, 0.09, 1.344], "rotate": [27.84, 0.0, 0.0], "attachNode": "Empty.006" },
+    { "position": [-1.795, 1.275, 0.48], "box": [0.548, 0.585, 4.146] },
+    { "position": [1.615, 2.2, -2.1], "box": [0.735, 0.35, 2.05] },
+    { "position": [-1.615, 2.2, -2.1], "box": [0.735, 0.35, 2.05] }
+  ],
+  "input": "internal/aircraft",
+  "seats": [
+    {
+      "position": [0.7, 1.5, 6.6],
+      "dismount": [3, 0.5, 7],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/osprey"
+    },
+    {
+      "position": [-0.7, 1.5, 6.6],
+      "dismount": [-3, 0.5, 7],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/osprey"
+    },
+    { "position": [0.86, 1.3, 4.1], "dismount": [0, 0.5, -9], "direction": 90, "canControl": false, "canUseAvionics": false },
+    { "position": [-0.86, 1.3, 4.1], "dismount": [0, 0.5, -9], "direction": -90, "canControl": false, "canUseAvionics": false },
+    { "position": [0.86, 1.3, 2.96], "dismount": [0, 0.5, -9], "direction": 90, "canControl": false, "canUseAvionics": false },
+    { "position": [-0.86, 1.3, 2.96], "dismount": [0, 0.5, -9], "direction": -90, "canControl": false, "canUseAvionics": false },
+    { "position": [0.86, 1.3, 1.81], "dismount": [0, 0.5, -9], "direction": 90, "canControl": false, "canUseAvionics": false },
+    { "position": [-0.86, 1.3, 1.81], "dismount": [0, 0.5, -9], "direction": -90, "canControl": false, "canUseAvionics": false },
+    { "position": [0.86, 1.3, 0.73], "dismount": [0, 0.5, -9], "direction": 90, "canControl": false, "canUseAvionics": false },
+    { "position": [-0.86, 1.3, 0.73], "dismount": [0, 0.5, -9], "direction": -90, "canControl": false, "canUseAvionics": false },
+    { "position": [0.86, 1.3, -0.35], "dismount": [0, 0.5, -9], "direction": 90, "canControl": false, "canUseAvionics": false },
+    { "position": [-0.86, 1.3, -0.35], "dismount": [0, 0.5, -9], "direction": -90, "canControl": false, "canUseAvionics": false },
+    { "position": [0.86, 1.3, -1.43], "dismount": [0, 0.5, -9], "direction": 90, "canControl": false, "canUseAvionics": false },
+    { "position": [-0.86, 1.3, -1.43], "dismount": [0, 0.5, -9], "direction": -90, "canControl": false, "canUseAvionics": false }
+  ],
+  "wheels": [
+    {
+      "inherit": "internal/aircraft_heavy",
+      "position": [0.0, 0.25, 8.1],
+      "radius": 0.25,
+      "steeringDegrees": 40,
+      "brakingForce": 150,
+      "baseResistance": 50,
+      "suspensionMaxForce": 25
+    },
+    {
+      "inherit": "internal/aircraft_heavy",
+      "position": [-1.93, 0.35, 1.06],
+      "radius": 0.35,
+      "brakingForce": 150,
+      "baseResistance": 50,
+      "suspensionMaxForce": 25
+    },
+    {
+      "inherit": "internal/aircraft_heavy",
+      "position": [1.93, 0.35, 1.06],
+      "radius": 0.35,
+      "brakingForce": 150,
+      "baseResistance": 50,
+      "suspensionMaxForce": 25
+    }
+  ],
+  "wheelBraking": "internal/default",
+  "doors": [{
+    "seats": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+    "travelSeconds": 5,
+    "transitionSounds": { "inherit": "core/cargo_ramp", "position": [0, 0.5, -3.5] },
+    "animations": ["OPEN_BOTTOM", "OPEN_TOP"]
+  }],
+  "fuel": { "max": 5400 },
+  "engines": [
+    {
+      "inherit": "core/osprey",
+      "startRequire": "APU_OR_CROSS_BLEED",
+      "position": [7.5, 4, 2.6],
+      "fuelConsumeIdle": 1000,
+      "fuelConsumeMax": 2500,
+      "spinAnimations": ["R_Prop"],
+      "damagedAlertSound": "alerts.generic.warning",
+      "damagedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 },
+      "failedAlertSound": "alerts.generic.engine_1_fail",
+      "failedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+    },
+    {
+      "inherit": "core/osprey",
+      "startRequire": "APU_OR_CROSS_BLEED",
+      "position": [-7.5, 4, 2.6],
+      "fuelConsumeIdle": 1000,
+      "fuelConsumeMax": 2500,
+      "spinAnimations": ["L_Prop"],
+      "damagedAlertSound": "alerts.generic.warning",
+      "damagedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 },
+      "failedAlertSound": "alerts.generic.engine_2_fail",
+      "failedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+    }
+  ],
+  "apu": "core/apu_1",
+  "landingGear": {
+    "travelSeconds": 2,
+    "transitionSounds": "core/landing_gear",
+    "animations": ["GEAR"]
+  },
+  "vtol": {
+    "travelSeconds": 5,
+    "defaultProgress": 1,
+    "transitionSounds": "core/vtol_heavy",
+    "animations": ["L_ENGINE_MOVEUP", "R_ENGINE_MOVEUP"]
+  },
+  "externalLights": [
+    { "position": [8.262, 4.276, 2.566], "color": [1, 0.5, 0.5], "attachNode": "L_Engine_C" },
+    { "position": [-8.262, 4.276, 2.566], "color": [0.5, 1, 0.5], "attachNode": "R_Engine_C" },
+    { "position": [2.78, 3.198, -8.887], "color": [1, 1, 1] },
+    { "position": [-2.78, 3.198, -8.887], "color": [1, 1, 1] }
+  ],
+  "baroAltimeter": "internal/default",
+  "radioAltimeter": "internal/default",
+  "rwr": "internal/apr39",
+  "cms": {
+    "max": 240,
+    "dispensePositions": [
+      { "position": [2.168, 1.444, -1.033], "vector": [1, -0.1, 0], "speed": 15 },
+      { "position": [-2.168, 1.444, -1.033], "vector": [-1, -0.1, 0], "speed": 15 }
+    ]
+  },
+  "map": "internal/modern",
+  "waypoints": { "max": 50 },
+  "autopilot": { "modes": ["ALT_HOLD", "ROLL_HOLD"] },
+  "tgp": {
+    "seats": [0, 1],
+    "position": [0, 0.69, 8.92],
+    "failedAlertSound": "alerts.generic.warning",
+    "failedAlertPlayer": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+  },
+
+  // Effects
+  "distantAirSounds": "internal/helicopter",
+  "windSounds": ["core/aircraft_1_ext", "core/aircraft_3_in"],
+  "bladeslapSounds": ["core/helicopter_1_ext", "core/helicopter_1_in"],
+  "angleOfAttackShakers": ["core/default"],
+  "angleOfAttackSounds": ["core/turbulence_1_in", "core/cockpit_shake_2_in"],
+  "groundMoveShakers": ["core/default"],
+  "altitudeAlerts": "core/generic",
+  // "angleOfAttackAlerts": ["core/generic"],
+  "fuelAlerts": "core/generic",
+  "gForceShakers": [{ "intensityByGforce": "clamp(mul(sub(abs(x), 1.75), 0.25), 0, 1)" }],
+  "gForceSounds": ["core/rotor_vibration_in", "core/cockpit_shake_2_in"],
+  "gearNotDownAlerts": ["core/generic"],
+  "gearNotUpAlerts": ["core/generic"],
+  // "pullUpAlerts": "core/generic",
+  "rollAngleAlerts": ["core/generic"],
+  "sinkRateAlerts": ["core/generic"]
+}

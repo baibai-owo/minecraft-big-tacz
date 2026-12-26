@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.generic.landing_gear",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 2 },
+  "aboveSpeedMps": 50
+}

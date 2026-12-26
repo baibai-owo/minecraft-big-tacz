@@ -1,0 +1,22 @@
+// BRU-61/A rack that holds 4x GBU-39s/GBU-53s
+{
+  "type": "STATIC",
+  "displayName": "GBU-9/A Rack",
+  "shortName": "TER-9/A Rack",
+  "model": "weapons/ter9a_rack",
+  "connectPosition": [0, 0.2, 0.1],
+   "body": {
+    "mass": 48,
+    "centerOfMass": [0, 0, 0],
+    "visualCenter": [0, 0.05, 0],
+    "boundingCenter": [0, 0.05, 0],
+    "boundingBox": [0, 0.17, 0],
+    "physics": {
+      "type": "KINEMATIC",
+      "dragCoef": 1.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.05, -0.03], "box": [0, 0.17, 0] }
+  ]
+}

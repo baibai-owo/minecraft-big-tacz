@@ -1,0 +1,8 @@
+{
+    "name": "cap.gun.bcm",
+    "display": "cap:bcm_display",
+    "data": "cap:bcm_data",
+    "tooltip": "cap.gun.bcm.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

@@ -1,0 +1,9 @@
+{
+  "slot": "cap:attachment/slot/gun_screen_bbai",
+  "model": "cap:attachment/gun_screen_bbai_geo",
+  "texture": "cap:attachment/uv/gun_screen_bbai",
+  "sounds": {
+   "install": "cap:gun_screens/gun_screen_on_bbai",
+    "uninstall": "cap:gun_screens/gun_screen_off_bbai"
+  }
+}

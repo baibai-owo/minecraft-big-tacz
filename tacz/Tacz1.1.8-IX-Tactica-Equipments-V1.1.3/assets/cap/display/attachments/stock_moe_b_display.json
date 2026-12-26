@@ -1,0 +1,10 @@
+{
+  "slot": "cap:attachment/slot/stock_moe_b",
+  "model": "cap:attachment/stock_moe_gbrs_geo",
+  "texture": "cap:attachment/uv/stock_moe_b",
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+  "install": "tacz:attachments/attachment_general_b",
+  "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "materials": [
+		{
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:b"
+        }
+      },
+      "count": 20 
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "cap:cod23m4",
+    "attachments": {
+    "scope": "cap:scope_gtpro",
+    "grip": "cap:grip_bcm_dg",
+    "laser": "cap:laser_ogl_b"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

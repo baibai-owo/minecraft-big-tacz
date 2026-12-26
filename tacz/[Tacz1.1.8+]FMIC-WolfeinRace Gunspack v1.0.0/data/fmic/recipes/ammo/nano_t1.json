@@ -1,0 +1,28 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 6
+    },
+    {
+      "item": {
+        "tag": "forge:ingots/copper"
+      },
+      "count": 30
+    },
+	{
+      "item": {
+        "tag": "forge:dusts/redstone"
+      },
+      "count": 20
+    }
+  ],
+  "result": {
+    "type": "ammo",
+    "id": "fmic:nano_t1",
+    "count": 1
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

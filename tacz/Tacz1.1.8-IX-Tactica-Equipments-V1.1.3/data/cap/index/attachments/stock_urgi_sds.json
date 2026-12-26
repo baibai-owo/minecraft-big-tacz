@@ -1,0 +1,7 @@
+{
+  "hidden": true,
+  "name": "cap.attachment.stock_urgi_sds.name",
+  "display":"cap:stock_urgi_sds_display",
+  "data": "cap:stock_ctr_ix_data",
+  "type": "stock"
+}

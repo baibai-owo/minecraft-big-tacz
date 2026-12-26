@@ -1,0 +1,16 @@
+{
+  "type": "FIXED_GUN",
+  "weapon": "core/m75_launcher",
+  "maxAmmo": 300,
+  "gunOptions": {
+    "shootEveryTick": 5,
+    "hasHeatLogic": true,
+    "heatPerShot": 10,
+    "coolPerTick": 2,
+    "recoilIntensity": 0.1,
+    "fireSingleSounds": [
+      { "sound": "weapons.m75_launcher.shoot_ext", "isExternal": true, "hearRange": 80, "pitchRandom": 0.1 },
+      { "sound": "weapons.m75_launcher.shoot_in", "isExternal": false, "pitchRandom": 0.1 }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "weight": 0.45,
+  "ads": {
+    "addend": 0.05
+  },
+  // 护甲穿透配置
+   "armor_ignore":{
+	"addend": 0.05
+  // "multiplier": 1.5
+   }
+}

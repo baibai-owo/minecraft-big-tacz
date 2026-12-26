@@ -1,0 +1,13 @@
+{
+  "name": "GSH-30-1 30mm Ammo",
+  "hasDurability": true,
+  "maxCount": 150,
+  "modelType": "VANILLA_FLAT",
+  "texture": "item/30mm_ammo",
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

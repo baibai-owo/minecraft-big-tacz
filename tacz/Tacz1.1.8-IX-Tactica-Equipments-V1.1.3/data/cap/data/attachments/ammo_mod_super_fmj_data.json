@@ -1,0 +1,29 @@
+{
+  "weight": 0.2,
+  "head_shot":{
+    "multiplier": 4
+  },
+  "damage": {
+    "multiplier": 3.3
+  },
+	"effective_range": {
+		"multiplier": 8
+	},
+  "pierce": {
+    "function": "if (x > 2) then y = x + 2 else y = x end"
+ },
+	"ammo_speed": {
+		"multiplier": 2
+},
+	"ignite": {
+		"entity": true
+	},
+	"armor_ignore":{
+		"addend": 0.3,
+		"multiplier": 1.5
+	},
+  "rpm": {
+    "multiplier":1.8
+  },
+  "extended_mag_level": 2
+}

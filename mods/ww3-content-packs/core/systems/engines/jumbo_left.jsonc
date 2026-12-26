@@ -1,0 +1,128 @@
+{
+  "type": "AIRCRAFT",
+  "startupSeconds": 8,
+  "shutdownSeconds": 15,
+  "reverseMode": "SLOW_TAXI",
+  "maxReversePower": 0.25,
+  "stepUpSeconds": 3,
+  "stepDownSeconds": 2,
+  "fuelConsumeIdle": 300,
+  "fuelConsumeMax": 500,
+  "idlePower": 0.05,
+  "startPowerAt": 0.5,
+  "stopPowerAt": 0.5,
+  "startSpinAtSeconds": 0,
+  "hasDamageLogic": true,
+  "damageChance": 0.12,
+  "minDamageSeconds": 3,
+  "maxDamageSeconds": 60,
+  "minDamageThrottle": 0.25,
+  "maxDamageThrottle": 0.75,
+  "startupSounds": [
+    {
+      "sound": "engines.jet.start_1_ext",
+      "isExternal": true,
+      "hearRange": 250,
+      "volume": 0.5
+    },
+    {
+      "sound": "engines.jet.start_1_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "shutdownSounds": [
+    {
+      "sound": "engines.jet.stop_1_ext",
+      "isExternal": true,
+      "hearRange": 250,
+      "volume": 0.5
+    },
+    {
+      "sound": "engines.jet.stop_1_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.jet.rpm_2_ext",
+      "isExternal": true,
+      "hearRange": 700,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 6,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 0.81, 1.3)",
+      "pitchFadeIn": "range(abs(x), 0.5, 0.8)",
+      "pitchFadeOut": "range(abs(x), 0.5, 0.8)",
+      "aspectVolumeMultiplier": "clamp(div(sub(180, x), 120), 0.1, 1)"
+    },
+    {
+      "sound": "engines.jet.rpm_1_ext",
+      "isExternal": true,
+      "hearRange": 800,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 6,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 0.81, 1.3)",
+      "pitchFadeIn": "range(abs(x), 0.5, 0.8)",
+      "pitchFadeOut": "range(abs(x), 0.5, 0.8)",
+      "aspectVolumeMultiplier": "clamp(div(x, 120), 0.1, 1)"
+    },
+    {
+      "sound": "engines.jet.fan_ext",
+      "isExternal": true,
+      "hearRange": 950,
+      "fadeInSeconds": 5,
+      "fadeOutSeconds": 5,
+      "volume": "sub(x, 0.5)",
+      "volumeFadeIn": 0,
+      "volumeFadeOut": 0,
+      "pitch": "range(abs(x), 0.9, 1)",
+      "pitchFadeIn": 0.9,
+      "pitchFadeOut": 0.9,
+      "aspectVolumeMultiplier": "clamp(div(sub(180, x), 120), 0.1, 1)"
+    },
+    {
+      "sound": "engines.jet.airflow_1_ext",
+      "isExternal": true,
+      "hearRange": 750,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 10,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 0.9, 1.1)",
+      "pitchFadeIn": "range(abs(x), 0.8, 0.9)",
+      "pitchFadeOut": "range(abs(x), 0.8, 0.9)"
+    },
+    {
+      "sound": "engines.jet.rpm_1_in",
+      "isExternal": false,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 12,
+      "volume": "range(abs(x), 0.5, 0.75)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 0.9, 1.5)",
+      "pitchFadeIn": "range(abs(x), 0.5, 0.9)",
+      "pitchFadeOut": "range(abs(x), 0.5, 0.9)"
+    },
+    {
+      "sound": "engines.jet.amb_1_in",
+      "isExternal": false,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 12,
+      "volume": "range(abs(x), 0.5, 0.75)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 0.95, 1.05)",
+      "pitchFadeIn": "range(abs(x), 0.9, 0.95)",
+      "pitchFadeOut": "range(abs(x), 0.9, 0.95)"
+    }
+  ]
+}

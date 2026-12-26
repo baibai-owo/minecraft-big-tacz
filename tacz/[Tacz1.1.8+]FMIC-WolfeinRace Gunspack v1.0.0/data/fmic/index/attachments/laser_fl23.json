@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.laser_fl23.name",
+	"tooltip": "fmic.attachment.laser_fl23.tooltip",
+	"display": "fmic:laser_fl23_display",
+	"data": "fmic:laser_fl23_data",
+	"type": "laser",
+    "sort": 24100
+}

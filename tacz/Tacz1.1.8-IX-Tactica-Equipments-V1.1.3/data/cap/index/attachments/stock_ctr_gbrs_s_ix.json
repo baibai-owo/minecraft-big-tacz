@@ -1,0 +1,6 @@
+{
+  "name": "cap.attachment.stock_ctr_gbrs_s_ix.name",
+  "display":"cap:stock_ctr_gbrs_s_ix_display",
+  "data": "cap:stock_ctr_ix_data",
+  "type": "stock"
+}

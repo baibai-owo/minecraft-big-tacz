@@ -1,0 +1,34 @@
+{
+  "slot": "cap:attachment/slot/sight_exp3_alsace_ix_sand",
+  // 配件的默认模型，不可为空
+  "model": "cap:attachment/sight_exp3_alsace_ix_geo",
+  // 配件默认模型使用的材质，不可为空
+  "texture": "cap:attachment/uv/sight_exp3_alsace_ix_sand",
+  "lod": {
+    "model": "cap:attachment/lod/sight_exp3_alsace_ix",
+    "texture": "cap:attachment/lod/sight_exp3_alsace_ix_sand"
+  },
+  "zoom": [
+    2,
+    1.25
+  ],
+  "views": [
+    1,
+    2
+  ],
+  "views_fov": [
+    40.0,
+    70.0
+  ],
+  // 如果配件是瞄具，且为筒状放大瞄具，此选项应为true
+  "scope": true,
+  // 如果配件是瞄具，且为红点或全息瞄具，此选项应为true
+  "sight": false,
+  // 只有 瞄具 配件需要设置这个属性，表示开镜后，枪身和瞄具渲染的fov。
+  // 默认情况下，mc 渲染手部模型的 fov 为 70。
+  "fov": 40.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

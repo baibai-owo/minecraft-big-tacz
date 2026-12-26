@@ -1,0 +1,19 @@
+{
+  "materials": [
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "fmic:fam"
+        }
+      },
+      "count": 35
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "fmic:ra39"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

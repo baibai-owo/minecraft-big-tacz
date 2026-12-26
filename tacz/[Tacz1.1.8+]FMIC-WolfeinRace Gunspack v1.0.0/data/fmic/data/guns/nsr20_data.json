@@ -1,0 +1,119 @@
+{
+  "ammo": "fmic:nano_t2",
+  "ammo_amount": 12,
+  "extended_mag_ammo_amount": [
+    16,
+    24,
+    30
+  ],
+  "bolt": "closed_bolt",
+  "rpm": 360,
+  "bullet": {
+    "life": 0.8,
+    "bullet_amount": 1,
+    "damage": 22,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.25,
+      "head_shot_multiplier": 1.75,
+      "damage_adjust": [
+        {"distance": 45, "damage": 22},
+        {"distance": 72, "damage": 18},
+        {"distance": "infinite", "damage": 14}
+      ]
+    },
+    "speed": 320,
+    "gravity": 0.25,
+    "knockback": 0,
+    "friction": 0.015,
+    "ignite": false,
+    "pierce": 1
+  },
+  "reload": {
+    "type": "fuel",
+    "feed": {
+      "empty": 2.3,
+      "tactical": 2
+    },
+    "cooldown": {
+      "empty": 3.31,
+      "tactical": 2.75
+    }
+  },
+  "draw_time": 0.43,
+  "put_away_time": 0.42,
+  "aim_time": 0.24,
+  "sprint_time": 0.16,
+  "weight": 4.4,
+  "movement_speed": {
+    "base": 0.0,
+    "aim": -0.25,
+    "reload": -0.1
+  },
+  "crawl_recoil_multiplier": 0.55,
+  "fire_mode": [
+    "semi"
+  ],
+  "burst_data": {
+    "bpm":750,
+    "continuous_shoot": true,
+    "count": 2,
+    "min_interval": 0.5
+  },
+  "recoil": {
+    "pitch": [
+      {"time": 0, "value": [3.25, 3.25]},
+      {"time": 0.07, "value": [2.375, 2.375]},
+      {"time": 0.16, "value": [3, 3]},
+      {"time": 0.24, "value": [1.85, 1.85]},
+      {"time": 0.6, "value": [-0.5, -0.5]},
+      {"time": 0.71, "value": [0.25, 0.25]},
+      {"time": 0.83, "value": [0, 0]},
+      {"time": 0.88, "value": [0, 0]}
+    ],
+    "yaw": [
+      {"time": 0, "value": [-0.5, -0.5]},
+      {"time": 0.17, "value": [0.1, 0.1]},
+      {"time": 0.3, "value": [0, 0]},
+      {"time": 0.8, "value": [0, 0]}
+    ]
+  },
+  "inaccuracy": {
+    "stand": 4.875,
+    "move": 4.5,
+    "sneak": 3.5,
+    "lie": 2.5,
+    "aim": 0.28
+  },
+  // 近战相关
+  "melee": {
+    // 枪械距离参数，用来延升近战攻击范围
+    // 会与刺刀等配件的距离做加和
+    "distance": 1,
+    // 使用时的冷却时间
+    "cooldown": 0.6,
+    // 默认近战数据，会被配件的数据替换掉
+    "default": {
+      // 动画类型：没有枪托的为 melee_push，有枪托的为 melee_stock
+      "animation_type": "melee_stock",
+      // 刺刀距离参数，枪械里还有个刺刀攻击距离参数，两者做加和
+      "distance": 1,
+      // 刺刀范围角度
+      "range_angle": 30,
+      // 伤害值
+      "damage": 1,
+      // 击退效果
+      "knockback": 0.5,
+      // 前摇时长，单位：秒
+      "prep": 0.1
+    }
+  },
+  "allow_attachment_types": [
+    "extended_mag",
+    "scope",
+	"laser",
+	"muzzle",
+    "grip",
+    "stock"
+  ]
+}

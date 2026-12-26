@@ -1,0 +1,8 @@
+{
+  "type": "GPS_MUNITION",
+  "displayName": "GBU-53/B StormBreaker",
+  "shortName": "GBU-53",
+  "item": "ww3:gbu53",
+  "weaponEntityID": "gbu53",
+  "mustBeInZoneToFire": true
+}

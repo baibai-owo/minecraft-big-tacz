@@ -1,0 +1,48 @@
+{
+  "model": "fmic:melee/kd_geo",
+  "animation": "fmic:melee/kd",
+  "state_machine": "lrtactical:default_melee_state_machine",
+  "texture": "fmic:melee/kd",
+  "slot_texture": "fmic:melee/slot/kd",
+  "transforms": {
+    "thirdperson_righthand": {
+      "rotation": [90,0,90],
+      "translation": [-7,10.75,1],
+      "scale": [0.9,0.9,0.9]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [90,0,90],
+      "translation": [-7,10.75,1],
+      "scale": [0.9,0.9,0.9]
+    },
+    "ground": {
+      "rotation": [
+        90,
+        0,
+        90
+      ],
+      "translation": [
+        0,
+        15.5,
+        1
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "gui": {
+      "rotation": [0, 0, -45],
+      "translation": [4.5, 4, 0]
+    },
+    "head": {
+      "translation": [0, 4.75, 0]
+    },
+    "fixed": {
+      "translation": [0, 11, 0],
+      "rotation": [90, 0, 0],
+      "scale": [2, 2, 2]
+    }
+  }
+}

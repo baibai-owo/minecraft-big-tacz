@@ -1,0 +1,46 @@
+{
+  "type": "MUNITION",
+  "displayName": "AGM-158 JASSM",
+  "shortName": "AGM158",
+  "model": "weapons/agm158",
+  "connectPosition": [0, 0.21, 0],
+  // "smokeMotor": true,
+  "body": {
+    "mass": 1020,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.17, 0.225, 1.725],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.75,
+      "guidedVelocityTurnDegreesPerSecond": 10.0,
+      "guidedOrientationTurnDegreesPerSecond": 15.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.0, 0.0], "box": [0.085, 0.08, 1.615] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "LARGE",
+      "breakBlocksRadius": 16,
+      "damageRadius": 24,
+      "maxDamage": 350
+    }
+  },
+  "guidance": {
+    "type": "GPS"
+  },
+  "timedAnimations": [{
+    "delaySeconds": 0.25,
+    "animateSeconds": 0.5,
+    "animations": ["agm158_foldout"]
+  }],
+  "windSounds": ["core/munition_ext", "core/munition_whine_ext"],
+  "shootSounds": [
+    { "sound": "weapons.weapon_drop_ext", "isExternal": true, "hearRange": 100, "pitchRandom": 0.1 },
+    { "sound": "weapons.weapon_drop_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

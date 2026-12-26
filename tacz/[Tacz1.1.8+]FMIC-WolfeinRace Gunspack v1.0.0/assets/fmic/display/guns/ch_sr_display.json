@@ -1,0 +1,46 @@
+{
+  "model": "fmic:gun/ch_sr_geo",
+  "texture": "fmic:gun/uv/ch_sr",
+  "slot": "fmic:gun/slot/ch_sr",
+  "hud": "fmic:gun/hud/ch_sr",
+  "animation": "fmic:ch_sr",
+  "state_machine": "tacz:taurus500_state_machine",
+  "default_animation": "fmic:sniper_default",
+  "player_animator_3rd": "tacz:rifle_default.player_animation",
+  // 弹药计量样式，可选值：”normal“(显示实际值)、”percent“(显示百分比)，默认为”normal“
+  "ammo_count_style": "percent",
+  "iron_zoom": 1.5,
+  "zoom_model_fov": 45,
+  "third_person_animation": "default",
+  "transform": {
+    "scale": {
+      "thirdperson": [0.6, 0.6, 0.6],
+      "ground": [0.6, 0.6, 0.6],
+      "fixed": [1.2, 1.2, 1.2]
+    }
+  },
+  "muzzle_flash": {
+    "texture": "fmic:flash/fmic_muzzle_flash_na",
+    "scale": 4
+  },
+  "shell": {
+    "initial_velocity": [5, 2, 1],
+    "random_velocity": [1, 1, 0.25],
+    "acceleration": [0.0, -10, 0.0],
+    "angular_velocity": [360, -1200, 90],
+    "living_time": 1.0
+  },
+  "sounds": {
+    "shoot": "fmic:fmic_guns/ch_sr_shoot",
+    "shoot_3p": "fmic:fmic_guns/ch_sr_shoot",
+    "silence": "fmic:awp/cs_awp_silence",
+    "silence_3p": "fmic:awp/cs_awp_silence_3p",
+    "draw": "fmic:awp/cs_awp_draw",
+    "put_away": "fmic:awp/cs_awp_put_away",
+    "head_hit": "fmic:tris_hit1",
+    "flesh_hit": "fmic:tris_hit2",
+	"kill": "fmic:fmic_kill2",
+    "dry_fire": "fmic:emx_dw2",
+    "fire_select": "fmic:emx_mode"
+  }
+}

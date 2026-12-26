@@ -1,0 +1,7 @@
+{
+    "name": "cap.gun.urgi",
+    "display": "cap:urgi_sds_display",
+    "data": "cap:urgi_sds_data",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

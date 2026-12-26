@@ -1,0 +1,13 @@
+{
+  "type": "ACTIVE_RADAR_MISSILE",
+  "displayName": "AGM-114L Hellfire",
+  "shortName": "AGM-114L",
+  "item": "ww3:agm114l",
+  "weaponEntityID": "agm114l",
+  "cooldownBetweenShotsSeconds": 2,
+  "fireConfirm": {},
+  "dlzProvider": {
+    "mustBeInZoneToFire": true,
+    "baseMinRange": 250
+  }
+}

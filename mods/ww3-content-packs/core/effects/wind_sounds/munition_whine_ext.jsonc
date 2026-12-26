@@ -1,0 +1,7 @@
+{
+  "sound": "foley.munition_wind_whine_ext",
+  "isExternal": true,
+  "hearRange": 220,
+  "volume": "min(1, div(x, 80))",
+  "pitch": "add(0.5, div(x, 90))"
+}

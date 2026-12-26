@@ -1,0 +1,6 @@
+{
+  "sound": "engines.bladeslap.loop_4_ext",
+  "isExternal": true,
+  "hearRange": 250,
+  "minIntensity": 0.1
+}

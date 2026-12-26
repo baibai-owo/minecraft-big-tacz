@@ -1,0 +1,9 @@
+{
+  "sound": {
+    "sound": "alerts.viper.no_gear",
+    "channel": "VOICE_3",
+    "looping": true
+  },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 0 },
+  "belowSpeedMps": 15
+}

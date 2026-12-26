@@ -1,0 +1,80 @@
+{
+  "type": "AIRPLANE",
+
+  // Thrust options
+  "thrustCoef": 0.22,
+  "thrustSpeeds": [
+    [0.0, 0.7],
+    [30.0, 1.0]
+  ],
+  "slowReverseThrustMultiplier": 0.1,
+  "slowReverseThrustMaxSpeed": 5.0,
+
+  // Dynamic mass options
+  "fuelMassMultiplier": 0.5,
+  "storesMassMultiplier": 0.5,
+
+  // Drag options
+  "baseDragCoef": 0.7,
+  "inducedDragCoef": 0.15,
+  "gearDownDragMultiplier": 1.25,
+  "directionalDrag": { "forward": 1.0, "back": 1.5, "left": 1.5, "right": 1.5, "up": 3.0, "down": 3.0 },
+  "dragSpeeds": [
+    [0.0, 2.0],
+    [30.0, 1.0],
+    [80.0, 1.0],
+    [200.0, 5.0]
+  ],
+
+  // Angular drag options
+  "baseAngularDragCoef": 1.0,
+  "pitchDragMultiplier": 1.0,
+  "yawDragMultiplier": 1.0,
+  "rollDragMultiplier": 1.0,
+
+  // Lift options
+  "liftCoef": 2.0,
+  "liftYawCoef": 1.0,
+
+  // Angle of attack options
+  "criticalAOA": 14.0,
+  "maxAOA": 30.0,
+  "criticalYawAOA": 15.0,
+  "maxYawAOA": 30.0,
+  "baseAOA": 1.0,
+  "gearDownLiftMultiplier": 1.1,
+
+  // Control authority options
+  "authorityStartAtSpeed": 20.0,
+  "authorityFullAtSpeed": 40.0,
+  "pitchRate": 10.0,
+  "yawRate": 5.0,
+  "rollRate": 30.0,
+  "pitchOnsetRate": 0.05,
+  "yawOnsetRate": 0.1,
+  "rollOnsetRate": 0.1,
+  "controlDampFactor": 0.2,
+  "controlReversalFactor": 2.0,
+
+  // Yaw slip options
+  "yawSlipInputFactor": 1.25,
+  "maxYawInputFactor": 1.0,
+
+  // Stall forces options
+  "noseHeavyCoef": 1.0,
+  "noseHeavyStartSpeed": 10.0,
+  "noseHeavyEndSpeed": 40.0,
+
+  // Auto roll to center options
+  "rollRecenterEaseAngle": 10.0,
+
+  // Flight control system options
+  "fcsMaxAOA": 25.0,
+  "fcsMinAOA": -20.0,
+  "fcsAOABlendRange": 10.0,
+  "fcsAOAGain": 1.0,
+  "fcsMaxG": 4.0,
+  "fcsMinG": -3.0,
+  "fcsGBlendRange": 1.0,
+  "fcsGGain": 5.0
+}

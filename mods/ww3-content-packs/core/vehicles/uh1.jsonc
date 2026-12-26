@@ -1,0 +1,235 @@
+{
+  "_testAllAnimations": true,
+  "displayName": "UH-1C Huey",
+  "shortName": "UH-1C",
+  "description": "Transport & light attack helicopter",
+  "category": "HELICOPTER",
+  "icon": "vehicles/mi8",
+  "models": [
+    { "id": "models/helicopters/uh1/1", "name": "US Army" },
+    { "id": "models/helicopters/uh1/4", "name": "US Army 2" },
+    { "id": "models/helicopters/uh1/5", "name": "US Army, Shark" },    
+    { "id": "models/helicopters/uh1/2", "name": "US Navy" },
+    { "id": "models/helicopters/uh1/3", "name": "US Marines" }
+  ],
+  "maxHealth": 200,
+  "heatSignatureMultiplier": 1.0,
+  "canFireWeaponsOnGround": true,
+  "recipe": {
+    "items": [{ "item": "minecraft:iron_block", "count": 20 }]
+  },
+  "display": {
+    "gui": { "translation": [0.251, -3.0, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.06 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.05 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.05 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.05 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.05 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.05 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.05 }
+  },
+  "body": {
+    "mass": 10000,
+    "centerOfMass": [0, 1.5, 0],
+    "visualCenter": [0, 2.5, 0],
+    "boundingCenter": [0.0, 3.0, -1.7],
+    "boundingBox": [9.25, 3.0, 11.25],
+    "physics": "core/uh1"
+  },
+  "hitboxes": [
+    {
+      "position": [-1.767, 0.293, 0.912],
+      "box": [0.075, 0.258, 2.275],
+      "material": "SKID"
+    },
+    {
+      "position": [1.767, 0.293, 0.912],
+      "box": [0.075, 0.258, 2.275],
+      "material": "SKID"
+    },
+    { "position": [0.0, 1.9, 2.61], "box": [1.614, 1.27, 0.57] },
+    { "position": [0.0, 3.0, 1.3], "box": [1.625, 0.19999999, 1.05] },
+    { "position": [0.0, 3.1, -1.32], "box": [0.575, 0.575, 1.95] },
+    {
+      "position": [0.0, 1.83, -3.61],
+      "box": [0.625, 0.69, 1.53],
+      "rotate": [7.7, 0.0, 0.0]
+    },
+    {
+      "position": [-0.01, 2.23, -6.375],
+      "box": [0.5, 0.54, 1.305],
+      "rotate": [2.7, 0.0, 0.0]
+    },
+    {
+      "position": [0.0, 2.46, -8.32],
+      "box": [0.38, 0.445, 0.645],
+      "rotate": [6.3, 0.0, 0.0]
+    },
+    {
+      "position": [0.0, 3.43, -10.06],
+      "box": [0.22999999, 1.425, 0.56],
+      "rotate": [-40.4, 0.0, 0.0]
+    },
+    { "position": [1.11, 2.3, -7.06], "box": [0.78, 0.07, 0.475] },
+    { "position": [-1.11, 2.3, -7.06], "box": [0.78, 0.07, 0.475] },
+    { "position": [-0.005, 0.87, 1.335], "box": [1.629, 0.185, 1.007] },
+    { "position": [-0.01, 1.93, 0.31], "box": [1.625, 0.875, 0.01] },
+    {
+      "position": [1.01, 2.0, -0.82],
+      "box": [0.145, 1.0, 1.205],
+      "rotate": [0.1, 22.2, 0.0]
+    },
+    {
+      "position": [-1.01, 2.0, -0.82],
+      "box": [0.145, 1.0, 1.205],
+      "rotate": [0.1, -20.5, 0.0]
+    },
+    { "position": [0.0, 3.0, -0.105], "box": [1.255, 0.05, 0.419] },
+    {
+      "position": [-0.03, 2.44, 3.945],
+      "box": [1.013, 0.078, 1.034],
+      "rotate": [42.2, 0.0, 0.0]
+    },
+    { "position": [0.055, 0.925, -0.925], "box": [0.539, 0.25, 1.269] },
+    { "position": [-0.005, 1.23, 5.28], "box": [0.319, 0.562, 0.516] },
+    { "position": [-0.005, 1.155, 3.875], "box": [1.434, 0.5, 0.882] }
+  ],
+  "input": "internal/aircraft",
+  "fuel": { "max": 500 },
+  "seats": [
+    {
+      "position": [0.7, 1.4, 2.7],
+      "dismount": [3, 0, 2],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/gauge_helicopter",
+      "defaultMuffleIntensity": 0.25
+    },
+    {
+      "position": [-0.7, 1.4, 2.7],
+      "dismount": [-3, 0, 2],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/gauge_helicopter",
+      "defaultMuffleIntensity": 0.25
+    },
+    {
+      "position": [0.9, 1.0, 1.2],
+      "dismount": [3, 0, 2],
+      "direction": -90,
+      "canControl": false,
+      "canUseAvionics": false,
+      "overlay": "internal/simple_gunner",
+      "defaultMuffleIntensity": 0
+    },
+    {
+      "position": [-0.9, 1.0, 1.2],
+      "dismount": [-3, 0, 2],
+      "direction": 90,
+      "canControl": false,
+      "canUseAvionics": false,
+      "overlay": "internal/simple_gunner",
+      "defaultMuffleIntensity": 0
+    }
+  ],
+  "engines": [{
+    "inherit": "core/helicopter_1",
+    "spinAnimations": ["toprotor", "backrotor"],
+    "failedAlertSound": { "sound": "alerts.helicopter.engine_warning_1", "looping": true },
+    "failedAlertPlayer": { "type": "LOOPING", "repeatEverySeconds": 0 }
+  }],
+  "weapons": [
+    {
+      "label": "Grenade Launcher",
+      "isFixed": true,
+      "position": [0, 0.75, 4],
+      "pylons": [{ "inherit": "core/m75_launcher", "seats": [0, 1] }]
+    },
+    {
+      "label": "Left Door Gun",
+      "isFixed": true,
+      "position": [1.88, 1.77, 1.2],
+      "pylons": [{
+        "inherit": "core/m60_door_gun",
+        "seats": [2],
+        "aim": {
+          "type": "HEAD_PIVOT_POINT",
+          "position": [0, 0, 0],
+          "length": 3.0,
+          "initialYaw": -90,
+          "minYawDegrees": -60,
+          "maxYawDegrees": 60,
+          "minPitchDegrees": -45,
+          "maxPitchDegrees": 45,
+          "xAxisAnimations": [{ "name": "LgunZ", "startDegrees": 90, "endDegrees": -90 }],
+          "yAxisAnimations": [{ "name": "LgunY", "startDegrees": -90, "endDegrees": 90 }]
+        }
+      }]
+    },
+    {
+      "label": "Right Door Gun",
+      "isFixed": true,
+      "position": [-1.88, 1.77, 1.2],
+      "pylons": [{
+        "inherit": "core/m60_door_gun",
+        "seats": [3],
+        "aim": {
+          "type": "HEAD_PIVOT_POINT",
+          "position": [0, 0, 0],
+          "length": 3.0,
+          "initialYaw": 90,
+          "minYawDegrees": -60,
+          "maxYawDegrees": 60,
+          "minPitchDegrees": -45,
+          "maxPitchDegrees": 45,
+          "xAxisAnimations": [{ "name": "RgunZ", "startDegrees": 90, "endDegrees": -90 }],
+          "yAxisAnimations": [{ "name": "RgunY", "startDegrees": 90, "endDegrees": -90 }]
+        }
+      }]
+    },
+    {
+      "label": "1L",
+      "position": [2.5, 1.05, -0.12],
+      "pylons": [
+        { "inherit": "core/m134_minigun", "seats": [0, 1] }
+      ]
+    },
+    {
+      "label": "2L",
+      "position": [2.1, 1.05, -0.12],
+      "pylons": [
+        { "inherit": "core/hydra_rockets_pod", "seats": [0, 1] }
+      ]
+    },
+    {
+      "label": "2R",
+      "position": [-2.1, 1.05, -0.12],
+      "pylons": [
+        { "inherit": "core/hydra_rockets_pod", "seats": [0, 1] }
+      ]
+    },
+    {
+      "label": "1R",
+      "position": [-2.5, 1.05, -0.12],
+      "pylons": [
+        { "inherit": "core/m134_minigun", "seats": [0, 1] }
+      ]
+    }
+  ],
+  "externalLights": [
+    { "position": [0, 4.77, -11.0], "color": [1, 1, 1], "radius": 0.2 }
+  ],
+  "baroAltimeter": "internal/default",
+  "radioAltimeter": "internal/default",
+  "fuelAlerts": "core/helicopter",
+  "waypoints": { "max": 10 },
+  "map": "internal/gauge",
+
+  // Effects
+  "distantAirSounds": "internal/helicopter",
+  "windSounds": ["core/aircraft_1_ext", "core/aircraft_1_in"],
+  "bladeslapSounds": ["core/helicopter_3_ext", "core/helicopter_3_in"],
+  "rotorDust": [{ "radius": 10 }],
+  "altitudeAlerts": "core/helicopter",
+  "gForceShakers": ["core/helicopter"],
+  "gForceSounds": ["core/rotor_vibration_in", "core/cockpit_shake_2_in"]
+}

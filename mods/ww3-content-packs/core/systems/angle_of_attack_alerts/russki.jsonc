@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.russki.angle_of_attack",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 5 },
+  "minAoA": 30
+}

@@ -1,0 +1,6 @@
+{
+  "name": "cap.attachment.stock_moe_s.name",
+  "display":"cap:stock_moe_s_display",
+  "data": "cap:stock_ctr_ix_data",
+  "type": "stock"
+}

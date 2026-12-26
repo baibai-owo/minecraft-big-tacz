@@ -1,0 +1,13 @@
+{
+  "name": "27x145mm HEI Ammo",
+  "hasDurability": true,
+  "maxCount": 300,
+  "modelType": "VANILLA_FLAT",
+  "texture": "item/27mm_ammo",
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

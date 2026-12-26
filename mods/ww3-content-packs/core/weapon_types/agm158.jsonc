@@ -1,0 +1,8 @@
+{
+  "type": "GPS_MUNITION",
+  "displayName": "AGM-158 JASSM",
+  "shortName": "AGM-158",
+  "item": "ww3:agm158",
+  "weaponEntityID": "agm158",
+  "mustBeInZoneToFire": true
+}

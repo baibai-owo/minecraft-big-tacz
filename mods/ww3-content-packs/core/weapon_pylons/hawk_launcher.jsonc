@@ -1,0 +1,53 @@
+{
+  "type": "RACK",
+  "weapon": "core/mim23",
+  "points": [
+    { "position": [1.15, -0.55, 0], "direction": [0, 0, 1] },
+    { "position": [0, 0, 0], "direction": [0, 0, 1] },
+    { "position": [-1.15, -0.55, 0], "direction": [0, 0, 1] }
+  ],
+  "maxStock": 9,
+  "reloadSeconds": 10,
+  "aim": {
+    "type": "RADAR_AND_HEAD",
+    "position": [0, -0.4, 0],
+    "length": 1.5,
+    "minPitchDegrees": -1.0,
+    "maxPitchDegrees": 36.6,
+    "minYawDegrees": -360,
+    "maxYawDegrees": 360,
+    "minLockPitchDegrees": 25,
+    "maxLockPitchDegrees": 36.6,
+    "yawRate":  180,
+    "pitchRate": 60,
+    "xAxisAnimations": [{ "name": "Head", "startDegrees": -1, "endDegrees": 36.6 }],
+    "yAxisAnimations": [{ "name": "Base", "startDegrees": -180, "endDegrees": 180 }],
+    "moveSounds": [
+      {
+        "sound": "foley.electric_motor_ext",
+        "isExternal": true,
+        "hearRange": 50,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      },
+      {
+        "sound": "foley.electric_motor_in",
+        "isExternal": false,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.15,
+        "volumeFadeIn": "range(x, 0, 0.15)",
+        "volumeFadeOut": "range(x, 0, 0.15)",
+        "pitch": 2.0,
+        "pitchFadeIn": "range(x, 1.9, 2.0)",
+        "pitchFadeOut": "range(x, 1.9, 2.0)"
+      }
+    ]
+  }
+}

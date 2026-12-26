@@ -1,0 +1,20 @@
+{
+  "colors": {
+    "bg_top": -15986150,
+    "top_bar": -16777216,
+    "rect_bg": -2030043136,
+    "name_strip": 1476395008,
+    "panel": -15393240,
+    "bg_bottom": -16447476,
+    "text_soft": -353176329,
+    "text_white": -234881025,
+    "edit_type_text": -178172
+  },
+  "guideImage": "",
+  "guideOpacity": 1.0,
+  "guideStretch": true,
+  "menuX": -1.0,
+  "menuY": -1.0,
+  "panelX": 0.5875,
+  "panelY": 0.1661721
+}

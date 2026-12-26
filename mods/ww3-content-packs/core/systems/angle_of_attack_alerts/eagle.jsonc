@@ -1,0 +1,5 @@
+{
+  "sound": { "sound": "alerts.eagle.stall", "channel": "VOICE_3", "looping": true },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 0 },
+  "minAoA": 30
+}

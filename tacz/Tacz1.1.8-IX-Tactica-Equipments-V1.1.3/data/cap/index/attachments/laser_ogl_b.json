@@ -1,0 +1,7 @@
+{
+  "name": "cap.attachment.laser_ogl_b.name",
+  "display": "cap:laser_ogl_b_display",
+  "tooltip": "cap.laser_ix.desc",
+  "data": "cap:laser_raidx_data",
+  "type": "laser"
+}

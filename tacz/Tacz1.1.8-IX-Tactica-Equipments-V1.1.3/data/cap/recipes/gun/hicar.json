@@ -1,0 +1,26 @@
+{
+  "materials": [
+		{
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:b"
+        }
+      },
+      "count": 20 
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "cap:hicar",
+    "attachments": {
+    "scope": "cap:sight_exp3_alsace_ix_s",
+    "stock": "cap:stock_ctr_gbrs_s_ix",
+    "grip": "cap:grip_molk_long_s",
+    "extended_mag": "tacz:extended_mag_2",
+    "laser": "cap:laser_ogl_b"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

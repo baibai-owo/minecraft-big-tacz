@@ -1,0 +1,14 @@
+{
+  "overlay": "modern_map",
+  "canDetect": ["AIRCRAFT"],
+  "beamWidth": 10,
+  "beamHeight": 80,
+  "scanDegrees": 120,
+  "scanSeconds": 3,
+  "maxRange": 5000,
+  "rwrRange": 7500,
+  "position": [0, 2, 0],
+  "emitterID": "su33",
+  "emitterSymbol": "33^",
+  "emitterLethality": 5
+}

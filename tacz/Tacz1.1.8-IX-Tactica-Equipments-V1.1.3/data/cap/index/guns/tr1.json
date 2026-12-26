@@ -1,0 +1,8 @@
+{
+    "name": "cap.gun.tr1",
+    "display": "cap:tr1_display",
+    "data": "cap:tr1_data",
+    "tooltip": "cap.gun.tr1.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

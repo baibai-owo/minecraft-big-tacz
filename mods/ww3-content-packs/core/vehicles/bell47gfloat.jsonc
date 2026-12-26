@@ -1,0 +1,128 @@
+{
+  "displayName": "Bell 47G (Float)",
+  "shortName": "Bell47",
+  "description": "Civilian helicopter",
+  "category": "HELICOPTER",
+  "icon": "vehicles/mi8",
+  "models": [
+    { "id": "models/helicopters/bell47gfloat/1", "name": "Default Livery" }
+  ],  
+  "maxHealth": 100,
+  "heatSignatureMultiplier": 0.8,
+  "placableOnWater": true,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 64 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [3.0, -3.5, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.095 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.08 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.08 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.08 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.08 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.08 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.08 }
+  },
+  "body": {
+    "mass": 10000,
+    "centerOfMass": [0, 1, 0],
+    "visualCenter": [0, 3.0, 0],
+    "boundingCenter": [0.0, 2.5, -2.5], 
+    "boundingBox": [6.7, 2.5, 8.8],
+    "physics": "core/bell47"
+  },
+"hitboxes": [
+    { "position": [1.7, 0.5, -1.0], "box": [0.5, 0.5, 3.0], "material": "SKID" },
+    { "position": [-1.7, 0.5, -1.0], "box": [0.5, 0.5, 3.0], "material": "SKID" },
+    { "position": [0.0, 2.5, 0.05], "box": [1.15, 1.5, 1.95] },
+    { "position": [0.0, 1.9, -4.9], "box": [0.9, 1.0, 3.0] },
+    { "position": [0.0, 2.3, -9.4], "box": [0.4, 0.6, 1.75] }
+  ],
+  "input": {
+    "inherit": "internal/aircraft",
+    "pitchAxisAnimations": [{ "name": "stickLX", "rangeMultiplier": 0.25 }, { "name": "stickRX", "rangeMultiplier": 0.25 }],
+    "rollAxisAnimations": [{ "name": "stickLY", "rangeMultiplier": 0.25, "flip": true }, { "name": "stickRY", "rangeMultiplier": 0.25, "flip": true }]
+  },
+  "floats": [
+    {
+      "inherit": "internal/float",
+      "position": [1.7, -0.15, 1.75],
+      "radius": 0.3,
+      "steeringDegrees": 25,
+      "baseResistance": 50,
+      "buoyancyStiffness": 15,
+      "maxBuoyancyForce": 20
+    },
+    {
+      "inherit": "internal/float",
+      "position": [-1.7, -0.15, 1.75],
+      "radius": 0.3,
+      "steeringDegrees": 25,
+      "baseResistance": 50,
+      "buoyancyStiffness": 15,
+      "maxBuoyancyForce": 20
+    },
+    {
+      "inherit": "internal/float",
+      "position": [1.7, -0.15, -3.75],
+      "radius": 0.3,
+      "baseResistance": 50,
+      "buoyancyStiffness": 15,
+      "maxBuoyancyForce": 20
+    },
+    {
+      "inherit": "internal/float",
+      "position": [-1.7, -0.15, -3.75],
+      "radius": 0.3,
+      "baseResistance": 50,
+      "buoyancyStiffness": 15,
+      "maxBuoyancyForce": 20
+    }
+  ],
+  "fuel": { "max": 1000 },
+  "seats": [
+    {
+      "position": [0.475, 1.439, 0.114],
+      "dismount": [3, 2, 5.8],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/gauge_helicopter"
+    },
+    {
+      "position": [-0.475, 1.439, 0.114],
+      "dismount": [3, 2, 5.8],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/gauge_helicopter"
+    }
+  ],
+  "engines": [{
+    "inherit": "core/bell47",
+    "spinAnimations": ["prop1", "prop2"],
+    "failedAlertSound": { "sound": "alerts.helicopter.engine_warning_1", "looping": true },
+    "failedAlertPlayer": { "type": "LOOPING", "repeatEverySeconds": 0 }
+  }],
+  "externalLights": [
+    { "position": [-0.8, 1.1, -1.8], "color": [0, 1, 0], "radius": 0.15 },
+    { "position": [0.8, 1.1, -1.8], "color": [1, 0, 0], "radius": 0.15 },
+    { "position": [1.1, 2.4, -7.567], "color": [1, 1, 1], "radius": 0.15 },
+    { "position": [-1.1, 2.4, -7.567], "color": [1, 1, 1], "radius": 0.15 }
+  ],
+  "baroAltimeter": "internal/default",
+  "radioAltimeter": "internal/default",
+  "waypoints": { "max": 10 },
+  "map": "internal/gauge",
+  "autopilot": { "modes": ["HOVER_HOLD"] },
+  
+  // Effects
+  "distantAirSounds": "internal/helicopter",
+  "windSounds": ["core/helicopter_1_ext", "core/helicopter_1_in"],
+  "bladeslapSounds": ["core/helicopter_2_ext", "core/helicopter_2_in"],
+  "tailRotorSounds": ["core/littlebird_ext", "core/littlebird_in"],
+  "rotorDust": [{ "radius": 10 }],
+  "altitudeAlerts": "core/helicopter",
+  "fuelAlerts": "core/hornet",
+  "gForceShakers": ["core/helicopter"],
+  "gForceSounds": ["core/rotor_vibration_in", "core/cockpit_shake_1_in"]
+}

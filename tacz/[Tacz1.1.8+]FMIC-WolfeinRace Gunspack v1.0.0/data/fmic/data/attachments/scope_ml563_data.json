@@ -1,0 +1,63 @@
+{
+  "gunsmithlib_extension": {
+    "attribute_modifiers": [
+      {
+        // 修饰器作用的属性
+        "attribute": "gunsmithlib:aim_lock_angle",
+        // 修饰器id。
+        // 请使用 https://www.uuidgenerator.net/ 生成独特的 uuid，
+        // 你使用的 uuid 不应该与任何你看到的 uuid 相同，除非你明确知道这样做会导致什么后果。
+        "id": "e16d5c68-6eb9-4639-83cb-fa8ecfaeea8c",
+        "name": "Fire Control System",
+        // 修饰器的值
+        "amount": "20",
+        // 修饰器的运算模式
+        // 可选，默认为 ADDITION（加算）
+        "operation": "ADDITION"
+      },
+      {
+        // 修饰器作用的属性
+        "attribute": "gunsmithlib:aim_lock_range",
+        // 修饰器id。
+        // 请使用 https://www.uuidgenerator.net/ 生成独特的 uuid，
+        // 你使用的 uuid 不应该与任何你看到的 uuid 相同，除非你明确知道这样做会导致什么后果。
+        "id": "b75cee6e-c4da-41f2-b419-bb0b7d766a2a",
+        "name": "Fire Control System",
+        // 修饰器的值
+        "amount": "500",
+        // 修饰器的运算模式
+        // 可选，默认为 ADDITION（加算）
+        "operation": "ADDITION"
+      }
+    ]
+	},
+  "weight": 0.27,
+  "ads": {
+    "addend": -0.015
+  },
+  "aim_inaccuracy": {
+    "multiplier": 0.97
+  },
+   "explosion": {
+	"explode": false,
+	"radius": {
+		"addend": 0.1
+	},
+	"damage": {
+		"addend": 4.0
+	},
+	"knockback": false,
+	"destroy_block": false,
+	"delay": {
+		"addend": 1.0
+    }
+   },
+   "damage": {
+		"addend": 25.0
+   },
+  // 爆头配置
+   "head_shot":{
+   "addend": 0.1
+  // "multiplier": 1.5
+   }
+}

@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.hornet.check_gear",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 2 },
+  "belowSpeedMps": 38
+}

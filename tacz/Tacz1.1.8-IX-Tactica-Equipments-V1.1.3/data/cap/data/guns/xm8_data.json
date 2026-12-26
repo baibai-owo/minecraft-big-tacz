@@ -1,0 +1,107 @@
+{
+  "ammo": "tacz:308",
+  "ammo_amount": 20,
+  "extended_mag_ammo_amount": [
+    25,
+    35,
+    40
+  ],
+  "bolt": "closed_bolt",
+  "rpm": 640,
+  "script": "tacz:xmag_reload_logic",
+  "script_param": {
+    "reload_feed": 1.37,
+    "reload_cooldown": 1.5,
+    "empty_feed": 2.25,
+    "empty_cooldown": 2.7,
+    "reload_xmag_1_feed": 1.23,
+    "reload_xmag_1_cooldown": 1.5,
+    "empty_xmag_1_feed": 2.25,
+    "empty_xmag_1_cooldown": 2.7,
+    "reload_xmag_2_feed": 1.23,
+    "reload_xmag_2_cooldown": 1.5,
+    "empty_xmag_2_feed": 2.25,
+    "empty_xmag_2_cooldown": 2.7,
+    "reload_xmag_3_feed": 1.33,
+    "reload_xmag_3_cooldown": 1.7,
+    "empty_xmag_3_feed": 2.15,
+    "empty_xmag_3_cooldown": 2.5
+  },
+  "bullet": {
+    "life": 1,
+    "bullet_amount": 1,
+    "damage": 13,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.5,
+      "head_shot_multiplier": 1.5,
+      "damage_adjust": [
+        {"distance": 32, "damage": 13},
+        {"distance": 60, "damage": 11.8},
+        {"distance": 85, "damage": 10},
+        {"distance": "infinite", "damage": 10}
+      ]
+    },
+    "speed": 265,
+    "gravity": 0.0245,
+    "knockback": 0,
+    "friction": 0.01,
+    "ignite": false,
+    "pierce": 1
+  },
+  "reload": {
+    "type": "magazine",
+    "feed": {
+      "empty": 1.87,
+      "tactical": 1.40
+    },
+    "cooldown": {
+      "empty": 2.2,
+      "tactical": 1.87
+    }
+  },
+  "draw_time": 0.65,
+  "put_away_time": 0.43,
+  "aim_time": 0.3,
+  "sprint_time": 0.2,
+  "crawl_recoil_multiplier": 0.55,
+  "fire_mode": [
+    "semi",
+    "auto"
+  ],
+  "burst_data": {
+    "continuous_shoot": false,
+    "count": 2,
+    "bpm": 900,
+    "min_interval": 0.3
+  },
+  "recoil": {
+   "pitch": [
+      {"time": 0, "value": [0.25, 0.95]},
+      {"time": 0.12, "value": [0.25, 0.95]},
+      {"time": 0.3, "value": [-0.2, -0.2]},
+      {"time": 0.45, "value": [0, 0]}
+    ],
+    "yaw": [
+      {"time": 0, "value": [-0.3, 0.55]},
+      {"time": 0.12, "value": [-0.3, 0.55]},
+      {"time": 0.3, "value": [0, 0]}
+    ]
+  },
+  "inaccuracy": {
+    "stand": 2,
+    "move": 3,
+    "sneak": 1,
+    "lie": 0.7,
+    "aim": 0.1
+  },
+  "allow_attachment_types": [
+    "scope",
+    "stock",
+    "grip",
+    "extended_mag",
+    "module",
+    "muzzle",
+    "laser"
+  ]
+}

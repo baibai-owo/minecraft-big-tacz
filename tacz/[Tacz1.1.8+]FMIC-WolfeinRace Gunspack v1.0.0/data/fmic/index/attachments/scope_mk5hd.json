@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.scope_mk5hd.name",
+	"tooltip": "fmic.attachment.scope_mk5hd.tooltip",
+	"display": "fmic:scope_mk5hd_display",
+	"data": "fmic:scope_mk5hd_data",
+	"type": "scope",
+    "sort": 24100
+}

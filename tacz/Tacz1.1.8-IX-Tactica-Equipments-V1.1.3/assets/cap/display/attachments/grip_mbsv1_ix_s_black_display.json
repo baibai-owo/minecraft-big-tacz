@@ -1,0 +1,9 @@
+{
+  "slot": "cap:attachment/slot/grip_mbsv1_ix_s_black",
+  "model": "cap:attachment/grip_mbsv1_short_ix_geo",
+  "texture": "cap:attachment/uv/grip_mbsv1_ix_black",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

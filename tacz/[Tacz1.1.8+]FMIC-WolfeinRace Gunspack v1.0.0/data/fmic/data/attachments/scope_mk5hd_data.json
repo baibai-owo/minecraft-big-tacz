@@ -1,0 +1,14 @@
+{
+  "weight": 0.85,
+  "ads": {
+    "addend": 0.13
+  },
+  "aim_inaccuracy": {
+    "multiplier": 0.85
+  },
+  // 爆头配置
+   "head_shot":{
+	"addend": 0.1
+  // "multiplier": 1.5
+   }
+}

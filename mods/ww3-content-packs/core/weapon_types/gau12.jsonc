@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "GAU-12 Equalizer",
+  "shortName": "GAU-12",
+  "item": "ww3:25mm_gau12_ammo",
+  "weaponEntityID": "bullet_m61_vulcan"
+}

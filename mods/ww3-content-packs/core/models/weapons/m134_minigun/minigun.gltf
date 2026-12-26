@@ -1,0 +1,414 @@
+{
+  "asset": {
+    "generator": "Khronos glTF Blender I/O v4.1.62",
+    "version": "2.0"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        3
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Bone.001",
+      "rotation": [
+        0.1095665991306305,
+        -3.4606344456733495e-7,
+        -0.06722407788038254,
+        0.9917036890983582
+      ],
+      "scale": [
+        0.9999999403953552,
+        1,
+        0.9999999403953552
+      ],
+      "translation": [
+        9.313225746154785e-9,
+        0.434184730052948,
+        1.1175870895385742e-8
+      ]
+    },
+    {
+      "children": [
+        0
+      ],
+      "name": "Bone",
+      "rotation": [
+        0.5068104267120361,
+        -0.36672213673591614,
+        -0.36672210693359375,
+        0.6886016726493835
+      ],
+      "scale": [
+        0.9999988079071045,
+        0.9999998807907104,
+        0.9999969005584717
+      ]
+    },
+    {
+      "mesh": 0,
+      "name": "gun.L",
+      "skin": 0
+    },
+    {
+      "children": [
+        2,
+        1
+      ],
+      "name": "Armature",
+      "translation": [
+        0,
+        -0.2822141647338867,
+        -0.3138643503189087
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "channels": [
+        {
+          "sampler": 0,
+          "target": {
+            "node": 1,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 1,
+          "target": {
+            "node": 1,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 2,
+          "target": {
+            "node": 1,
+            "path": "scale"
+          }
+        },
+        {
+          "sampler": 3,
+          "target": {
+            "node": 0,
+            "path": "translation"
+          }
+        },
+        {
+          "sampler": 4,
+          "target": {
+            "node": 0,
+            "path": "rotation"
+          }
+        },
+        {
+          "sampler": 5,
+          "target": {
+            "node": 0,
+            "path": "scale"
+          }
+        }
+      ],
+      "name": "ArmatureAction",
+      "samplers": [
+        {
+          "input": 7,
+          "interpolation": "STEP",
+          "output": 8
+        },
+        {
+          "input": 7,
+          "interpolation": "STEP",
+          "output": 9
+        },
+        {
+          "input": 7,
+          "interpolation": "STEP",
+          "output": 10
+        },
+        {
+          "input": 7,
+          "interpolation": "STEP",
+          "output": 11
+        },
+        {
+          "input": 12,
+          "interpolation": "LINEAR",
+          "output": 13
+        },
+        {
+          "input": 7,
+          "interpolation": "STEP",
+          "output": 14
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "name": "helimat",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.5
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "UH1.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2,
+            "JOINTS_0": 3,
+            "WEIGHTS_0": 4
+          },
+          "indices": 5,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "source": 0
+    }
+  ],
+  "images": [
+    {
+      "mimeType": "image/png",
+      "name": "minigun",
+      "uri": "minigun.png"
+    }
+  ],
+  "skins": [
+    {
+      "inverseBindMatrices": 6,
+      "joints": [
+        1,
+        0
+      ],
+      "name": "Armature"
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 105,
+      "max": [
+        0.1767411231994629,
+        0.1282365322113037,
+        1.1010851860046387
+      ],
+      "min": [
+        -0.229386568069458,
+        -0.4302959442138672,
+        -0.401052862405777
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 105,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 105,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5121,
+      "count": 105,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 105,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5123,
+      "count": 162,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 2,
+      "type": "MAT4"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 2,
+      "max": [
+        3.375
+      ],
+      "min": [
+        0.041666666666666664
+      ],
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 2,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 2,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 2,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5126,
+      "count": 2,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5126,
+      "count": 81,
+      "max": [
+        3.375
+      ],
+      "min": [
+        0.041666666666666664
+      ],
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 81,
+      "type": "VEC4"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5126,
+      "count": 2,
+      "type": "VEC3"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 1260,
+      "byteOffset": 0,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1260,
+      "byteOffset": 1260,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 840,
+      "byteOffset": 2520,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 420,
+      "byteOffset": 3360,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1680,
+      "byteOffset": 3780,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteLength": 324,
+      "byteOffset": 5460,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteLength": 128,
+      "byteOffset": 5784
+    },
+    {
+      "buffer": 0,
+      "byteLength": 8,
+      "byteOffset": 5912
+    },
+    {
+      "buffer": 0,
+      "byteLength": 24,
+      "byteOffset": 5920
+    },
+    {
+      "buffer": 0,
+      "byteLength": 32,
+      "byteOffset": 5944
+    },
+    {
+      "buffer": 0,
+      "byteLength": 24,
+      "byteOffset": 5976
+    },
+    {
+      "buffer": 0,
+      "byteLength": 24,
+      "byteOffset": 6000
+    },
+    {
+      "buffer": 0,
+      "byteLength": 324,
+      "byteOffset": 6024
+    },
+    {
+      "buffer": 0,
+      "byteLength": 1296,
+      "byteOffset": 6348
+    },
+    {
+      "buffer": 0,
+      "byteLength": 24,
+      "byteOffset": 7644
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 7668,
+      "uri": "minigun.bin"
+    }
+  ]
+}

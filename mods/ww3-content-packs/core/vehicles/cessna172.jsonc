@@ -1,0 +1,140 @@
+{
+  "displayName": "Cessna 172 Skyhawk",
+  "shortName": "C172",
+  "description": "Civilian aircraft",
+  "category": "AIRPLANE",
+  "icon": "vehicles/p51",
+  "models": [
+    { "id": "models/planes/cessna172", "name": "Default Livery" }
+  ],
+  "maxHealth": 100,
+  "heatSignatureMultiplier": 0.5,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 64 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [-0.8, -3.0, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.095 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.05 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.08 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.08 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.08 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.08 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.08 }
+  },
+  "body": {
+    "mass": 980,
+    "centerOfMass": [0, 1, 1.6],
+    "visualCenter": [0, 2.5, 0],
+    "boundingCenter": [0.0, 1.875, 0.0], 
+    "boundingBox": [6.675, 1.875, 5.5],
+    "physics": "core/cessna"
+  },
+  "hitboxes": [
+    { "position": [0.0, 2.6, 1.61], "box": [6.5, 0.25, 0.85] },
+    { "position": [0.0, 1.6, 1.5], "box": [0.9, 0.75, 1.7] },
+    { "position": [0.0, 1.4, -1.7], "box": [0.9, 0.5, 1.5] },
+    { "position": [0.0, 1.3, 4.155], "box": [0.91, 0.45, 0.95] },
+    { "position": [1.1, 1.2, -4.2], "box": [0.9, 0.19999999, 0.6], "rotate": [0.0, 6.0, 0.0] },
+    { "position": [-1.1, 1.2, -4.2], "box": [0.9, 0.19999999, 0.6], "rotate": [0.0, -6.0, 0.0] },
+    { "position": [0.0, 2.25, -4.25], "box": [0.135, 0.875, 0.885], "rotate": [2.5, 0.0, 0.0] }
+  ],
+  "input": {
+    "inherit": "internal/aircraft",
+    "pitchAxisAnimations": [{ "name": "YokeX", "flip": true }],
+    "rollAxisAnimations": [{ "name": "YokeY", "flip": false }]
+  },
+  "seats": [
+    {
+      "position": [0.39, 1.075, 2.25],
+      "dismount": [3, 2, 5.8],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/gauge_aircraft"
+    },
+    {
+      "position": [-0.39, 1.075, 2.25],
+      "dismount": [3, 2, 4],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/gauge_aircraft"
+    },
+    {
+      "position": [0.38, 1.075, 0.855],
+      "dismount": [3, 2, 5.8],
+      "canControl": false,
+      "canUseAvionics": false
+    },
+    {
+      "position": [-0.38, 1.075, 0.855],
+      "dismount": [3, 2, 5.8],
+      "canControl": false,
+      "canUseAvionics": false
+    }
+  ],
+  "wheels": [
+    {
+      "inherit": "internal/aircraft",
+      "position": [0.0, 0.22, 3.745],
+      "radius": 0.25,
+      "steeringDegrees": 35,
+      "brakingForce": 7,
+      "baseResistance": 1.5,
+      "spinAnimations": ["frontWheelForward"],
+      "steeringAnimations": ["frontWheelTurn"]
+    },
+    {
+      "inherit": "internal/aircraft",
+      "position": [-1.25, 0.22, 1.295],
+      "radius": 0.3,
+      "brakingForce": 7,
+      "baseResistance": 1.5,
+      "spinAnimations": ["rearRightWheel"]
+    },
+    {
+      "inherit": "internal/aircraft",
+      "position": [1.25, 0.22, 1.295],
+      "radius": 0.3,
+      "brakingForce": 7,
+      "baseResistance": 1.5,
+      "spinAnimations": ["rearLeftWheel"]
+    }
+  ],
+  "wheelBraking": "internal/default",
+  "fuel": { "max": 150 },
+  "engines": [{
+    "inherit": "core/prop_1",
+    "position": [0, 1.5, 3.5],
+    "fuelConsumeIdle": 50,
+      "fuelConsumeMax": 200,
+    "spinAnimations": ["frontProp"]
+  }],
+  "controlSurfaces": {
+    "requirePower": "NONE",
+    "animations": [
+      { "name": "elevatorL", "pitch": -1 },
+      { "name": "elevatorR", "pitch": -1 },
+      { "name": "aileronL", "roll": -1 },
+      { "name": "aileronR", "roll": 1 },
+      { "name": "rudder", "yaw": -1 }
+    ]
+  },
+  "externalLights": [
+    { "position": [6.57, 2.74, 1.57], "color": [1, 0.5, 0.5], "radius": 0.15 },
+    { "position": [-6.57, 2.74, 1.57], "color": [0.5, 1, 0.5], "radius": 0.15 },
+    { "position": [0.0, 3.2, -4.6], "color": [1, 1, 1], "radius": 0.2 }
+  ],
+  "baroAltimeter": "internal/default",
+  "radioAltimeter": "internal/default",
+  "waypoints": { "max": 10 },
+  "map": "internal/gauge",
+
+  // Effects
+  "distantAirSounds": "internal/helicopter",
+  "windSounds": ["core/aircraft_1_ext", "core/aircraft_1_in"],
+  "angleOfAttackShakers": ["core/default"],
+  "angleOfAttackSounds": ["core/turbulence_1_in", "core/cockpit_shake_1_in"],
+  "groundMoveShakers": ["core/default"],
+  "angleOfAttackAlerts": ["core/cessna"]
+}

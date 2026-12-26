@@ -1,0 +1,38 @@
+{
+  "type": "MUNITION",
+  "displayName": "GBU-38 JDAM",
+  "shortName": "GBU38",
+  "model": "weapons/mk82",
+  "connectPosition": [0, 0.07, 0],
+  "body": {
+    "mass": 250,
+    "centerOfMass": [0, 0.1, 0],
+    "visualCenter": [0, 0.1, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.17, 0.225, 1.725],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 1.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.0, 0.0], "box": [0.085, 0.08, 1.615] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 8,
+      "damageRadius": 25,
+      "maxDamage": 220
+    }
+  },
+  "guidance": {
+    "type": "GPS"
+  },
+  "windSounds": ["core/munition_ext", "core/munition_whine_ext"],
+  "shootSounds": [
+    { "sound": "weapons.weapon_drop_ext", "isExternal": true, "hearRange": 100, "pitchRandom": 0.1 },
+    { "sound": "weapons.weapon_drop_in", "isExternal": false, "pitchRandom": 0.1 }
+  ]
+}

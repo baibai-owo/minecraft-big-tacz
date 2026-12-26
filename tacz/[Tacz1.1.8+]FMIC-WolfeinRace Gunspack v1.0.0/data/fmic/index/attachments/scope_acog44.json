@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.scope_acog44.name",
+	"tooltip": "fmic.attachment.scope_acog44.tooltip",
+	"display": "fmic:scope_acog44_display",
+	"data": "fmic:scope_acog44_data",
+	"type": "scope",
+    "sort": 24100
+}

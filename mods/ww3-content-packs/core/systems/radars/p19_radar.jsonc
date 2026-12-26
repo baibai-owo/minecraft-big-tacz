@@ -1,0 +1,61 @@
+{
+  "overlay": "sam_map",
+  "canDetect": ["AIRCRAFT", "MISSILE", "BOMB", "BALLISTIC_MISSILE"],
+  "beamWidth": 30,
+  "beamHeight": 80,
+  "scanDegrees": 360,
+  "scanSeconds": 12,
+  "maxRange": 10000,
+  "rwrRange": 12000,
+  "position": [0, 8, 0],
+  "spinAnimations": ["SPIN"],
+  "spinUpSeconds": 2,
+  "spinDownSeconds": 2,
+  "emitOnGround": true,
+  "emitterID": "p19_radar",
+  "emitterSymbol": "S",
+  "emitterLethality": 1,
+  "spinLoopSounds": [
+    {
+      "sound": "foley.radar_spin.loop_1_ext",
+      "isExternal": true,
+      "hearRange": 50,
+      "fadeInSeconds": 2,
+      "fadeOutSeconds": 2,
+      // "volume": 0.75,
+      "volume": 0.5,
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": 1.0,
+      "pitchFadeIn": "range(x, 0.8, 1.0)",
+      "pitchFadeOut": "range(x, 0.8, 1.0)"
+    },
+    {
+      "sound": "foley.radar_spin.loop_1_in",
+      "isExternal": false,
+      "fadeInSeconds": 2,
+      "fadeOutSeconds": 2,
+      "volume": 0.25,
+      "volumeFadeIn": "range(x, 0, 0.25)",
+      "volumeFadeOut": "range(x, 0, 0.25)",
+      "pitch": 1.0,
+      "pitchFadeIn": "range(x, 0.8, 1.0)",
+      "pitchFadeOut": "range(x, 0.8, 1.0)"
+    }
+  ],
+  "spinStopSounds": [
+    {
+      "sound": "foley.electric_motor_end_ext",
+      "isExternal": true,
+      "hearRange": 50,
+      "volume": 0.5,
+      "pitch": 1.0
+    },
+    {
+      "sound": "foley.electric_motor_end_in",
+      "isExternal": false,
+      "volume": 0.5,
+      "pitch": 1.0
+    }
+  ]
+}

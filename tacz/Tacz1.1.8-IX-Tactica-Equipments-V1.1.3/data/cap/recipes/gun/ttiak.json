@@ -1,0 +1,25 @@
+{
+  "materials": [
+	{
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:b"
+        }
+      },
+      "count": 20 
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "cap:ttiak",
+    "attachments": {
+    "scope": "cap:sight_slimline_zg_ix",
+    "stock": "cap:stock_moe_b",
+    "grip": "cap:grip_bcm",
+"extended_mag": "tacz:extended_mag_1"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

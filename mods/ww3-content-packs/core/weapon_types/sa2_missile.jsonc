@@ -1,0 +1,17 @@
+{
+  "type": "SEMI_ACTIVE_RADAR_MISSILE",
+  "displayName": "SA-2 SAM",
+  "shortName": "SA-2",
+  "item": "ww3:sa2_missile",
+  "weaponEntityID": "sa2_missile",
+  "cooldownBetweenShotsSeconds": 5,
+   "dlzProvider": {
+    "mustBeInZoneToFire": false,
+    "baseMinRange": 500
+  },
+  "autoGunner": {
+    "type": "RADAR_MISSILE",
+    "requireLockSeconds": 2,
+    "delayBetweenShotsSeconds": 4
+  }
+}

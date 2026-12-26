@@ -1,0 +1,182 @@
+{
+  "displayName": "Husky TSV",
+  "shortName": "Husky TSV",
+  "description": "Infantry mobility vehicle",
+  "category": "GROUND_VEHICLE",
+  "icon": "units/armor",
+  "models": [
+    { "id": "models/vehicles/husky_tsv/1", "name": "Default", "renderOffset": [0, 0, 0] }
+  ],
+  "maxHealth": 300,
+  "radarDetectionType": "GROUND_VEHICLE",
+  "heatSignatureMultiplier": 0.5,
+  "canFireWeaponsOnGround": true,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:feather", "count": 20 },
+      { "item": "minecraft:iron_ingot", "count": 69 },
+      { "item": "ww3:parachute", "count": 2 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [0.3, -4.0, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.14 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.14 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.14 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.14 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.14 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.14 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.14 }
+  },
+  "body": {
+    "mass": 16559,
+    "centerOfMass": [0, 0.5, 0],
+    "visualCenter": [0, 1.5, 0],
+    "boundingCenter": [0.0, 3.0, 0.0],
+    "boundingBox": [2, 3.0, 3.35],
+    "collisionDamageMultiplier": 0.25,
+    "physics": {
+      "type": "DRIVING",
+      "dragCoef": 0.3
+    }
+  },
+  "hitboxes": [
+    { "position": [0, 2.75, 0], "box": [1.75, 1.25, 3.5] },
+    { "position": [0, 2, 0], "box": [1.75, 2, 3.5], "ignoreTerrain": true }
+  ],
+  "input": "internal/car",
+  "fuel": { "max": 800 },
+  "seats": [
+    {
+      "position": [-0.735, 1.01, 0.073],
+      "dismount": [-0.75, 1.0, 0.0],
+      "cameraOffset": [0, 0.15, 0.25],
+      "canControl": true,
+      "canUseAvionics": true,
+      "canHaveUnselectedWeapon": false,
+      "overlay": "internal/car"
+    },
+    {
+      "position": [0.735, 1.01, 0.073],
+      "dismount": [0.75, 1.0, 0],
+      "cameraOffset": [0, 0.15, 0.25],
+      "canControl": false,
+      "canUseAvionics": false,
+      "overlay": "internal/car"
+    },
+    {
+      "position": [-0.733, 1.255, -1.037],
+      "dismount": [-0.75, 1.0, -1.0],
+      "canControl": false,
+      "canUseAvionics": false
+    },
+    {
+      "position": [0, 1.255, -1.037],
+      "dismount": [-0.75, 1.0, -1.0],
+      "canControl": false,
+      "canUseAvionics": false
+    },
+    {
+      "position": [0.733, 1.255, -1.037],
+      "dismount": [0.75, 1.0, -1.0],
+      "canControl": false,
+      "canUseAvionics": false
+    },
+    {
+      "position": [0, 2.82, -0.58],
+      "dismount": [-0.75, 1.0, 0.0],
+      "cameraOffset": [0, 0.25, 0],
+      "direction": 180,
+      "maxHeadYawDegrees": 180,
+      "canControl": false,
+      "canUseAvionics": false,
+      "canHaveUnselectedWeapon": false,
+      "overlay": "internal/simple_gunner"
+    }
+  ],
+  "offroad": true,
+  "wheels": [
+    {
+      "position": [1.2, 0.5, 2.05],
+      "radius": 0.5,
+      "steeringDegrees": 45,
+      "brakingForce": 600,
+      "baseResistance": 50,
+      "spinAnimations": ["frontLeftWheelSpin"],
+      "steeringAnimations": ["frontLeftWheelTurn", { "name": "steeringWheel", "flip": true }]
+    },
+    {
+      "position": [-1.2, 0.5, 2.05],
+      "radius": 0.5,
+      "steeringDegrees": 45,
+      "brakingForce": 600,
+      "baseResistance": 50,
+      "spinAnimations": ["frontRightWheelSpin"],
+      "steeringAnimations": ["frontRightWheelTurn"]
+    },
+    {
+      "position": [1.2, 0.5, -2.02],
+      "radius": 0.5,
+      "driveFraction": 0.5,
+      "brakingForce": 600,
+      "baseResistance": 50,
+      "spinAnimations": ["backLeftWheelSpin"]
+    },
+    {
+      "position": [-1.2, 0.5, -2.02],
+      "radius": 0.5,
+      "driveFraction": 0.5,
+      "brakingForce": 600,
+      "baseResistance": 50,
+      "spinAnimations": ["backRightWheelSpin"]
+    }
+  ],
+  "wheelBraking": "internal/default",
+  "engines": [{
+    "inherit": "core/paccar_px9",
+    "position": [0, 1, 2]
+  }],
+  "autopilot": {
+    "modes": ["CRUISE_CONTROL"],
+    "enableSounds": [{ "sound": "alerts.chime_on", "channel": "VOICE_4" }],
+    "disableSounds": [{ "sound": "alerts.chime_off", "channel": "VOICE_4" }]
+  },
+  "weapons": [
+    {
+      "label": "Horn",
+      "isFixed": true,
+      "position": [0, 1.5, 6.0],
+      "pylons": [{ "type": "DUMMY", "weapon": "core/fuel_truck_horn", "seats": [0] }]
+    },
+    {
+      "label": "Gunner",
+      "isFixed": true,
+      "position": [0, 2.82, -0.58],
+      "pylons": [{
+        "inherit": "core/m60_roof_gun",
+        "seats": [5],
+        "aim": {
+          "type": "HEAD_PIVOT_POINT",
+          "position": [0, 0, 0],
+          "length": 3.0,
+          "initialYaw": 180,
+          "minYawDegrees": -180,
+          "maxYawDegrees": 180,
+          "minPitchDegrees": -15,
+          "maxPitchDegrees": 60,
+          "xAxisAnimations": [{ "name": "turretVertical", "startDegrees": 180, "endDegrees": -180 }],
+          "yAxisAnimations": [{ "name": "turretSpin", "startDegrees": 180, "endDegrees": -180 }]
+        }
+      }]
+    }
+  ],
+  "windSounds": ["core/aircraft_1_ext", "core/aircraft_1_in"],
+  "brakeStressSounds": "internal/truck",
+  "gearShiftSounds": "internal/standard",
+  "exhausts": [
+    {
+      "positions": [0.7, 0.8, -3],
+      "rollingCoal": { "density": 4, "velocity": 0.2 }
+    }
+  ],
+  "fuelAlerts": "core/truck"
+}

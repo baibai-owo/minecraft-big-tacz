@@ -1,0 +1,8 @@
+{
+  "hidden": false,
+  "name": "cap.attachment.sight_slimline_zg_ix.name",
+  "display": "cap:sight_slimline_zg_ix_display",
+  "tooltip": "cap.sight_ix.desc",
+  "data": "cap:sight_exp3_alsace_ogl_data",
+  "type": "scope"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "GUN",
+  "displayName": "M61 Vulcan",
+  "shortName": "M61 Vulcan",
+  "item": "ww3:20mm_phalanx_ammo",
+  "weaponEntityID": "bullet_m61_phalanx",
+  "autoGunner": {
+    "type": "RADAR_GUN",
+    "requireLockSeconds": 0.5,
+    "maxEngagementRange": 500,
+    "minEngagementRange": 30,
+    "minBurstSeconds": 2.0,
+    "maxBurstSeconds": 5.0,
+    "minSecondsBetweenBursts": 1.0,
+    "stopAtHeat": 1.0,
+    "reengageAtHeat": 0.75
+  }
+}

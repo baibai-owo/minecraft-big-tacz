@@ -1,0 +1,57 @@
+{
+  "model": "cap:gun/g34_geo",
+  "texture": "cap:gun/uv/g34_br",
+  "lod": {
+    "model": "cap:gun/lod/g34",
+    "texture": "cap:gun/lod/g34"
+  },
+  "hud": "cap:gun/hud/g34",
+  "slot": "cap:gun/slot/g34_br",
+  "animation": "cap:g34",
+  "use_default_animation": "pistol",
+  "player_animator_3rd": "tacz:pistol_default.player_animation",
+  "transform": {
+    "scale": {
+      "thirdperson": [0.6, 0.6, 0.6],
+      "ground": [0.6, 0.6, 0.6],
+      "fixed": [1.2, 1.2, 1.2]
+    }
+  },
+  "shell": {
+    "initial_velocity": [8.0, 5.0, -0.5],
+    "random_velocity": [2.5, 1.5, 0.25],
+    "acceleration": [0.0, -20, 0.0],
+    "angular_velocity": [360, -720, 90],
+    "living_time": 1.0
+  },
+  "muzzle_flash": {
+   "type": "renew",
+    "texture": "cap:flash/flash",
+    "scale": 0.75,
+    "smoke_scale": 1.45,
+    "initial_speed_scale": 1.5
+  },
+  "sounds": {
+    "draw": "tacz:glock_17/glock17_draw",
+    "flesh_hit": "cap:hit",
+    "head_hit": "cap:head_hit",
+    "dry_fire": "cap:g34/dryfire",
+    "kill": "cap:kill",
+    "shoot": "cap:g34/g34_shoot",
+    "shoot_3p": "cap:g34/g34_shoot_3p",
+    "silence": "cap:g34/g34_silence",
+    "silence_3p": "cap:g34/g34_silence_3p"
+  },
+  "offhand_show": {
+    "pos": [4, 13, -1],
+    "rotate": [-90, -35, 90],
+    "scale": [0.5, 0.5, 0.5]
+  },
+  "hotbar_show": {
+    "0": {
+      "pos": [-5, 13, -1],
+      "rotate": [-90, -35, 90],
+      "scale": [0.5, 0.5, 0.5]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "type": "AIRCRAFT",
+  "hasVisiblePropeller": true,
+  "startupSeconds": 17,
+  "shutdownSeconds": 12,
+  "position": [0, 3.5, 0],
+  "reverseMode": "NONE",
+  "maxReversePower": 0,
+  "stepUpSeconds": 2,
+  "stepDownSeconds": 1.5,
+  "fuelConsumeIdle": 300,
+  "fuelConsumeMax": 500,
+  "idlePower": 0.3,
+  "startPowerAt": 0.5,
+  "stopPowerAt": 0.5,
+  "startSpinAtSeconds": 7.5,
+  "hasDamageLogic": true,
+  "damageChance": 0.12,
+  "minDamageSeconds": 3,
+  "maxDamageSeconds": 60,
+  "minDamageThrottle": 0.75,
+  "maxDamageThrottle": 0.95,
+  "startupSounds": [
+    {
+      "sound": "engines.helicopter.start_littlebird_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "volume": 1
+    },
+    {
+      "sound": "engines.helicopter.start_littlebird_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "shutdownSounds": [
+    {
+      "sound": "engines.helicopter.stop_littlebird_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "volume": 0.75
+    },
+    {
+      "sound": "engines.helicopter.stop_littlebird_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.helicopter.rpm_littlebird_ext",
+      "isExternal": true,
+      "hearRange": 200,
+      "fadeInSeconds": 10,
+      "fadeOutSeconds": 12,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 0.9, 1.15)",
+      "pitchFadeIn": "range(x, 0.5, 0.9)",
+      "pitchFadeOut": "range(x, 0.5, 0.9)"
+    },
+    {
+      "sound": "engines.helicopter.rpm_littlebird_in",
+      "isExternal": false,
+      "fadeInSeconds": 10,
+      "fadeOutSeconds": 12,
+      "volume": "range(abs(x), 0.3, 0.6)",
+      "volumeFadeIn": "range(x, 0, 0.3)",
+      "volumeFadeOut": "range(x, 0, 0.3)",
+      "pitch": "range(abs(x), 0.9, 1.2)",
+      "pitchFadeIn": "range(x, 0.5, 0.9)",
+      "pitchFadeOut": "range(x, 0.5, 0.9)"
+    },
+    {
+      "sound": "engines.helicopter.rotor_2_ext",
+      "isExternal": true,
+      "hearRange": 400,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 1, 1.2)",
+      "pitchFadeIn": "range(x, 0.8, 1)",
+      "pitchFadeOut": "range(x, 0.8, 1)"
+    },
+    {
+      "sound": "engines.helicopter.rotor_littlebird_plus_ext",
+      "isExternal": true,
+      "hearRange": 180,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0, 0.75)",
+      "volumeFadeIn": "range(x, 0, 0)",
+      "volumeFadeOut": "range(x, 0, 0)",
+      "pitch": "range(abs(x), 1, 1.2)",
+      "pitchFadeIn": "range(x, 0.8, 1)",
+      "pitchFadeOut": "range(x, 0.8, 1)"
+    },
+    {
+      "sound": "engines.helicopter.rotor_2_in",
+      "isExternal": false,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.3, 0.5)",
+      "volumeFadeIn": "range(x, 0, 0.3)",
+      "volumeFadeOut": "range(x, 0, 0.3)",
+      "pitch": "range(abs(x), 1, 1.1)",
+      "pitchFadeIn": "range(x, 0.75, 1)",
+      "pitchFadeOut": "range(x, 0.75, 1)"
+    },
+    {
+      "sound": "engines.helicopter.airflow_1_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 0.9, 1.2)",
+      "pitchFadeIn": "range(x, 0.8, 0.9)",
+      "pitchFadeOut": "range(x, 0.8, 0.9)"
+    }
+  ]
+}

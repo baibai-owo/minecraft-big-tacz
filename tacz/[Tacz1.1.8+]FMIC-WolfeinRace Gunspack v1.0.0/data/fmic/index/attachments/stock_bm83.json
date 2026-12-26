@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.stock_bm83.name",
+	"tooltip": "fmic.attachment.stock_bm83.tooltip",
+	"display": "fmic:stock_bm83_display",
+	"data": "fmic:stock_bm83_data",
+	"type": "stock",
+    "sort": 24100
+}

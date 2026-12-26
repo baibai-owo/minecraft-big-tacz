@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "item": "tacz:workbench_b",
+    "nbt": {
+      "BlockId": "cap:workbench"
+    }
+  },
+  "pattern": [
+    "RCC",
+    "BIB",
+    "B B"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:polished_diorite_slab"
+    },
+    "R": {
+      "item": "minecraft:redstone_block"
+    },
+    "B": {
+      "tag": "forge:ingots/iron"
+    },
+    "I": {
+      "item": "minecraft:iron_block"
+    }
+  }
+}

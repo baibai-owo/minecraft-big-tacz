@@ -1,0 +1,7 @@
+{
+  "type": "RACK",
+  "weapon": "core/rim116",
+  "points": [
+    { "position": [0, 0, 0], "connectDirection": [1, 0, 0] }
+  ]
+}

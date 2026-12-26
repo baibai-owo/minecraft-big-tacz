@@ -1,0 +1,8 @@
+{
+  "enableLow": true,
+  "soundLow": "alerts.viper.caution",
+  "playerLow": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 1.5 },
+  "enableBingo": true,
+  "soundBingo": "alerts.viper.bingo",
+  "playerBingo": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 1.5 }
+}

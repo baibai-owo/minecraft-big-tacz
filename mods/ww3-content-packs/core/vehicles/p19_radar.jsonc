@@ -1,0 +1,41 @@
+{
+  "displayName": "P-19 Search Radar",
+  "shortName": "Radar",
+  "description": "Early warning radar",
+  "category": "EMPLACEMENT",
+  "icon": "units/radar",
+  "models": [
+    { "id": "models/vehicles/p19_radar", "name": "Default Livery" }
+  ],
+  "maxHealth": 100,
+  "heatSignatureMultiplier": 0.1,
+  "showWeightWidget": false,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 64 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [0, -7.0, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.07 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.07 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.07 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.07 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.07 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.07 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.07 }
+  },
+  "body": {
+    "mass": 1000,
+    "centerOfMass": [0, 1, 0],
+    "visualCenter": [0, 3, 0],
+    "boundingCenter": [0.0, 6.7, 0.0], // 67!!!!!!!
+    "boundingBox": [6.8, 6.75, 6],
+    "physics": {
+      "type": "KINEMATIC"
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 6.5, 0.0], "box": [1.9, 6.5, 2.55] }
+  ],
+  "radar": "core/p19_radar"
+}

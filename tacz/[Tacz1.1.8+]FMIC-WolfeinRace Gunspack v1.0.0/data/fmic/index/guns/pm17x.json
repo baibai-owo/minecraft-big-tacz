@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.pm17x.name",
+  "tooltip": "fmic.gun.pm17x.desc",
+  "display": "fmic:pm17x_display",
+  "data": "fmic:pm17x_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "pistol",
+  "sort": 24100
+}

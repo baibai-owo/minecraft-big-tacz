@@ -1,0 +1,36 @@
+{
+   "slot": "cap:attachment/slot/sight_m5_u_s_ix",
+  "model": "cap:attachment/sight_m5_unit_s_ix_geo",
+  "texture": "cap:attachment/uv/sight_m5_u_s_ix",
+  "lod": {
+    "model": "cap:attachment/lod/sight_m5_u_ix",
+    "texture": "cap:attachment/lod/sight_m5_u_s_ix"
+  },
+  "zoom": [
+    2.5,
+    1.25
+  ],
+  "views": [
+    1,
+    2
+  ],
+  "views_fov": [
+    35.0,
+    70.0
+  ],
+  "scope": false,
+  "sight": true,
+  "fov": 35.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  },
+  "laser": {
+    // 默认的镭射颜色 default laser color, 0x = #
+    "default_color": "0xff0000",
+    // 是否允许在改装界面自定义该镭射的颜色 can be customized
+    "can_edit": true,
+    // 激光的长度（因为是渐变，末端可能实际完全看不见）laser length
+    "length": 75
+  }
+}

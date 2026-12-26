@@ -1,0 +1,144 @@
+{
+  "type": "AIRCRAFT",
+  "startupSeconds": 15,
+  "shutdownSeconds": 22,
+  "position": [0, 3.5, 0],
+  "stepUpSeconds": 3,
+  "stepDownSeconds": 2,
+  "fuelConsumeIdle": 300,
+  "fuelConsumeMax": 500,
+  "fuelConsumeAfterburner": 800,
+  "idlePower": 0.05,
+  "startPowerAt": 0.5,
+  "stopPowerAt": 0.5,
+  "startRequire": "APU",
+  "allowStartOtherProgress": 0.25,
+  "allowStopOtherProgress": 0.25,
+  "reverseMode": "SLOW_TAXI",
+  "maxReversePower": 0.1,
+  "hasDamageLogic": true,
+  "damageChance": 0.12,
+  "minDamageSeconds": 3,
+  "maxDamageSeconds": 60,
+  "minDamageThrottle": 0.25,
+  "maxDamageThrottle": 0.75,
+  "startupSounds": [
+    {
+      "sound": "engines.fighter.start_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "volume": 1
+    },
+    {
+      "sound": "engines.fighter.start_in",
+      "isExternal": false,
+      "volume": 1
+    }
+  ],
+  "shutdownSounds": [
+    {
+      "sound": "engines.fighter.stop_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "volume": 1
+    },
+    {
+      "sound": "engines.fighter.stop_in",
+      "isExternal": false,
+      "volume": 1
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.fighter.rpm_1_ext",
+      "isExternal": true,
+      "hearRange": 450,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 5,
+      "volume": "range(abs(x), 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 1.2, 1.8)",
+      "pitchFadeIn": 1,
+      "pitchFadeOut": 1
+    },
+    {
+      "sound": "engines.fighter.airflow_1_ext",
+      "isExternal": true,
+      "hearRange": 250,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 5,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 1, 1.2)",
+      "pitchFadeIn": 1,
+      "pitchFadeOut": 1,
+      "aspectVolumeMultiplier": "clamp(div(abs(x), 120), 0.25,1)"
+    },
+    {
+      "sound": "engines.fighter.airflow_2_ext",
+      "isExternal": true,
+      "hearRange": 500,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 5,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 1, 1.2)",
+      "pitchFadeIn": 1,
+      "pitchFadeOut": 1
+    },
+    {
+      "sound": "engines.fighter.afterburner_ext",
+      "isExternal": true,
+      "hearRange": 600,
+      "fadeInSeconds": 6,
+      "fadeOutSeconds": 5,
+      "volume": "range(abs(x), 0.05, 0.4)",
+      "volumeFadeIn": "range(x, 0, 0.05)",
+      "volumeFadeOut": "range(x, 0, 0.05)",
+      "pitch": "range(abs(x), 0.9, 1.1)",
+      "pitchFadeIn": 0.9,
+      "pitchFadeOut": 0.9,
+      "aspectVolumeMultiplier": "clamp(div(abs(x), 120), 0.1,1)"
+    },
+    {
+      "sound": "engines.bomber.rpm_1_in",
+      "isExternal": false,
+      "fadeInSeconds": 15,
+      "fadeOutSeconds": 15,
+      "volume": "range(abs(x), 0.4, 0.5)",
+      "volumeFadeIn": "range(x, 0, 0.3)",
+      "volumeFadeOut": "range(x, 0, 0.3)",
+      "pitch": "range(abs(x), 0.9, 1.8)",
+      "pitchFadeIn": "range(x, 0.8, 0.9)",
+      "pitchFadeOut": "range(x, 0.8, 0.9)"
+    },
+    {
+      "sound": "engines.bomber.amb_in",
+      "isExternal": false,
+      "fadeInSeconds": 15,
+      "fadeOutSeconds": 15,
+      "volume": "range(abs(x), 0.5, 0.5)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 1, 1.1)",
+      "pitchFadeIn": "range(x, 0.8, 1)",
+      "pitchFadeOut": "range(x, 0.8, 1)"
+    },
+    {
+      "sound": "foley.rumble",
+      "isExternal": true,
+      "hearRange": 250,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 1, 1)",
+      "pitchFadeIn": "range(x, 1, 1)",
+      "pitchFadeOut": "range(x, 1, 1)"
+    }
+  ]
+}

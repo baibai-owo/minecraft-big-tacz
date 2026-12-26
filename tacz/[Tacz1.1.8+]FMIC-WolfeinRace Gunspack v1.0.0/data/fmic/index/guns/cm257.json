@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.cm257.name",
+  "tooltip": "fmic.gun.cm257.desc",
+  "display": "fmic:cm257_display",
+  "data": "fmic:cm257_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "mg",
+  "sort": 24100
+}

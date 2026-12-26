@@ -1,0 +1,7 @@
+{
+  "sound": "foley.wind_1_ext",
+  "isExternal": true,
+  "hearRange": 150,
+  "volume": "min(1, div(x, 100))",
+  "pitch": "add(0.5, div(x, 80))"
+}

@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.laser_x2.name",
+	"tooltip": "fmic.attachment.laser_x2.tooltip",
+	"display": "fmic:laser_x2_display",
+	"data": "fmic:laser_x2_data",
+	"type": "laser",
+    "sort": 24100
+}

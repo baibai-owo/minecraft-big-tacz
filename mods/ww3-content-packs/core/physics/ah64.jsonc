@@ -1,0 +1,28 @@
+{
+  "type": "HELICOPTER",
+  "directionalDrag": { "forward": 1.5, "back": 2.5, "left": 4.0, "right": 4.0, "up": 2.0, "down": 2.5 },
+  "dragCoef": 3.0,
+  "rollRecenterEaseAngle": 20.0,
+  "rollRecenterForce": 3.5,
+  "pitchRecenterForce": 2.5,
+  "pitchRecenterEaseAngle": 10.0,
+  "pitchRate": 45.0,
+  "rollRate": 30.0,
+  "yawRate": 30.0,
+  "thrustCoef": 0.55,
+  "liftCoef": 2.0,
+  "criticalAOA": 30.0,
+  "maxAOA": 90.0,
+  "pitchOnsetRate": 50.0,
+  "pitchRelaxRate": 50.0,
+  "yawOnsetRate": 40.0,
+  "yawRelaxRate": 40.0,
+  "rollOnsetRate": 40.0,
+  "rollRelaxRate": 40.0,
+  "controlReversalFactor": 2.0,
+  "dragSpeeds": [
+    [0.0, 1.0]
+  ],
+  "fuelMassMultiplier": 0.0,
+  "storesMassMultiplier": 0.0
+}

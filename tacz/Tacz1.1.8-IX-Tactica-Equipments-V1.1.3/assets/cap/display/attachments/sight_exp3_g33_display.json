@@ -1,0 +1,27 @@
+{
+  "slot": "cap:attachment/slot/sight_exp3_g33",
+  "model": "cap:attachment/sight_exp3_g33_geo",
+  "texture": "cap:attachment/uv/sight_exp3_g33",
+  "lod": {
+    "model": "cap:attachment/lod/sight_exp3_g33_lod",
+    "texture": "cap:attachment/lod/sight_exp3_g33_lod"
+  },
+  "zoom": [
+    3,
+    1.25
+  ],
+  "views": [
+    1,
+    2
+  ],
+  "views_fov": [
+    70.0,
+    70.0
+  ],
+  "scope": true,
+  "fov": 70.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_b",
+    "uninstall": "tacz:attachments/scope_general_b"
+  }
+}

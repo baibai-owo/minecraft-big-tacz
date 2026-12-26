@@ -1,0 +1,8 @@
+{
+    "name": "tacz.gun.mcx_spear_lt.name",
+    "display": "cap:mcx_display",
+    "data": "cap:mcx_data",
+    "tooltip": "tacz.gun.mcx_spear_lt.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

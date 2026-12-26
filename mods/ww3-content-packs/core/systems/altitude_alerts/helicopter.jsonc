@@ -1,0 +1,7 @@
+{
+  "enableAGL": true,
+  "soundAGL": "alerts.helicopter.alert_fast",
+  "playerAGL": { "type": "FIXED_REPEAT", "repeatTimes": 1, "repeatEverySeconds": 0 },
+  "defaultAGL": 100,
+  "enableAGLByDefault": true
+}

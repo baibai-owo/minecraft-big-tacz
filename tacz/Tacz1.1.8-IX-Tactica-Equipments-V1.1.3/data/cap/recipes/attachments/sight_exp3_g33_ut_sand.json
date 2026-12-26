@@ -1,0 +1,19 @@
+{
+  "materials": [
+    {
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:a"
+        }
+      },
+       "count": 6 
+    }
+  ],
+  "result": {
+    "type": "attachment",
+    "id": "cap:sight_exp3_g33_ut_sand"
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

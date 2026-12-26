@@ -1,0 +1,8 @@
+{
+  "type": "GPS_MUNITION",
+  "displayName": "GBU-38 JDAM",
+  "shortName": "GBU-38",
+  "item": "ww3:gbu38",
+  "weaponEntityID": "gbu38",
+  "mustBeInZoneToFire": true
+}

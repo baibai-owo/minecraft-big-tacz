@@ -1,0 +1,7 @@
+{
+  "name": "cap.attachment.muzzle_silencer_bc_ix.name",
+  "display": "cap:muzzle_silencer_bc_ix_display",
+  "tooltip": "cap.muzzle_silencer_bc_ix.desc",
+  "data": "cap:muzzle_silencer_bc_ix_data",
+  "type": "muzzle"
+}

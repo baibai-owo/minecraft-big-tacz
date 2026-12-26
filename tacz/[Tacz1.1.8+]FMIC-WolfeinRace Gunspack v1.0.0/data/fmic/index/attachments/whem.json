@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.whem.name",
+	"tooltip": "fmic.attachment.whem.tooltip",
+	"display": "fmic:whem_display",
+	"data": "fmic:whem_data",
+	"type": "stock",
+    "sort": 24106
+}

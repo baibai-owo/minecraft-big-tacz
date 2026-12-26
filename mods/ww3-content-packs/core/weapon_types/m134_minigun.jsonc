@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "M134 Minigun",
+  "shortName": "M134 Minigun",
+  "item": "ww3:762mm_ammo",
+  "weaponEntityID": "bullet_762"
+}

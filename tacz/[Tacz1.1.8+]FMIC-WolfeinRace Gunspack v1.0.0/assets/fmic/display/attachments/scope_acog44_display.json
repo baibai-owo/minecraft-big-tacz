@@ -1,0 +1,23 @@
+{
+  "slot": "fmic:attachment/slot/scope_acog44",
+  "model": "fmic:attachment/scope_acog44_geo",
+  "texture": "fmic:attachment/uv/scope_acog",
+  "zoom": [
+    4.5,
+    1.25
+  ],
+  "views": [
+    2,
+    1
+  ],
+  "views_fov": [
+    40.0,
+    60.0
+  ],
+  "scope": true,
+  "sight": true,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

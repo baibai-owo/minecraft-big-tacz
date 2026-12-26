@@ -1,0 +1,5 @@
+{
+  "sound": { "sound": "alerts.stick_shaker", "channel": "VOICE_4", "looping": true },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 0 },
+  "minAoA": 25
+}

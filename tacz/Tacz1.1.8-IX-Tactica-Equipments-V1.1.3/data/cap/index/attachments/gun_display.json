@@ -1,0 +1,7 @@
+{
+  "name": "cap.gun_display.name",
+  "type": "module",
+  "display": "cap:gun_display_display",
+  "data": "cap:gun_display_data"
+}
+    

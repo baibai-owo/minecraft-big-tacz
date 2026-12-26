@@ -1,0 +1,8 @@
+{
+  "enableLow": true,
+  "soundLow": "alerts.helicopter.alert_slow",
+  "playerLow": { "type": "FIXED_REPEAT", "repeatTimes": 4, "repeatEverySeconds": 1 },
+  "enableBingo": true,
+  "soundBingo": "alerts.helicopter.alert_slow",
+  "playerBingo": { "type": "FIXED_REPEAT", "repeatTimes": 4, "repeatEverySeconds": 1 }
+}

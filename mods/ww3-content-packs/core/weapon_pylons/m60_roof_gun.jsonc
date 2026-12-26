@@ -1,0 +1,22 @@
+{
+  "type": "FIXED_GUN",
+  "weapon": "core/m230_chain_gun",
+  "maxAmmo": 250,
+  "gunOptions": {
+    "shootEveryTick": 1,
+    "hasHeatLogic": true,
+    "heatPerShot": 1,
+    "coolPerTick": 1.5,
+    "recoilIntensity": 0.3,
+    "fireLoopSounds": [
+      { "sound": "weapons.chain_gun.fire_loop_ext", "isExternal": true, "hearRange": 300 },
+      { "sound": "weapons.chain_gun.fire_loop_distant_ext", "isExternal": true, "hearRange": 550 },
+      { "sound": "weapons.chain_gun.fire_loop_in", "isExternal": false }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.chain_gun.fire_end_ext", "isExternal": true, "hearRange": 300 },
+      { "sound": "weapons.chain_gun.fire_distant_end_ext", "isExternal": true, "hearRange": 550 },
+      { "sound": "weapons.chain_gun.fire_end_in", "isExternal": false }
+    ]
+  }
+}

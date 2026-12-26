@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.ca37.name",
+  "tooltip": "fmic.gun.ca37.desc",
+  "display": "fmic:ca37_display",
+  "data": "fmic:ca37_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "rifle",
+  "sort": 24100
+}

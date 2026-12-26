@@ -1,0 +1,25 @@
+{
+  "type": "FIXED_GUN",
+  "weapon": "core/gau8",
+  "maxAmmo": 1200,
+  "gunOptions": {
+    "shootEveryTick": 1,
+    "hasHeatLogic": true,
+    "heatPerShot": 1.2,
+    "coolPerTick": 1.5,
+    "recoilIntensity": 0.1,
+    "fireLoopSounds": [
+      { "sound": "weapons.gau8.loop_ext", "isExternal": true, "hearRange": 1000 },
+      { "sound": "weapons.gau8.loop_in", "isExternal": false, "pitch": 0.8 }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.gau8.end_ext", "isExternal": true, "hearRange": 1000 },
+      { "sound": "weapons.gau8.end_in", "isExternal": false, "pitch": 0.8 }
+    ],
+
+    "hasSpinUpLogic": true,
+    "spinUpSeconds": 0,
+    "spinDownSeconds": 1.5,
+    "spinAnimations": ["GunSpin"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "cap.attachment.ammo_mod_super_fmj.name",
+  "display": "cap:ammo_mod_super_fmj_display",
+  "data": "cap:ammo_mod_super_fmj_data",
+  "tooltip": "cap.attachment.ammo_mod_super_fmj.desc",
+  "type": "extended_mag"
+}

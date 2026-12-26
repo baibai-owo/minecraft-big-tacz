@@ -1,0 +1,13 @@
+{
+  "name": "20x102mm HEAT Vulcan Ammo",
+  "hasDurability": true,
+  "maxCount": 500,
+  "modelType": "VANILLA_FLAT",
+  "texture": "item/20mm_ammo",
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

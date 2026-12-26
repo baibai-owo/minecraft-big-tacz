@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.grip_fl23l.name",
+	"tooltip": "fmic.attachment.grip_fl23l.tooltip",
+	"display": "fmic:grip_fl23l_display",
+	"data": "fmic:laser_fl23_data",
+	"type": "grip",
+    "sort": 24100
+}

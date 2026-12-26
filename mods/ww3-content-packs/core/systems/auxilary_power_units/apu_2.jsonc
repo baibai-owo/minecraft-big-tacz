@@ -1,0 +1,45 @@
+{
+  "startupSeconds": 5,
+  "shutdownSeconds": 10,
+  "autoShutdownSeconds": 2,
+  "startupSounds": [
+    {
+      "sound": "engines.apu_2.start_ext",
+      "isExternal": true,
+      "hearRange": 100,
+      "volume": 1
+    },
+    {
+      "sound": "engines.apu_2.start_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.apu_2.loop_ext",
+      "isExternal": true,
+      "hearRange": 100,
+      "fadeInSeconds": 3,
+      "fadeOutSeconds": 10,
+      "volume": 1,
+      "volumeFadeIn": "range(x, 0, 1)",
+      "volumeFadeOut": "range(x, 0, 1)",
+      "pitch": 1,
+      "pitchFadeIn": 1,
+      "pitchFadeOut": "range(x, 0.4, 1)"
+    },
+    {
+      "sound": "engines.apu_2.loop_in",
+      "isExternal": false,
+      "fadeInSeconds": 3,
+      "fadeOutSeconds": 10,
+      "volume": 0.5,
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": 1,
+      "pitchFadeIn": 1,
+      "pitchFadeOut": "range(x, 0.4, 1)"
+    }
+  ]
+}

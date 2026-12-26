@@ -1,0 +1,62 @@
+#Enable developer mode features (for content pack creators and modders)
+#This will enable features such as: Content pack hot reloading, Hitbox editor, Physics freezing, and more.
+developerMode = false
+#Enable verbose logging for wrong content pack errors.
+verboseWrongContentPackErrors = true
+#Show each player's team flag next to their name in chat messages
+flagsInChat = true
+#Show each player's team flag next to their name in the multiplayer tab list
+flagsInTablist = true
+#Dynamically show player names as their coalition color in chat and tab list rather than vanilla team colors
+coalitionColorForNames = true
+#If enabled, players can spectate vehicles and other entities using the associated keybinds (requires operator permissions).
+allowSpectateCameras = true
+#If enabled, players can use the tracking camera to keep another vehicle in view (Ctrl+F4 by default).
+allowTrackingCamera = true
+#Send a launch ping to the mod's telemetry server for statistics.
+enableTelemetry = true
+
+[vehicles]
+	#Whether ejection seats can trigger for players in creative mode.
+	#If false, creative players always dismount ejection seats normally instead of ejecting.
+	ejectionSeatsCreativeMode = true
+	#Whether players in creative mode must wait for a required door to open before entering/exiting a seat.
+	#If false, creative players enter/exit instantly and the door does not trigger open for them.
+	waitForDoorsCreativeMode = true
+	#Should players experience G-force blackout/redout screen and audio effects.
+	enableGForcePilotEffects = true
+	#Should players be able to fully blackout from G forces.
+	enableGForcePilotBlackouts = true
+
+[social]
+	#Master switch for Diplomacy feed image/GIF attachments (uploads and GIF search).
+	attachmentsEnabled = true
+	#Klipy GIF API key powering the Diplomacy feed's GIF search.
+	#Leave blank to hide the GIF button (image/GIF uploads still work).
+	klipyApiKey = ""
+	#Maximum size, in megabytes, of an uploaded image/GIF attachment.
+	#Range: 1 ~ 64
+	maxAttachmentSizeMB = 8
+	#Maximum width, in pixels, of an uploaded image/GIF; larger uploads are rejected.
+	#Range: 16 ~ 8192
+	maxAttachmentWidth = 1024
+	#Maximum height, in pixels, of an uploaded image/GIF; larger uploads are rejected.
+	#Range: 16 ~ 8192
+	maxAttachmentHeight = 1024
+	#How long, in minutes, after posting a user may still delete their own post/comment in the Diplomacy feed.
+	#Set to 0 to allow deletion at any time (no limit).
+	#Range: 0 ~ 525600
+	postDeleteWindowMinutes = 30
+	#Minimum number of seconds a user must wait between creating posts/comments in the Diplomacy feed.
+	#Set to 0 to disable the rate limit (no waiting between posts).
+	#Range: 0 ~ 86400
+	postRateLimitSeconds = 30
+	#How many posts to load per page in the Diplomacy feed (Main Feed, Your Posts, Decrees).
+	#More are fetched automatically as the user scrolls to the bottom.
+	#Range: 1 ~ 100
+	feedPageSize = 10
+	#Minimum time, in milliseconds, between automatic page loads while scrolling the Diplomacy feed.
+	#Set to 0 to disable the throttle (load the next page as soon as the bottom is reached).
+	#Range: 0 ~ 60000
+	feedPaginationThrottleMs = 2000
+

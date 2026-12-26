@@ -1,0 +1,9 @@
+{
+  "slot": "cap:attachment/slot/muzzle_silencer_ix",
+  "model": "cap:attachment/muzzle_silencer_ix_geo",
+  "texture": "cap:attachment/uv/muzzle_silencer_ix",
+  "sounds": {
+    "install": "tacz:attachments/muzzle_general",
+    "uninstall": "tacz:attachments/muzzle_general"
+  }
+}

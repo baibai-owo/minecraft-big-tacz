@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.muzzle_st41.name",
+	"tooltip": "fmic.attachment.muzzle_st41.tooltip",
+	"display": "fmic:muzzle_st41_display",
+	"data": "fmic:muzzle_st23_data",
+	"type": "muzzle",
+    "sort": 24100
+}

@@ -1,0 +1,66 @@
+{
+  "selected": 0,
+  "noDefault": true,
+  "classes": [
+    {
+      "name": "Custom 1",
+      "primary": {
+        "attachments": {}
+      },
+      "secondary": {
+        "attachments": {}
+      },
+      "wildcard1Enabled": false,
+      "wildcard2Enabled": false,
+      "wildcard3Enabled": false
+    },
+    {
+      "name": "Custom 2",
+      "primary": {
+        "attachments": {}
+      },
+      "secondary": {
+        "attachments": {}
+      },
+      "wildcard1Enabled": false,
+      "wildcard2Enabled": false,
+      "wildcard3Enabled": false
+    },
+    {
+      "name": "Custom 3",
+      "primary": {
+        "attachments": {}
+      },
+      "secondary": {
+        "attachments": {}
+      },
+      "wildcard1Enabled": false,
+      "wildcard2Enabled": false,
+      "wildcard3Enabled": false
+    },
+    {
+      "name": "Custom 4",
+      "primary": {
+        "attachments": {}
+      },
+      "secondary": {
+        "attachments": {}
+      },
+      "wildcard1Enabled": false,
+      "wildcard2Enabled": false,
+      "wildcard3Enabled": false
+    },
+    {
+      "name": "Custom 5",
+      "primary": {
+        "attachments": {}
+      },
+      "secondary": {
+        "attachments": {}
+      },
+      "wildcard1Enabled": false,
+      "wildcard2Enabled": false,
+      "wildcard3Enabled": false
+    }
+  ]
+}

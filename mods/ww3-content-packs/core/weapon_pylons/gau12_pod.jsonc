@@ -1,0 +1,26 @@
+{
+  "type": "GUN_POD",
+  "weapon": "core/gau12",
+  "maxAmmo": 300,
+  "renderEntityID": "m134_minigun",
+  "aim": {
+    "type": "SIMPLE",
+    "position": [0, -0.2, 2]
+  },
+  "gunOptions": {
+    "shootEveryTick": 1,
+    "hasHeatLogic": true,
+    "heatPerShot": 1.75,
+    "coolPerTick": 2,
+    "recoilIntensity": 0.1,
+    "fireLoopSounds": [
+      { "sound": "weapons.gsh_23.loop_ext", "isExternal": true, "hearRange": 950, "pitch": 1.1 },
+      { "sound": "weapons.gsh_23.loop_in", "isExternal": false, "pitch": 1.1 }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.gsh_23.end_ext", "isExternal": true, "hearRange": 950, "pitch": 1.1 },
+      { "sound": "weapons.gsh_23.end_in", "isExternal": false, "pitch": 1.1 }
+    ],
+    "spinAnimations": ["ArmatureAction"]
+  }
+}

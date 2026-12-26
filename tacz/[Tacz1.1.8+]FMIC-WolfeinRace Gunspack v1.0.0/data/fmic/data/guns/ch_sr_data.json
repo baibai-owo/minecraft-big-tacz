@@ -1,0 +1,193 @@
+{
+  "ammo": "fmic:battery2",
+  "ammo_amount": 10,
+  "extended_mag_ammo_amount": [
+    12,
+    15,
+    20
+  ],
+  "bolt": "open_bolt",
+  "rpm": 171,
+  "bullet": {
+    "life": 0.9,
+    "bullet_amount": 1,
+    "damage": 85,
+    "tracer_count_interval": 0,
+    "extra_damage": {
+      "armor_ignore": 0.85,
+      "head_shot_multiplier": 2.5,
+      "damage_adjust": [
+        {"distance": 80, "damage": 85},
+        {"distance": 100, "damage": 57},
+        {"distance": 150, "damage": 27},
+        {"distance": "infinite", "damage": 24}
+      ]
+    },
+    "speed": 450,
+    "gravity": 0.0245,
+    "knockback": 0,
+    "friction": 0.012,
+    "ignite": false,
+    "pierce": 10
+  },
+  "heat":  {
+    // 过热上限
+    "max": 100,
+    // 每发子弹过热值
+    "per_shot": 30,
+    // 冷却倍率，过热值的减少速度会随着时间增加
+    // t时间(秒)内可以冷却的过热值可以参考: max = cooling_multiplier * t^2
+    "cooling_multiplier": 20,
+    // 冷却延迟，ms
+    "cooling_delay": 170,
+    // 完全过热后，开始过热的延迟时间，ms
+    "over_heat_time": 2800,
+    // 以下将在使用过热进度(0-1)在最小值和最大值之间线性插值，然后与原始数值相乘
+    // 最小不准确度影响
+    "min_inaccuracy": 1,
+    // 最大不准确度影响
+    "max_inaccuracy": 1.2,
+    // 最小射速影响
+    "min_rpm_mod": 1,
+    // 最大射速影响
+    "max_rpm_mod": 0.9
+  },
+    "charging": {
+      "semi": {
+        // 蓄力模式
+        // auto - 按住扳机蓄力，蓄满后自动发射
+        // hold - 按住扳机蓄力，直到松开扳机才发射（如果满足阈值）
+        // delay - 按下扳机后自动进行蓄力，蓄满后自动发射，无法取消
+        "type": "auto",
+        // 按下/松开扳机时每tick蓄力和减少的进度（非负）
+        "increase_per_tick": 1,
+        "decrease_per_tick": 15,
+        // 开火后削减的蓄力进度
+        // 开火模式为全自动且蓄力模式为auto时，如果不重置的话第一发完成蓄力后可以按住扳机持续开火
+        // 蓄力模式为hold时，如果开火后蓄力进度仍然大于阈值，即使松开扳机也会不受控制的持续开火（如果大于阈值的话不会触发decrease_per_tick）
+        // 蓄力模式为delay时，此值无效（始终重置为0）
+        "decrease_on_fire": 20,
+        // 最大蓄力进度
+        "max_charge": 20,
+        // 开火阈值，蓄力至少进度达到此值时允许开火(仅hold模式生效)
+        "fire_threshold": 15
+      },
+      "burst": {
+        // 蓄力模式
+        // auto - 按住扳机蓄力，蓄满后自动发射
+        // hold - 按住扳机蓄力，直到松开扳机才发射（如果满足阈值）
+        // delay - 按下扳机后自动进行蓄力，蓄满后自动发射，无法取消
+        "type": "hold",
+        // 按下/松开扳机时每tick蓄力和减少的进度（非负）
+        "increase_per_tick": 1,
+        "decrease_per_tick": 15,
+        // 开火后削减的蓄力进度
+        // 开火模式为全自动且蓄力模式为auto时，如果不重置的话第一发完成蓄力后可以按住扳机持续开火
+        // 蓄力模式为hold时，如果开火后蓄力进度仍然大于阈值，即使松开扳机也会不受控制的持续开火（如果大于阈值的话不会触发decrease_per_tick）
+        // 蓄力模式为delay时，此值无效（始终重置为0）
+        "decrease_on_fire": 20,
+        // 最大蓄力进度
+        "max_charge": 20,
+        // 开火阈值，蓄力至少进度达到此值时允许开火(仅hold模式生效)
+        "fire_threshold": 10
+      } 
+    },
+  "reload": {
+    "type": "fuel",
+    "feed": {
+      "empty": 1.93,
+      "tactical": 1.93
+    },
+    "cooldown": {
+      "empty": 2.83,
+      "tactical": 2.83
+    }
+  },
+  "draw_time": 1,
+  "put_away_time": 1,
+  "aim_time": 0.22,
+  "sprint_time": 0.18,
+  "bolt_action_time": 1,
+  "weight": 6.9,
+  "movement_speed": {
+    "base": 0.0,
+    "aim": -0.4,
+    "reload": -0.2
+  },
+  "fire_mode": [
+    "semi",
+	"burst"
+  ],
+  "burst_data": {
+    "continuous_shoot": false,
+    "count": 1,
+    "bpm": 800,
+    "min_interval": 0.45
+  },
+  "fire_mode_adjust": {
+    "semi": {
+      "speed": 30
+    },
+    "burst": {
+      "damage": -12.0,
+	  "head_shot_multiplier": -0.7,
+	  "armor_ignore": -0.3
+    }
+  },
+  "recoil": {
+    "pitch": [
+      {"time": 0, "value": [3.5, 3.5]},
+      {"time": 0.07, "value": [2.5, 2.5]},
+      {"time": 0.16, "value": [3.25, 3.25]},
+      {"time": 0.24, "value": [2, 2]},
+      {"time": 0.6, "value": [-0.5, -0.5]},
+      {"time": 0.71, "value": [0.25, 0.25]},
+      {"time": 0.83, "value": [0, 0]},
+      {"time": 0.88, "value": [0, 0]}
+    ],
+    "yaw": [
+      {"time": 0, "value": [-0.75, -0.75]},
+      {"time": 0.08, "value": [0.6, 0.6]},
+      {"time": 0.17, "value": [-0.35, -0.35]},
+      {"time": 0.28, "value": [0.25, 0.25]},
+      {"time": 0.5, "value": [0, 0]},
+      {"time": 0.8, "value": [0, 0]}
+    ]
+  },
+  "inaccuracy": {
+    "stand": 0.0,
+    "move": 0.0,
+    "sneak": 0.0,
+    "lie": 0.0,
+    "aim": 0.0
+  },
+  // 近战相关
+  "melee": {
+    // 枪械距离参数，用来延升近战攻击范围
+    // 会与刺刀等配件的距离做加和
+    "distance": 1,
+    // 使用时的冷却时间
+    "cooldown": 1.0,
+    // 默认近战数据，会被配件的数据替换掉
+    "default": {
+      // 动画类型：没有枪托的为 melee_push，有枪托的为 melee_stock
+      "animation_type": "melee_stock",
+      // 刺刀距离参数，枪械里还有个刺刀攻击距离参数，两者做加和
+      "distance": 0,
+      // 刺刀范围角度
+      "range_angle": 30,
+      // 伤害值
+      "damage": 2,
+      // 击退效果
+      "knockback": 0.75,
+      // 前摇时长，单位：秒
+      "prep": 0.1
+    }
+  },
+  "allow_attachment_types": [
+    "extended_mag",
+    "scope",
+	"grip",
+    "laser"
+  ]
+}

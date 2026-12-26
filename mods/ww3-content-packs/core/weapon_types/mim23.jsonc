@@ -1,0 +1,17 @@
+{
+  "type": "ACTIVE_RADAR_MISSILE",
+  "displayName": "MIM-23 SAM",
+  "shortName": "MIM-23",
+  "item": "ww3:mim23",
+  "weaponEntityID": "mim23",
+  "cooldownBetweenShotsSeconds": 3,
+   "dlzProvider": {
+    "mustBeInZoneToFire": false,
+    "baseMinRange": 350
+  },
+  "autoGunner": {
+    "type": "RADAR_MISSILE",
+    "requireLockSeconds": 2,
+    "delayBetweenShotsSeconds": 3
+  }
+}

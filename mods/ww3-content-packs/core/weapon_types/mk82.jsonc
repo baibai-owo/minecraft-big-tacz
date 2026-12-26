@@ -1,0 +1,7 @@
+{
+  "type": "DUMB_BOMB",
+  "displayName": "Mk.82 Bomb",
+  "shortName": "Mk.82 Bomb",
+  "item": "ww3:mk82",
+  "weaponEntityID": "mk82"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.g45.name",
+  "tooltip": "fmic.gun.g45.desc",
+  "display": "fmic:g45_display",
+  "data": "fmic:g45_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "pistol",
+  "sort": 24100
+}

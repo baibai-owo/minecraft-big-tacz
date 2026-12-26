@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.ef_mg.name",
+  "tooltip": "fmic.gun.ef_mg.desc",
+  "display": "fmic:ef_mg_display",
+  "data": "fmic:ef_mg_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "mg",
+  "sort": 24100
+}

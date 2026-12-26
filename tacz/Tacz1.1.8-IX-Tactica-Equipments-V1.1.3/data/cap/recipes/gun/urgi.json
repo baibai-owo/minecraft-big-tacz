@@ -1,0 +1,26 @@
+{
+  "materials": [
+	{
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:b"
+        }
+      },
+      "count": 20 
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "cap:urgi",
+    "attachments": {
+    "scope": "cap:sight_m5_s_ix",
+    "stock": "cap:stock_moe_s",
+    "laser": "cap:laser_ogl_s",
+    "grip": "cap:grip_bcm_dg",
+	 "extended_mag": "tacz:extended_mag_2"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

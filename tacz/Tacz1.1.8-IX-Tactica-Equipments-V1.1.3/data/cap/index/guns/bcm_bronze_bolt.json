@@ -1,0 +1,8 @@
+{
+    "name": "cap.gun.bcm_bronze_bolt",
+    "display": "cap:bcm_bronze_bolt_display",
+    "data": "cap:bcm_sds_data",
+    "tooltip": "cap.gun.bcm.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

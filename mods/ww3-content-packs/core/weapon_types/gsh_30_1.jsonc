@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "GSH-30-1 Cannon",
+  "shortName": "GSH-30-1 Cannon",
+  "item": "ww3:gsh_30_1_ammo",
+  "weaponEntityID": "bullet_gsh_30_1"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.rml157.name",
+  "tooltip": "fmic.gun.rml157.desc",
+  "display": "fmic:rml157_display",
+  "data": "fmic:rml157_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "rpg",
+  "sort": 24100
+}

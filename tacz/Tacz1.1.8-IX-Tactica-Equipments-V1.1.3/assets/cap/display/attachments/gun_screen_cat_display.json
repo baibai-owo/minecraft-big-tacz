@@ -1,0 +1,9 @@
+{
+  "slot": "cap:attachment/slot/gun_screen_cat",
+  "model": "cap:attachment/gun_screen_cat_geo",
+  "texture": "cap:attachment/uv/gun_screen_cat",
+  "sounds": {
+   "install": "cap:gun_screens/cat_idle",
+    "uninstall": "cap:gun_screens/gun_screen_off_cat"
+  }
+}

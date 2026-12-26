@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.muzzle_sl_sass.name",
+	"tooltip": "fmic.attachment.muzzle_sl_sass.tooltip",
+	"display": "fmic:muzzle_sl_sass_display",
+	"data": "fmic:muzzle_sl_sass_data",
+	"type": "muzzle",
+    "sort": 24100
+}

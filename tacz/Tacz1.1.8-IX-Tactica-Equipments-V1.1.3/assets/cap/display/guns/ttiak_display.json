@@ -1,0 +1,59 @@
+{
+    "model": "cap:gun/ttiak_geo",
+    "texture": "cap:gun/uv/ttiak",
+    "lod": {
+        "model": "cap:gun/lod/ttiak_geo",
+        "texture": "cap:gun/lod/ttiak_lod"
+    },
+    "hud": "cap:gun/hud/ttiak",
+    "slot": "cap:gun/slot/ttiak",
+    "animation": "cap:ttiak",
+    "state_machine": "cap:ttiak_state_machine",
+    "use_default_animation": "rifle",
+    "third_person_animation": "default",
+    "transform": {
+        "scale": {
+            "thirdperson": [
+                0.6,
+                0.6,
+                0.6
+            ],
+            "ground": [
+                0.6,
+                0.6,
+                0.6
+            ],
+            "fixed": [
+                1.2,
+                1.2,
+                1.2
+            ]
+        }
+    },
+    "muzzle_flash": {
+     "type": "renew",
+    "texture": "cap:flash/flash",
+    "scale": 0.75,
+    "smoke_scale": 1.45,
+    "initial_speed_scale": 1.5
+    },
+    "shell": {
+        "initial_velocity": [5, 2, 1],
+        "random_velocity": [1, 1, 0.25],
+        "acceleration": [0.0, -10, 0.0],
+        "angular_velocity": [360, -1200, 90],
+        "living_time": 1.0
+    },
+    "sounds": {
+    "shoot": "cap:ttiak/ak_shoot",
+    "shoot_3p": "cap:ttiak/ak_shoot",
+    "draw": "tacz:ak47/ak47_draw",
+    "put_away": "tacz:ak47/ak47_put_away",
+    "silence": "cap:ttiak/ttiak_silence",
+    "silence_3p": "cap:ttiak/ttiak_silence_3p",
+    "dry_fire": "cap:ttiak/ak_dryfire",
+    "flesh_hit": "cap:hit",
+    "head_hit": "cap:head_hit",
+    "kill": "cap:kill"
+    }
+}

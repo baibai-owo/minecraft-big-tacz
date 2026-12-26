@@ -1,0 +1,8 @@
+{
+  "sound": "alerts.harrier.power",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 1.5 },
+  "aboveSpeedMps": 2.5,
+  "minRadioHeight": 100,
+  "disableAboveHozSpeed": 20,
+  "onlyPastVtolProgress": 0.75
+}

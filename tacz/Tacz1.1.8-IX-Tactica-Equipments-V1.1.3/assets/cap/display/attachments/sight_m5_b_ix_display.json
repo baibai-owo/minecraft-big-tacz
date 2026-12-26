@@ -1,0 +1,30 @@
+{
+  "slot": "cap:attachment/slot/sight_m5_b_ix",
+  // 配件的默认模型，不可为空
+  "model": "cap:attachment/sight_m5_ix_geo",
+  // 配件默认模型使用的材质，不可为空
+  "texture": "cap:attachment/uv/sight_m5_b_ix",
+  "lod": {
+    "model": "cap:attachment/lod/sight_m5_ix",
+    "texture": "cap:attachment/lod/sight_m5_b_ix"
+     },
+  "zoom": [
+    2.5,
+    1.25
+  ],
+  "views": [
+    1,
+    2
+  ],
+  "views_fov": [
+    35.0,
+    70.0
+  ],
+  "scope": false,
+  "sight": true,
+  "fov": 35.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

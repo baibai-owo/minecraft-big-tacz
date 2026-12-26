@@ -1,0 +1,27 @@
+{
+  "type": "RACK",
+  "weapon": "core/hydra_70_he",
+  "renderEntityID": "hydra_rockets_pod",
+  "renderMunitions": false,
+  "points": [
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] },
+    { "position": [0, -0.44, 0] }
+  ]
+}

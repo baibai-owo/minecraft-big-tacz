@@ -1,0 +1,66 @@
+{
+  "displayName": "SeaRAM RIM-116 Launcher",
+  "shortName": "SeaRAM",
+  "description": "Short-range air defense SAM launcher",
+  "category": "EMPLACEMENT",
+  "icon": "units/sam",
+  "models": [
+    { "id": "models/vehicles/searam", "name": "Default Livery" }
+  ],
+  "maxHealth": 100,
+  "radarDetectionType": "GROUND_VEHICLE",
+  "heatSignatureMultiplier": 0.1,
+  "isAirDefenseUnit": true,
+  "threatRingRadius": 800,
+  "canFireWeaponsOnGround": true,
+  "showWeightWidget": false,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 64 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [0.0, -5.5, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.15 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.15 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.15 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.15 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.15 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.15 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.15 }
+  },
+  "body": {
+    "mass": 1000,
+    "centerOfMass": [0, 2, 0],
+    "visualCenter": [0, 3, 0],
+    "boundingCenter": [0, 3.0, 0], 
+    "boundingBox": [3.0, 3.0, 3.0],
+    "physics": {
+      "type": "KINEMATIC"
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 2.5, 0.3], "box": [1.55, 2.5, 1.9] }
+  ],
+  "seats": [{
+    "position": [0, 0, 0],
+    "dismount": [2.5, 1, 0],
+    "cameraOffset": [0, 5, 0],
+    "canControl": false,
+    "canUseAvionics": false,
+    "canHaveUnselectedWeapon": false,
+    "defaultMuffleIntensity": 0,
+    "overlay": "internal/air_defense",
+    "maxHeadYawDegrees": 180,
+    "maxHeadPitchDegrees": 80
+  }],
+ "weapons": [
+    {
+      "label": "Missiles",
+      "isFixed": true,
+      "position": [0, 1.8, -0.5],
+      "pylons": [{ "inherit": "core/rim116_launcher", "seats": [0] }]
+    }
+  ],
+  "map": "internal/modern",
+  "radar": "core/searam"
+}

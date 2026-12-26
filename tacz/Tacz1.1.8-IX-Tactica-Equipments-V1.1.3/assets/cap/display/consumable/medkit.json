@@ -1,0 +1,34 @@
+{
+  "model": "cap:consumable/medkit_geo",
+  "animation": "cap:consumable/medkit",
+  "state_machine": "cap:consumable_state_machine",
+  "texture": "cap:consumable/medkit",
+  "slot_texture": "cap:consumable/slot/medkit",
+  "transforms": {
+    "thirdperson_righthand": {
+			"rotation": [90, 90, 0],
+			"translation": [-0.75, -0.25, 4.75],
+			"scale": [0.75, 0.75, 0.75]
+		},
+    "thirdperson_lefthand": {
+      "rotation": [90, 90, 0],
+			"translation": [-0.75, -0.25, 4.75],
+			"scale": [0.75, 0.75, 0.75]
+    },
+    "ground": {
+      "rotation": [0, 0, -135],
+      "translation": [0, 3.5, 0],
+      "scale": [0.75, 0.75, 0.75]
+    },
+    "gui": {
+      "rotation": [0, -135, 0],
+      "translation": [0, 0.75, 0],
+      "scale": [1, 1, 1]
+    },
+    "fixed": {
+      "rotation": [0, 0, -45],
+      "translation": [0, 0, -3],
+      "scale": [1, 1, 1]
+    }
+  }
+}

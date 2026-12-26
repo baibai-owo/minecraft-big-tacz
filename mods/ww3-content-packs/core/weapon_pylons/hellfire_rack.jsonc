@@ -1,0 +1,11 @@
+{
+  "type": "RACK",
+  "weapon": "core/agm114k",
+  "renderEntityID": "hellfire_rack",
+  "points": [
+    { "position": [0.08, -0.6, 0], "connectDirection": [-1, 0, 0] },
+    { "position": [-0.08, -0.6, 0], "connectDirection": [1, 0, 0] },
+    { "position": [0.08, -0.95, 0], "connectDirection": [-1, 0, 0] },
+    { "position": [-0.08, -0.95, 0], "connectDirection": [1, 0, 0] }
+  ]
+}

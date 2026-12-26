@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "M61 Vulcan",
+  "shortName": "M61 Vulcan",
+  "item": "ww3:20mm_vulcan_ammo",
+  "weaponEntityID": "bullet_m61_vulcan"
+}

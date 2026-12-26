@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.muzzle_vm2.name",
+	"tooltip": "fmic.attachment.muzzle_vm2.tooltip",
+	"display": "fmic:muzzle_vm2_display",
+	"data": "fmic:muzzle_vm2_data",
+	"type": "muzzle",
+    "sort": 24100
+}

@@ -1,0 +1,96 @@
+{
+  "type": "MUNITION",
+  "displayName": "MIM-23 Hawk Missile",
+  "shortName": "MIM23",
+  "model": "weapons/mim23",
+  "connectPosition": [0, 0.15, 0],
+  "body": {
+    "mass": 590,
+    "centerOfMass": [0, 0, 0],
+    "visualCenter": [0, 0.0, 0],
+    "boundingCenter": [0, 0, 0],
+    "boundingBox": [0.35, 0.35, 3.0],
+    "physics": {
+      "type": "MUNITION",
+      "dragCoef": 0.5,
+      "thrustCoef": 1.2,
+      "guidedVelocityTurnDegreesPerSecond": 25.0,
+      "guidedOrientationTurnDegreesPerSecond": 25.0
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.0, 0.0], "box": [0.16, 0.15, 2.85] }
+  ],
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "MEDIUM",
+      "breakBlocksRadius": 2,
+      "damageRadius": 20,
+      "maxDamage": 250
+    }
+  },
+  "proximityFuse": {
+    "armDelaySeconds": 2,
+    "radius": 10
+  },
+  "engines": [{
+    "position": [0, 0, -2.15],
+    "afterburnerEffect": {
+      "inherit": "internal/missile",
+      "position": [0, 0, -1.0]
+    },
+    "runSeconds": 20,
+    "ignitionDelaySeconds": 0,
+    "startupSeconds": 0.25,
+    "shutdownSeconds": 0.25,
+    "startupSounds": [
+      {
+        "sound": "engines.missile.launch_1",
+        "isExternal": true,
+        "hearRange": 250,
+        "volume": 1
+      }
+    ],
+    "loopSounds": [
+      {
+        "sound": "engines.missile.afterburner_ext",
+        "isExternal": true,
+        "hearRange": 300,
+        "fadeInSeconds": 0.25,
+        "fadeOutSeconds": 0.25,
+        "volume": 0.8,
+        "volumeFadeIn": "range(x, 0, 0.8)",
+        "volumeFadeOut": "range(x, 0, 0.8)",
+        "pitch": 1,
+        "pitchFadeIn": 1,
+        "pitchFadeOut": 1
+      }
+    ]
+  }],
+  "guidance": {
+    "type": "ACTIVE_RADAR",
+    "maxFlightSeconds": 115,
+    "launchBehavior": {
+      "unguidedSeconds": 2,
+      "loft": {
+        "pitchDegrees": 45,
+        "durationSeconds": 2,
+        "abortRange": 1200
+      }
+    },
+    "divergingTargetSelfDestruct": {},
+    "leadComputing": {},
+    "goesActiveAtRange": 2000,
+    "seeker": {
+      "maxRange": 2000,
+      "rwrRange": 2500,
+      "radarConeDegrees": 45,
+      "emitterID": "missile_rim116",
+      "emitterSymbol": "M",
+      "emitterLethality": 5
+    }
+  },
+  "distantAirSounds": "internal/missile_1",
+  "windSounds": ["core/missile_ext"]
+}

@@ -1,0 +1,58 @@
+{
+    "model": "cap:gun/cod23m4_geo",
+    "texture": "cap:gun/uv/ddm4v1",
+    "lod": {
+        "model": "cap:gun/lod/cod23m4_lod_geo",
+        "texture": "cap:gun/lod/cod23m4_lod"
+    },
+    "hud": "cap:gun/hud/cod23m4",
+    "slot": "cap:gun/slot/cod23m4",
+    "animation": "cap:cod23m4",
+    "state_machine": "cap:hicar_state_machine",
+    "use_default_animation": "rifle",
+    "third_person_animation": "default",
+    "transform": {
+        "scale": {
+            "thirdperson": [
+                0.6,
+                0.6,
+                0.6
+            ],
+            "ground": [
+                0.6,
+                0.6,
+                0.6
+            ],
+            "fixed": [
+                1.2,
+                1.2,
+                1.2
+            ]
+        }
+    },
+    "muzzle_flash": {
+      "type": "renew",
+    "texture": "cap:flash/flash",
+    "scale": 0.75,
+    "smoke_scale": 1.45,
+    "initial_speed_scale": 1.5
+    },
+    "shell": {
+        "initial_velocity": [5, 2, 1],
+        "random_velocity": [1, 1, 0.25],
+        "acceleration": [0.0, -10, 0.0],
+        "angular_velocity": [360, -1200, 90],
+        "living_time": 1.0
+    },
+    "sounds": {
+    "shoot": "cap:ddm4v1/ddm4v1_shoot",
+    "shoot_3p": "cap:ddm4v1/ddm4v1_shoot",
+    "put_away": "cap:bcm/bcm_put_away",
+    "silence": "cap:ddm4v1/ddm4v1_silence",
+    "silence_3p": "cap:ddm4v1/ddm4v1_silence_3p",
+    "dry_fire": "cap:dry_fire",
+    "flesh_hit": "cap:ddm4v1/cod23hit",
+    "head_hit": "cap:head_hit",
+    "kill": "cap:ddm4v1/headkill"
+    }
+}

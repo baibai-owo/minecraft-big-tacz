@@ -1,0 +1,4 @@
+{
+  "intensityByAoa": "clamp(div(sub(abs(x), 20), 20), 0, 1)",
+  "intensityBySpeed": "clamp(div(sub(x, 5), 10), 0, 1)"
+}

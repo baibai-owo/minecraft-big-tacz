@@ -1,0 +1,24 @@
+{
+  "materials": [
+	{
+      "item": {
+        "type": "forge:partial_nbt",
+        "item": "tacz:ammo",
+        "nbt": {
+          "AmmoId": "cap:b"
+        }
+      },
+      "count": 25 
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "cap:bcm_black_bolt",
+    "attachments": {
+    "scope": "cap:sight_m5_s_ix",
+    "stock": "cap:stock_moe_b",
+	"extended_mag": "tacz:extended_mag_2"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

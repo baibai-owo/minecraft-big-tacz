@@ -1,0 +1,138 @@
+{
+  "type": "AIRCRAFT",
+  "hasVisiblePropeller": true,
+  "startupSeconds": 11,
+  "shutdownSeconds": 12,
+  "position": [0, 3.5, 0],
+  "reverseMode": "NONE",
+  "maxReversePower": 0,
+  "stepUpSeconds": 1.5,
+  "stepDownSeconds": 1.5,
+  "fuelConsumeIdle": 300,
+  "fuelConsumeMax": 500,
+  "idlePower": 0.3,
+  "startPowerAt": 0.5,
+  "stopPowerAt": 0.5,
+  "startSpinAtSeconds": 1.25,
+  "hasDamageLogic": true,
+  "damageChance": 0.12,
+  "minDamageSeconds": 3,
+  "maxDamageSeconds": 60,
+  "minDamageThrottle": 0.75,
+  "maxDamageThrottle": 0.95,
+  "startupSounds": [
+    {
+      "sound": "engines.helicopter.start_ah_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "volume": 1
+    },
+    {
+      "sound": "engines.helicopter.start_ah_in",
+      "isExternal": false,
+      "volume": 0.5
+    }
+  ],
+  "loopSounds": [
+    {
+      "sound": "engines.helicopter.amb_ah_in",
+      "isExternal": false,
+      "fadeInSeconds": 11,
+      "fadeOutSeconds": 12,
+      "volume": "range(abs(x), 0.75, 0.9)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 0.95, 1.05)",
+      "pitchFadeIn": "range(x, 0.5, 0.95)",
+      "pitchFadeOut": "range(x, 0.5, 0.95)"
+    },
+    {
+      "sound": "engines.helicopter.rotor_5_ext",
+      "isExternal": true,
+      "hearRange": 300,
+      "fadeInSeconds": 7,
+      "fadeOutSeconds": 7,
+      "volume": "range(abs(x), 0.9, 1)",
+      "volumeFadeIn": "range(x, 0, 0.9)",
+      "volumeFadeOut": "range(x, 0, 0.9)",
+      "pitch": "range(abs(x), 1, 1.2)",
+      "pitchFadeIn": "range(x, 0.8, 1)",
+      "pitchFadeOut": "range(x, 0.8, 1)"
+    },
+    {
+      "sound": "engines.helicopter.rotor_ah_in",
+      "isExternal": false,
+      "fadeInSeconds": 10,
+      "fadeOutSeconds": 10,
+      "volume": "range(abs(x), 0.4, 0.7)",
+      "volumeFadeIn": "range(x, 0, 0.4)",
+      "volumeFadeOut": "range(x, 0, 0.4)",
+      "pitch": "range(abs(x), 1, 1.2)",
+      "pitchFadeIn": "range(x, 0.8, 1)",
+      "pitchFadeOut": "range(x, 0.8, 1)"
+    },
+    {
+      "sound": "engines.helicopter.rotor_2_ext",
+      "isExternal": true,
+      "hearRange": 350,
+      "fadeInSeconds": 7,
+      "fadeOutSeconds": 7,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 0.9, 1.3)",
+      "pitchFadeIn": "range(x, 0.8, 0.9)",
+      "pitchFadeOut": "range(x, 0.8, 0.9)"
+    },
+    {
+      "sound": "engines.helicopter.airflow_2_ext",
+      "isExternal": true,
+      "hearRange": 150,
+      "fadeInSeconds": 7,
+      "fadeOutSeconds": 9,
+      "volume": "range(abs(x), 0.75, 1)",
+      "volumeFadeIn": "range(x, 0, 0.75)",
+      "volumeFadeOut": "range(x, 0, 0.75)",
+      "pitch": "range(abs(x), 0.9, 1.2)",
+      "pitchFadeIn": "range(x, 0.8, 0.9)",
+      "pitchFadeOut": "range(x, 0.8, 0.9)"
+    },
+    {
+      "sound": "engines.helicopter.rotor_vibration_in",
+      "isExternal": false,
+      "fadeInSeconds": 3,
+      "fadeOutSeconds": 5,
+      "volume": "range(abs(x), 0.3, 0.5)",
+      "volumeFadeIn": "range(x, 0, 0.3)",
+      "volumeFadeOut": "range(x, 0, 0.3)",
+      "pitch": "range(abs(x), 0.6, 0.7)",
+      "pitchFadeIn": "range(x, 0.5, 0.6)",
+      "pitchFadeOut": "range(x, 0.5, 0.6)"
+    },
+    {
+      "sound": "foley.rumble",
+      "isExternal": true,
+      "hearRange": 250,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.5, 1)",
+      "volumeFadeIn": "range(x, 0, 0.5)",
+      "volumeFadeOut": "range(x, 0, 0.5)",
+      "pitch": "range(abs(x), 1, 1)",
+      "pitchFadeIn": "range(x, 1, 1)",
+      "pitchFadeOut": "range(x, 1, 1)"
+    },
+    {
+      "sound": "foley.rumble",
+      "isExternal": false,
+      "fadeInSeconds": 8,
+      "fadeOutSeconds": 8,
+      "volume": "range(abs(x), 0.1, 0.2)",
+      "volumeFadeIn": "range(x, 0, 0.1)",
+      "volumeFadeOut": "range(x, 0, 0.1)",
+      "pitch": "range(abs(x), 1, 1)",
+      "pitchFadeIn": "range(x, 1, 1)",
+      "pitchFadeOut": "range(x, 1, 1)"
+    }
+  ]
+}

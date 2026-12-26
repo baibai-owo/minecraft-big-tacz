@@ -1,0 +1,22 @@
+{
+  "materials": [
+    {
+      "item": {
+        "item": "minecraft:quartz"
+      },
+      "count": 10
+    },
+    {
+      "item": {
+        "item": "minecraft:blaze_powder"
+      },
+      "count": 7
+    }
+  ],
+  "result": {
+    "type": "ammo",
+    "id": "fmic:battery2",
+    "count": 2
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

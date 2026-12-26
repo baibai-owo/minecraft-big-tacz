@@ -1,0 +1,59 @@
+{
+    "model": "cap:gun/bcm_dg_geo",
+    "texture": "cap:gun/uv/bcm",
+    "lod": {
+        "model": "cap:gun/lod/bcm_lod_geo",
+        "texture": "cap:gun/lod/bcm_lod"
+    },
+    "hud": "cap:gun/hud/bcm",
+    "slot": "cap:gun/slot/bcm",
+    "animation": "cap:bcm",
+   "state_machine": "cap:hicar_state_machine",
+    "use_default_animation": "rifle",
+    "third_person_animation": "default",
+    "transform": {
+        "scale": {
+            "thirdperson": [
+                0.6,
+                0.6,
+                0.6
+            ],
+            "ground": [
+                0.6,
+                0.6,
+                0.6
+            ],
+            "fixed": [
+                1.2,
+                1.2,
+                1.2
+            ]
+        }
+    },
+    "muzzle_flash": {
+       "type": "renew",
+    "texture": "cap:flash/flash",
+    "scale": 0.75,
+    "smoke_scale": 1.45,
+    "initial_speed_scale": 1.5
+    },
+    "shell": {
+        "initial_velocity": [5, 2, 1],
+        "random_velocity": [1, 1, 0.25],
+        "acceleration": [0.0, -10, 0.0],
+        "angular_velocity": [360, -1200, 90],
+        "living_time": 1.0
+    },
+    "sounds": {
+    "shoot": "cap:bcm/bcm_shoot",
+    "shoot_3p": "cap:bcm/bcm_shoot_3p",
+    "draw": "cap:bcm/bcm_draw",
+    "put_away": "cap:bcm/bcm_put_away",
+    "silence": "cap:bcm/bcm_silence",
+    "silence_3p": "cap:bcm/bcm_silence_3p",
+    "dry_fire": "cap:dry_fire",
+    "flesh_hit": "cap:hit",
+    "head_hit": "cap:head_hit",
+    "kill": "cap:kill"
+    }
+}

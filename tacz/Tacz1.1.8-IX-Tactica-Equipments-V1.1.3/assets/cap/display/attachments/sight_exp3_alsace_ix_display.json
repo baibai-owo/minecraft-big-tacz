@@ -1,0 +1,30 @@
+{
+  "slot": "cap:attachment/slot/sight_exp3_alsace_ix",
+  // 配件的默认模型，不可为空
+  "model": "cap:attachment/sight_exp3_alsace_ix_geo",
+  // 配件默认模型使用的材质，不可为空
+  "texture": "cap:attachment/uv/sight_exp3_alsace_ix",
+  "lod": {
+    "model": "cap:attachment/lod/sight_exp3_alsace_ix",
+    "texture": "cap:attachment/lod/sight_exp3_alsace_ix"
+   },
+  "zoom": [
+    2,
+    1.25
+  ],
+  "views": [
+    1,
+    2
+  ],
+  "views_fov": [
+    40.0,
+    70.0
+  ],
+  "sight": false,
+  "scope": true,
+  "fov": 40.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

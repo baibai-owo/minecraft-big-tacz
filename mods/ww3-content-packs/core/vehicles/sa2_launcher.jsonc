@@ -1,0 +1,71 @@
+{
+  "displayName": "SA-2 Guideline Launcher",
+  "shortName": "SA-2",
+  "description": "Long-range air defense SAM launcher",
+  "category": "EMPLACEMENT",
+  "icon": "units/sam",
+  "models": [
+    { "id": "models/vehicles/s75_launcher/1", "name": "Tan" },
+    { "id": "models/vehicles/s75_launcher/2", "name": "Green" }
+  ],
+  "maxHealth": 100,
+  "radarDetectionType": "GROUND_VEHICLE",
+  "heatSignatureMultiplier": 0.1,
+  "isAirDefenseUnit": true,
+  "threatRingRadius": 5000,
+  "canFireWeaponsOnGround": true,
+  "showWeightWidget": false,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 64 }
+    ]
+  },
+  "display": {
+    "gui": { "translation": [0.0, -3.0, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.1 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.1 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.1 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.1 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.1 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.1 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.1 }
+  },
+  "body": {
+    "mass": 1000,
+    "centerOfMass": [0, 0.25, 0],
+    "visualCenter": [0, 3, 0],
+    "boundingCenter": [0.0, 3.0, 2.75],
+    "boundingBox": [5.5, 3.0, 9.675],
+    "physics": {
+      "type": "KINEMATIC"
+    }
+  },
+  "hitboxes": [
+    { "position": [0.0, 0.5, 0.0], "box": [5.0, 0.5, 0.35] },
+    { "position": [0.0, 0.5, 0.0], "box": [0.55, 0.5, 5.0] },
+    { "position": [0.0, 2.5, 0.6], "box": [1.55, 1.25, 3.05] },
+    { "position": [0.0, 3.04, 7.87], "box": [0.66, 0.715, 4.2] },
+    { "position": [0.0, 1.9, -4.48], "box": [0.75, 0.5, 2.05] }
+  ],
+  "seats": [{
+    "position": [0, 0, 0],
+    "dismount": [2.5, 1, 0],
+    "cameraOffset": [0, 5, 0],
+    "canControl": false,
+    "canUseAvionics": false,
+    "canHaveUnselectedWeapon": false,
+    "defaultMuffleIntensity": 0,
+    "overlay": "internal/air_defense",
+    "maxHeadYawDegrees": 180,
+    "maxHeadPitchDegrees": 80
+  }],
+ "weapons": [
+    {
+      "label": "Missiles",
+      "isFixed": true,
+      "position": [0, 3.4, 0],
+      "pylons": [{ "inherit": "core/sa2_launcher", "seats": [0] }]
+    }
+  ],
+  "map": "internal/modern",
+  "radar": "core/sa2"
+}

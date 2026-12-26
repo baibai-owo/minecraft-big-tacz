@@ -1,0 +1,9 @@
+{
+  "name": "fmic.gun.shield_pm17.name",
+  "tooltip": "fmic.gun.shield_pm17.desc",
+  "display": "fmic:shield_pm17_display",
+  "data": "fmic:shield_pm17_data",
+  //mg，sniper，rifle，pistol，smg，rpg，shotgun
+  "type": "pistol",
+  "sort": 24100
+}

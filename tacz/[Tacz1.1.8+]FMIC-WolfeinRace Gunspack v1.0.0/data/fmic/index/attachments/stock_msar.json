@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.stock_msar.name",
+	"tooltip": "fmic.attachment.stock_msar.tooltip",
+	"display": "fmic:stock_msar_display",
+	"data": "fmic:stock_msar_data",
+	"type": "stock",
+    "sort": 24100
+}

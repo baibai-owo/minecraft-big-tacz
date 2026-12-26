@@ -1,0 +1,7 @@
+{
+  "sound": "engines.helicopter.rotor_dyn_ext",
+  "isExternal": true,
+  "pitch": 1.5,
+  "hearRange": 450,
+  "minIntensity": 0.15
+}

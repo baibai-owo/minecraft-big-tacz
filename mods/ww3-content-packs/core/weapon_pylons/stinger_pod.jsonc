@@ -1,0 +1,8 @@
+{
+  "type": "RACK",
+  "weapon": "core/fim92",
+  "renderEntityID": "stinger_pod",
+  "points": [
+    { "position": [0, 0, 0] }
+  ]
+}

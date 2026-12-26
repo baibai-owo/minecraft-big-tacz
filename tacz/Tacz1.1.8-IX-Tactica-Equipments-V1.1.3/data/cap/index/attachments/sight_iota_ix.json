@@ -1,0 +1,7 @@
+{
+  "hidden": false,
+  "name": "cap.attachment.sight_iota_ix.name",
+  "display": "cap:sight_iota_ix_display",
+  "data": "cap:sight_slimline_ix_data",
+  "type": "scope"
+}

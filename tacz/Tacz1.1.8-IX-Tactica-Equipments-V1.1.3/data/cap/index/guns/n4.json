@@ -1,0 +1,7 @@
+{
+    "name": "cap.gun.n4",
+    "display": "cap:n4_display",
+    "data": "cap:n4_data",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

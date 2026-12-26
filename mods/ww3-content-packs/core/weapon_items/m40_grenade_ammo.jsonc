@@ -1,0 +1,14 @@
+{
+  "name": "40mm Grenade Ammo",
+  "description": "40mm grenades",
+  "hasDurability": true,
+  "maxCount": 300,
+  "modelType": "VANILLA_FLAT",
+  "texture": "item/40mm_ammo",
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

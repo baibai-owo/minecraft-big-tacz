@@ -1,0 +1,10 @@
+{
+  "type": "RACK",
+  "weapon": "core/mk82",
+  "points": [
+    { "position": [0, 0, 0], "connectDirection": [-1, -0.03, 0] },
+    { "position": [0, 0, -2.6], "connectDirection": [-1, -0.03, 0] },
+    { "position": [0.05, 0.06, -5.2], "direction": [-0.1, 0, 1], "connectDirection": [-1, -0.03, 0] },
+    { "position": [0.2, -0.36, -4.782], "direction": [-0.1, 0, 1], "connectDirection": [-1, 0, 0] }
+  ]
+}

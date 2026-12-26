@@ -1,0 +1,11 @@
+{
+  "type": "RACK",
+  "weapon": "core/gbu53",
+  "renderEntityID": "bru61_rack",
+  "points": [
+    { "position": [0.19, -0.22, 1.354], "ejectDirection": [0, -1, 0], "ejectSpeed": 4.0 },
+    { "position": [-0.19, -0.22, 1.354], "ejectDirection": [0, -1, 0], "ejectSpeed": 4.0 },
+    { "position": [0.19, -0.22, -1.246], "ejectDirection": [0, -1, 0], "ejectSpeed": 4.0 },
+    { "position": [-0.19, -0.22, -1.246], "ejectDirection": [0, -1, 0], "ejectSpeed": 4.0 }
+  ]
+}

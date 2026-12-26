@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+  "item": "tacz:ammo",
+    "nbt":{
+      "AmmoId": "cap:c"
+    }
+  },
+  "pattern": [
+    "CDC",
+    "DID",
+    "CDC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:paper"
+    },
+    "D": {
+      "item": "minecraft:netherite_block"
+    },
+    "I": {
+      "tag": "forge:nether_stars"
+    }
+  }
+}

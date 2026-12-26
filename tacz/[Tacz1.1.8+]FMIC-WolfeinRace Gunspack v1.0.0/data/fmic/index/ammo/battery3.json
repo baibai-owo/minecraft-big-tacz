@@ -1,0 +1,7 @@
+{
+  "name": "fmic.ammo.battery3.name",
+  "tooltip": "fmic.ammo.battery3.desc",
+  "display": "fmic:battery3_display",
+  // 堆叠数量
+  "stack_size": 20
+}

@@ -1,0 +1,136 @@
+{
+  "displayName": "Fuel Truck",
+  "shortName": "Fuel Truck",
+  "description": "Civilian vehicle",
+  "category": "GROUND_VEHICLE",
+  "icon": "units/truck",
+  "models": [
+    { "id": "models/vehicles/fuel_truck/1", "name": "White" },
+    { "id": "models/vehicles/fuel_truck/2", "name": "Green" }
+  ],
+  "maxHealth": 100,
+  "radarDetectionType": "GROUND_VEHICLE",
+  "heatSignatureMultiplier": 0.5,
+  "canFireWeaponsOnGround": true,
+  "recipe": {
+    "items": [
+      { "item": "minecraft:feather", "count": 20 },
+      { "item": "minecraft:iron_ingot", "count": 69 },
+      { "item": "ww3:parachute", "count": 2 }
+    ],
+    "count": 5
+  },
+  "display": {
+    "gui": { "translation": [0.53, -3.0, 0.0], "rotation": [160.0, 135.0, 0.0], "scale": 0.07 },
+    "ground": { "translation": [0.0, 0.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.05 },
+    "fixed": { "translation": [0.0, 0.0, 0.0], "rotation": [270.0, 0.0, 0.0], "scale": 0.05 },
+    "firstPersonLeftHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.05 },
+    "firstPersonRightHand": { "translation": [0.0, 0.0, 0.0], "rotation": [-10.0, 225.0, 0.0], "scale": 0.05 },
+    "thirdPersonLeftHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.05 },
+    "thirdPersonRightHand": { "translation": [0.0, -1.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.05 }
+  },
+  "body": {
+    "mass": 6000,
+    "centerOfMass": [0, 0.5, 3],
+    "visualCenter": [0, 2.0, 0],
+    "boundingCenter": [0.0, 2.375, 0.0],
+    "boundingBox": [2.25, 2.5, 7.7],
+    "collisionDamageMultiplier": 0.25,
+    "physics": {
+      "type": "DRIVING",
+      "dragCoef": 0.15
+    }
+  },
+  "hitboxes": [
+    { "position": [0, 2.75, 0], "box": [1.75, 1.25, 7.1] },
+    { "position": [0, 2, 0], "box": [1.75, 2, 7.1], "ignoreTerrain": true }
+  ],
+  "input": "internal/car",
+  "fuel": { "max": 800 },
+  "seats": [
+    {
+      "position": [-0.85, 2.1, 5.8],
+      "dismount": [-2.5, 1.0, 2],
+      "canControl": true,
+      "canUseAvionics": true,
+      "overlay": "internal/car",
+      "canHaveUnselectedWeapon": false
+    },
+    {
+      "position": [0.85, 2.1, 5.8],
+      "dismount": [2.5, 1.0, 2],
+      "canControl": false,
+      "canUseAvionics": false,
+      "overlay": "internal/car"
+    }
+  ],
+  "offroad": true,   
+  "wheels": [
+    {
+      "position": [1.2, 0.5, 4.95],
+      "radius": 0.5,
+      "steeringDegrees": 45,
+      "brakingForce": 600,
+      "baseResistance": 50,
+      "spinAnimations": ["FWD_L1"],
+      "steeringAnimations": ["Steer_L", { "name": "STEERING", "flip": true }]
+    },
+    {
+      "position": [-1.2, 0.5, 4.95],
+      "radius": 0.5,
+      "steeringDegrees": 45,
+      "brakingForce": 600,
+      "baseResistance": 50,
+      "spinAnimations": ["FWD_R1"],
+      "steeringAnimations": ["Steer_R"]
+    },
+    {
+      "position": [1.2, 0.5, -5.55],
+      "radius": 0.5,
+      "driveFraction": 0.5,
+      "brakingForce": 600,
+      "baseResistance": 50,
+      "spinAnimations": ["FWD_L2", "FWD_L3", "FWD_L4"]
+    },
+    {
+      "position": [-1.2, 0.5, -5.55],
+      "radius": 0.5,
+      "driveFraction": 0.5,
+      "brakingForce": 600,
+      "baseResistance": 50,
+      "spinAnimations": ["FWD_R2", "FWD_R3", "FWD_R4"]
+    }
+  ],
+  "wheelBraking": "internal/default",
+  "engines": [{
+    "inherit": "core/paccar_px9"
+  }],
+  "autopilot": {
+    "modes": ["CRUISE_CONTROL"],
+    "enableSounds": [{ "sound": "alerts.chime_on", "channel": "VOICE_4" }],
+    "disableSounds": [{ "sound": "alerts.chime_off", "channel": "VOICE_4" }]
+  },
+  "weapons": [
+    {
+      "label": "Horn",
+      "isFixed": true,
+      "position": [0, 1.5, 6.0],
+      "pylons": [{ "type": "DUMMY", "weapon": "core/fuel_truck_horn", "seats": [0] }]
+    }
+  ],
+  "autoRefueler": "internal/fuel_truck",
+  "windSounds": ["core/aircraft_1_ext", "core/aircraft_1_in"],
+  "backupAlarms": "internal/default",
+  "brakeStressSounds": "internal/truck",
+  "brakeReleaseSounds": "internal/truck",
+  "gearShiftSounds": "internal/standard",
+  "exhausts": [
+    {
+      "positions": [[1.75, 3.8, 4.65], [-1.6, 3.8, 4.65]],
+      "direction": [0, 1, 0],
+      "rollingCoal": { "density": 5, "velocity": 0.3, "size": 0.55, "maxTicks": 20 }
+    }
+  ],
+  "startupCompleteSound": "alerts.car.startup",
+  "fuelAlerts": "core/truck"
+}

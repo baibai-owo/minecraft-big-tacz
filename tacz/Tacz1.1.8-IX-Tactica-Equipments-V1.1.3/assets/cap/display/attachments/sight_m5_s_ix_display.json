@@ -1,0 +1,28 @@
+{
+  "slot": "cap:attachment/slot/sight_m5_s_ix",
+ "model": "cap:attachment/sight_m5_ix_geo",
+  "texture": "cap:attachment/uv/sight_m5_u_s_ix",
+  "lod": {
+    "model": "cap:attachment/lod/sight_m5_unit_b_ix_geo",
+    "texture": "cap:attachment/lod/sight_m5_u_s_ix"
+  },
+  "zoom": [
+    2.5,
+    1.25
+  ],
+  "views": [
+    1,
+    2
+  ],
+  "views_fov": [
+    35.0,
+    70.0
+  ],
+  "scope": false,
+  "sight": true,
+  "fov": 35.0,
+  "sounds": {
+    "install": "tacz:attachments/scope_general_c",
+    "uninstall": "tacz:attachments/scope_general_c"
+  }
+}

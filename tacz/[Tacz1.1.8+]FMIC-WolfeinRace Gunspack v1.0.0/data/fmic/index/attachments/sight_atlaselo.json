@@ -1,0 +1,8 @@
+{
+	"name": "fmic.attachment.sight_atlaselo.name",
+	"tooltip": "fmic.attachment.sight_atlaselo.tooltip",
+	"display": "fmic:sight_atlaselo_display",
+	"data": "fmic:sight_atlaselo_data",
+	"type": "scope",
+    "sort": 24100
+}

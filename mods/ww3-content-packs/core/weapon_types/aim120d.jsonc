@@ -1,0 +1,12 @@
+{
+  "type": "ACTIVE_RADAR_MISSILE",
+  "displayName": "AIM-120D AMRAAM",
+  "shortName": "AIM-120D",
+  "item": "ww3:aim120d",
+  "weaponEntityID": "aim120d",
+  "cooldownBetweenShotsSeconds": 0.5,
+  "dlzProvider": {
+    "mustBeInZoneToFire": false,
+    "baseMinRange": 250
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "sound": {
+    "sound": "alerts.generic.pull_up_terrain",
+    "priority": "HIGH"
+  },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 2.75 },
+  "soundObsticle": {
+    "sound": "alerts.generic.pull_up_obsticle",
+    "priority": "HIGH"
+  },
+  "playerObsticle": { "type": "LOOPING", "repeatEverySeconds": 2.75 },
+  "responseSeconds": 3
+}

@@ -1,0 +1,25 @@
+{
+  "type": "FIXED_GUN",
+  "weapon": "core/gsh_30_1",
+  "maxAmmo": 150,
+  "aim": {
+    "type": "SIMPLE",
+    "position": [0, 0, 0],
+    "rotation": [0, 0, 0]
+  },
+  "gunOptions": {
+    "shootEveryTick": 1,
+    "hasHeatLogic": true,
+    "heatPerShot": 2.5,
+    "coolPerTick": 5,
+    "recoilIntensity": 0.1,
+    "fireLoopSounds": [
+      { "sound": "weapons.gsh_30_1.loop_ext", "isExternal": true, "hearRange": 900 },
+      { "sound": "weapons.gsh_30_1.loop_in", "isExternal": false }
+    ],
+    "fireStopSounds": [
+      { "sound": "weapons.gsh_30_1.end_ext", "isExternal": true, "hearRange": 900 },
+      { "sound": "weapons.gsh_30_1.end_in", "isExternal": false }
+    ]
+  }
+}

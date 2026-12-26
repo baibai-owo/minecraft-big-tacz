@@ -1,0 +1,23 @@
+{
+  "name": "FGM-148 Javelin Missile",
+  "description": "Anti-vehicle guided missile",
+  "hasDurability": false,
+  "maxCount": 4,
+  "modelType": "CUSTOM",
+  "model": "weapons/fgm148",
+  "display": {
+    "gui": { "translation": [-10.0, -8.0, 0.0], "rotation": [160.0, 225.0, 0.0], "scale": 0.9 },
+    "ground": { "translation": [0.0, 1.0, 0.0], "rotation": [0.0, 0.0, 0.0], "scale": 0.9 },
+    "fixed": { "translation": [0.0, 1.0, 0.0], "rotation": [90.0, 0.0, 90.0], "scale": 0.9 },
+    "firstPersonLeftHand": { "translation": [8.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.9 },
+    "firstPersonRightHand": { "translation": [0.0, 2.5, 0.0], "rotation": [0.0, 225.0, 0.0], "scale": 0.9 },
+    "thirdPersonLeftHand": { "translation": [3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.9 },
+    "thirdPersonRightHand": { "translation": [-3.0, 4.0, 0.0], "rotation": [0.0, 180.0, 0.0], "scale": 0.9 }
+  },
+  "recipe": {
+    "items": [
+      { "item": "minecraft:iron_ingot", "count": 1 },
+      { "item": "minecraft:gunpowder", "count": 1 }
+    ]
+  }
+}

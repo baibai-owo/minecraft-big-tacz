@@ -1,0 +1,9 @@
+{
+  "sound": {
+    "sound": "alerts.gripen.chime",
+    "channel": "VOICE_3",
+    "looping": true
+  },
+  "player": { "type": "LOOPING", "repeatEverySeconds": 0 },
+  "belowSpeedMps": 35
+}

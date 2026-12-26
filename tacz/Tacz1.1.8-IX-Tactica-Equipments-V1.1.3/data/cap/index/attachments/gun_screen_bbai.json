@@ -1,0 +1,7 @@
+{
+  "name": "cap.gun_screen_bbai.name",
+  "type": "module",
+  "display": "cap:gun_screen_bbai_display",
+  "data": "cap:gun_display_data"
+}
+    

@@ -1,0 +1,8 @@
+{
+  "enableLow": true,
+  "soundLow": "alerts.gripen.fuel_low",
+  "playerLow": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 4 },
+  "enableBingo": true,
+  "soundBingo": "alerts.gripen.bingo_fuel",
+  "playerBingo": { "type": "FIXED_REPEAT", "repeatTimes": 2, "repeatEverySeconds": 2 }
+}

@@ -1,0 +1,14 @@
+{
+  "loopSoundExt": "foley.electric_motor_ext",
+  "loopSoundIn": "foley.electric_motor_in",
+  "startSoundExt": null,
+  "startSoundIn": null,
+  "stopSoundExt": "foley.electric_motor_end_ext",
+  "stopSoundIn": "foley.electric_motor_end_in",
+  "volumeExt": 1,
+  "volumeIn": 0.4,
+  "pitch": 0.7,
+  "pitchRandom": 0.1,
+  "hearRange": 50,
+  "fadeInTicks": 5
+}

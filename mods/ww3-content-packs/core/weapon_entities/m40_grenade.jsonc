@@ -1,0 +1,19 @@
+{
+  "type": "BULLET",
+  "displayName": "M40 Grenade",
+  "shortName": "M40 Grenade",
+  "model": "weapons/m40_projectile",
+  "shootVelocity": 60,
+  "drag": 0.1,
+  "gravity": 0.6,
+  "hitDamage": 15,
+  "warhead": {
+    "type": "EXPLOSIVE",
+    "explosion": {
+      "effectType": "SMALL",
+      "breakBlocksRadius": 1.5,
+      "damageRadius": 14,
+      "maxDamage": 80
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "GUN",
+  "displayName": "M230 Chain Gun",
+  "shortName": "M230 Chain Gun",
+  "item": "ww3:30mm_m230_ammo",
+  "weaponEntityID": "bullet_m789"
+}

@@ -1,0 +1,10 @@
+{
+  "slot": "cap:attachment/slot/stock_ctr_gbrs_s_ix",
+  "model": "cap:attachment/stock_ctr_gbrs_ix_geo",
+  "texture": "cap:attachment/uv/stock_ctr_gbrs_s_ix",
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+  "install": "tacz:attachments/attachment_general_b",
+  "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

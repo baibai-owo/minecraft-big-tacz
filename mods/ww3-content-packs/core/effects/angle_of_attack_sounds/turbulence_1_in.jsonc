@@ -1,0 +1,8 @@
+{
+  "sound": "foley.turbulence_1_in",
+  "isExternal": false,
+  "volumeBySpeed": "clamp(div(sub(x, 5), 5), 0, 1)",
+  "volumeByAoa": "clamp(div(abs(x), 30), 0, 1)",
+  "pitchBySpeed": "1",
+  "pitchByAoa": "1"
+}

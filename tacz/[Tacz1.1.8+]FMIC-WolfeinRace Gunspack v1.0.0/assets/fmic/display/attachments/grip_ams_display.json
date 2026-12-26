@@ -1,0 +1,13 @@
+{
+  "slot": "fmic:attachment/slot/grip_ams",
+  "model": "fmic:attachment/grip_ams_geo",
+  "texture": "fmic:attachment/uv/grip_ams",
+//   "lod": {
+//          "model": "tacz:attachment/lod/laser_lopro",
+//          "texture": "tacz:attachment/lod/laser_lopro"
+//  },
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

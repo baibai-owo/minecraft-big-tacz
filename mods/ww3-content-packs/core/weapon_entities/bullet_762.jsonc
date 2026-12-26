@@ -1,0 +1,19 @@
+{
+  "type": "BULLET",
+  "displayName": "7.62 Bullet",
+  "shortName": "7.62 Bullet",
+  "radarDetectionType": "NONE",
+  "model": "weapons/bullet_tracer_yellow",
+  "maxAliveTicks": 80,
+  "shootVelocity": 100,
+  "drag": 0.1,
+  "gravity": 0.6,
+  "hitDamage": 15,
+  "warhead": {
+    "type": "DUMMY",
+    "impactSounds": [{
+      "sound": "weapons.bullet_impact",
+      "hearRange": 50
+    }]
+  }
+}

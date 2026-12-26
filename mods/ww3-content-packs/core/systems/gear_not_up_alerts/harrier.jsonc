@@ -1,0 +1,5 @@
+{
+  "sound": "alerts.harrier.landing_gear",
+  "player": { "type": "LOOPING", "repeatEverySeconds": 3 },
+  "aboveSpeedMps": 50
+}

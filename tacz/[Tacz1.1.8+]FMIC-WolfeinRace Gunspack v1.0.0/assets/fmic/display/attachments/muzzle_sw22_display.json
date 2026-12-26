@@ -1,0 +1,13 @@
+{
+  "slot": "fmic:attachment/slot/muzzle_sw22",
+  "model": "fmic:attachment/muzzle_sw22_geo",
+  "texture": "fmic:attachment/uv/muzzle_sw22",
+//   "lod": {
+//          "model": "tacz:attachment/lod/laser_lopro",
+//          "texture": "tacz:attachment/lod/laser_lopro"
+//  },
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_b",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

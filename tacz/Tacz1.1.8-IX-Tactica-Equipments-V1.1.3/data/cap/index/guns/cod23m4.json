@@ -1,0 +1,8 @@
+{
+    "name": "cap.gun.ddm4v1",
+    "display": "cap:cod23m4_display",
+    "data": "cap:cod23m4_data",
+    "tooltip": "cap.gun.ddm4v1.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic"
+}

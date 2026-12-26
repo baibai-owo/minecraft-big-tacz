@@ -1,0 +1,14 @@
+{
+  "slot": "fmic:attachment/slot/stock_ubs_aipt",
+  "model": "fmic:attachment/stock_ubs_aipt_geo",
+  "texture": "fmic:attachment/uv/stock_ubs_aipt",
+//   "lod": {
+//          "model": "tacz:attachment/lod/laser_lopro",
+//          "texture": "tacz:attachment/lod/laser_lopro"
+//  },
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}
