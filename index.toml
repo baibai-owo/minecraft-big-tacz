@@ -1833,6 +1833,10 @@ file = "mods/Steam_Rails-1.7.4-forge-mc1.20.1.jar"
 hash = "da5cb496b4753decfeaa7963c8b5492ab89da312261d09c9a520a46f07d47960"
 
 [[files]]
+file = "mods/WI-Zoom-1.5-MC1.20.1-Forge.jar"
+hash = "76a7b8e701d0ef27b1836a300ebd65b48193d211c0032511c943472fa653d883"
+
+[[files]]
 file = "mods/WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar"
 hash = "9dc14661ab2604dfc68c233b928519ed111aa0eda26d2b45627a2a858cff4e4c"
 
