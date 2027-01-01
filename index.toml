@@ -1934,10 +1934,6 @@ file = "mods/enchanted_arsenal-1.0.1-forge-1.20.1.jar"
 hash = "961eb2909276ae4a653734db1afb5dc6ae32e75b1ac1a82bb38c02ffd2b1a61c"
 
 [[files]]
-file = "mods/end_enchanting_table-1.2.0.jar"
-hash = "6ed3670f3f1a55b1cc63416b11a71e8af76eedd8eddf9b932f6ec13e0c406c51"
-
-[[files]]
 file = "mods/endlessammo-2.0.jar"
 hash = "30527d016f12d1862aeaf21d303d2f017138127cd722163c07d7e348e3223002"
 
