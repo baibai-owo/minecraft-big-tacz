@@ -1934,6 +1934,10 @@ file = "mods/enchanted_arsenal-1.0.1-forge-1.20.1.jar"
 hash = "961eb2909276ae4a653734db1afb5dc6ae32e75b1ac1a82bb38c02ffd2b1a61c"
 
 [[files]]
+file = "mods/end_enchanting_table-1.2.0.jar"
+hash = "6ed3670f3f1a55b1cc63416b11a71e8af76eedd8eddf9b932f6ec13e0c406c51"
+
+[[files]]
 file = "mods/endlessammo-2.0.jar"
 hash = "30527d016f12d1862aeaf21d303d2f017138127cd722163c07d7e348e3223002"
 
@@ -2030,6 +2034,10 @@ file = "mods/oculus-mc1.20.1-1.8.0.jar"
 hash = "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
 
 [[files]]
+file = "mods/pathmaker-0.7.2-forge1.20.1.jar"
+hash = "1006a5606502ee98f39dae26a21f331dbe1243e3da08b9495d06d404d2fded60"
+
+[[files]]
 file = "mods/railwaysuntold-1.20.1-forge-1.2.4.2.jar"
 hash = "f48e7a024221c896525563344925503676a6f2307968d46aded1af8cf9f7632f"
 
@@ -2038,12 +2046,12 @@ file = "mods/simplyswords-forge-neoforge-1.70.2-1.20.1.jar"
 hash = "642e385ffda914f1b9411f0a457fe5fb5e05aa160dc44392dec9a549c2bcec21"
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar"
-hash = "235582244381b4c84840225065e342f32f1067eefd2e75501dd5e79aaab80b6b"
+file = "mods/sophisticatedbackpacks-1.20.1-3.26.30.2331.jar"
+hash = "b9a289007d3b5026bb2e2619e82f608fbf2be900d9dce3a5f044a0cf3f99fbba"
 
 [[files]]
-file = "mods/sophisticatedcore-1.20.1-1.5.51.2549.jar"
-hash = "e8d83d0989010549c924f3cd5d97f85e5004e0c12360eaaa11d5c1f9afcef4ba"
+file = "mods/sophisticatedcore-1.20.1-1.5.54.2580.jar"
+hash = "efe89dbcd45c913835dc2ade6c46099bf4b5aea087c06591e87be68aee5ecb5f"
 
 [[files]]
 file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar"
