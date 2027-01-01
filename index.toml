@@ -2030,6 +2030,10 @@ file = "mods/oculus-mc1.20.1-1.8.0.jar"
 hash = "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef"
 
 [[files]]
+file = "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+hash = "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce"
+
+[[files]]
 file = "mods/pathmaker-0.7.2-forge1.20.1.jar"
 hash = "1006a5606502ee98f39dae26a21f331dbe1243e3da08b9495d06d404d2fded60"
 
@@ -2100,10 +2104,6 @@ hash = "fd6fe3c645328ea7be5bc6723d02c881e34650e0cbd4527ba59e42fa4cbe3c80"
 [[files]]
 file = "mods/worldedit-mod-7.2.15.jar"
 hash = "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
-
-[[files]]
-file = "mods/ww3-2.1-beta.jar"
-hash = "021a8e235fec60b8577e2e838f6e67761c9a9cc85ec1235181a85243c2b37b26"
 
 [[files]]
 file = "mods/ww3-content-packs/README.txt"
